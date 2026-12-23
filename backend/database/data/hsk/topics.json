@@ -1,0 +1,1890 @@
+[
+ {
+  "id": "TOP-001",
+  "level": 1,
+  "theme_zh": "基本信息",
+  "theme_bn": "মৌলিক তথ্য",
+  "theme_en": "Basic information",
+  "subtheme_zh": "个人信息",
+  "subtheme_bn": "ব্যক্তিগত তথ্য",
+  "subtheme_en": "Personal information",
+  "items_zh": "姓名、国籍、年龄、性别、喜好、习惯等",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-002",
+  "level": 1,
+  "theme_zh": "基本信息",
+  "theme_bn": "মৌলিক তথ্য",
+  "theme_en": "Basic information",
+  "subtheme_zh": "个人信息",
+  "subtheme_bn": "ব্যক্তিগত তথ্য",
+  "subtheme_en": "Personal information",
+  "items_zh": "身份、家庭成员、朋友、技能等",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-003",
+  "level": 1,
+  "theme_zh": "基本信息",
+  "theme_bn": "মৌলিক তথ্য",
+  "theme_en": "Basic information",
+  "subtheme_zh": "事件信息",
+  "subtheme_bn": "ঘটনার তথ্য",
+  "subtheme_en": "Event information",
+  "items_zh": "日期、时间、地点、方位、参加者、号码等",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-004",
+  "level": 1,
+  "theme_zh": "基本信息",
+  "theme_bn": "মৌলিক তথ্য",
+  "theme_en": "Basic information",
+  "subtheme_zh": "物品信息",
+  "subtheme_bn": "জিনিসের তথ্য",
+  "subtheme_en": "Object information",
+  "items_zh": "物品名称",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-005",
+  "level": 1,
+  "theme_zh": "基本信息",
+  "theme_bn": "মৌলিক তথ্য",
+  "theme_en": "Basic information",
+  "subtheme_zh": "物品信息",
+  "subtheme_bn": "জিনিসের তথ্য",
+  "subtheme_en": "Object information",
+  "items_zh": "物品特征",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-006",
+  "level": 1,
+  "theme_zh": "基本信息",
+  "theme_bn": "মৌলিক তথ্য",
+  "theme_en": "Basic information",
+  "subtheme_zh": "环境信息",
+  "subtheme_bn": "পরিবেশের তথ্য",
+  "subtheme_en": "Surroundings",
+  "items_zh": "天气",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-007",
+  "level": 1,
+  "theme_zh": "基本信息",
+  "theme_bn": "মৌলিক তথ্য",
+  "theme_en": "Basic information",
+  "subtheme_zh": "环境信息",
+  "subtheme_bn": "পরিবেশের তথ্য",
+  "subtheme_en": "Surroundings",
+  "items_zh": "环境特点",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-008",
+  "level": 1,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "交往",
+  "subtheme_bn": "মেলামেশা",
+  "subtheme_en": "Social interaction",
+  "items_zh": "基本礼貌行为",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-009",
+  "level": 1,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "交往",
+  "subtheme_bn": "মেলামেশা",
+  "subtheme_en": "Social interaction",
+  "items_zh": "简单互动行为",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-010",
+  "level": 1,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "交往",
+  "subtheme_bn": "মেলামেশা",
+  "subtheme_en": "Social interaction",
+  "items_zh": "意愿感受",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-011",
+  "level": 1,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "饮食",
+  "subtheme_bn": "খাবার ও পানীয়",
+  "subtheme_en": "Food and drink",
+  "items_zh": "食物饮品",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-012",
+  "level": 1,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "饮食",
+  "subtheme_bn": "খাবার ও পানীয়",
+  "subtheme_en": "Food and drink",
+  "items_zh": "就餐",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-013",
+  "level": 1,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "交通出行",
+  "subtheme_bn": "যাতায়াত",
+  "subtheme_en": "Transport and travel",
+  "items_zh": "问路",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-014",
+  "level": 1,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "交通出行",
+  "subtheme_bn": "যাতায়াত",
+  "subtheme_en": "Transport and travel",
+  "items_zh": "出行方式",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-015",
+  "level": 1,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "交通出行",
+  "subtheme_bn": "যাতায়াত",
+  "subtheme_en": "Transport and travel",
+  "items_zh": "出行安排",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-016",
+  "level": 1,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "购物",
+  "subtheme_bn": "কেনাকাটা",
+  "subtheme_en": "Shopping",
+  "items_zh": "商品名称",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-017",
+  "level": 1,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "购物",
+  "subtheme_bn": "কেনাকাটা",
+  "subtheme_en": "Shopping",
+  "items_zh": "商品价格",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-018",
+  "level": 1,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "购物",
+  "subtheme_bn": "কেনাকাটা",
+  "subtheme_en": "Shopping",
+  "items_zh": "商品选购",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-019",
+  "level": 1,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "医疗健康",
+  "subtheme_bn": "চিকিৎসা ও স্বাস্থ্য",
+  "subtheme_en": "Health care",
+  "items_zh": "生病、看病、探病等",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-020",
+  "level": 1,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "休闲",
+  "subtheme_bn": "অবসর",
+  "subtheme_en": "Leisure",
+  "items_zh": "休闲活动",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-021",
+  "level": 1,
+  "theme_zh": "教育情况",
+  "theme_bn": "শিক্ষা",
+  "theme_en": "Education",
+  "subtheme_zh": "学习情况",
+  "subtheme_bn": "পড়াশোনার অবস্থা",
+  "subtheme_en": "Study",
+  "items_zh": "课程信息",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-022",
+  "level": 1,
+  "theme_zh": "教育情况",
+  "theme_bn": "শিক্ষা",
+  "theme_en": "Education",
+  "subtheme_zh": "学习情况",
+  "subtheme_bn": "পড়াশোনার অবস্থা",
+  "subtheme_en": "Study",
+  "items_zh": "学习内容",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-023",
+  "level": 1,
+  "theme_zh": "教育情况",
+  "theme_bn": "শিক্ষা",
+  "theme_en": "Education",
+  "subtheme_zh": "学习情况",
+  "subtheme_bn": "পড়াশোনার অবস্থা",
+  "subtheme_en": "Study",
+  "items_zh": "教育层次",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-024",
+  "level": 1,
+  "theme_zh": "教育情况",
+  "theme_bn": "শিক্ষা",
+  "theme_en": "Education",
+  "subtheme_zh": "校园生活",
+  "subtheme_bn": "ক্যাম্পাস জীবন",
+  "subtheme_en": "Campus life",
+  "items_zh": "学校情况",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-025",
+  "level": 1,
+  "theme_zh": "教育情况",
+  "theme_bn": "শিক্ষা",
+  "theme_en": "Education",
+  "subtheme_zh": "校园生活",
+  "subtheme_bn": "ক্যাম্পাস জীবন",
+  "subtheme_en": "Campus life",
+  "items_zh": "课后活动",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-026",
+  "level": 1,
+  "theme_zh": "职场生活",
+  "theme_bn": "কর্মজীবন",
+  "theme_en": "Working life",
+  "subtheme_zh": "工作情况",
+  "subtheme_bn": "কাজের অবস্থা",
+  "subtheme_en": "Work",
+  "items_zh": "工作信息",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-027",
+  "level": 1,
+  "theme_zh": "职场生活",
+  "theme_bn": "কর্মজীবন",
+  "theme_en": "Working life",
+  "subtheme_zh": "工作情况",
+  "subtheme_bn": "কাজের অবস্থা",
+  "subtheme_en": "Work",
+  "items_zh": "工作评价",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-028",
+  "level": 1,
+  "theme_zh": "职场生活",
+  "theme_bn": "কর্মজীবন",
+  "theme_en": "Working life",
+  "subtheme_zh": "职业",
+  "subtheme_bn": "পেশা",
+  "subtheme_en": "Occupation",
+  "items_zh": "职业种类",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-029",
+  "level": 1,
+  "theme_zh": "文化与传统",
+  "theme_bn": "সংস্কৃতি ও ঐতিহ্য",
+  "theme_en": "Culture and tradition",
+  "subtheme_zh": "饮食文化",
+  "subtheme_bn": "খাদ্যসংস্কৃতি",
+  "subtheme_en": "Food culture",
+  "items_zh": "中餐",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-030",
+  "level": 1,
+  "theme_zh": "文化与传统",
+  "theme_bn": "সংস্কৃতি ও ঐতিহ্য",
+  "theme_en": "Culture and tradition",
+  "subtheme_zh": "饮食文化",
+  "subtheme_bn": "খাদ্যসংস্কৃতি",
+  "subtheme_en": "Food culture",
+  "items_zh": "传统饮品",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-031",
+  "level": 2,
+  "theme_zh": "基本信息",
+  "theme_bn": "মৌলিক তথ্য",
+  "theme_en": "Basic information",
+  "subtheme_zh": "个人信息",
+  "subtheme_bn": "ব্যক্তিগত তথ্য",
+  "subtheme_en": "Personal information",
+  "items_zh": "外貌、穿着、生日等",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-032",
+  "level": 2,
+  "theme_zh": "基本信息",
+  "theme_bn": "মৌলিক তথ্য",
+  "theme_en": "Basic information",
+  "subtheme_zh": "个人信息",
+  "subtheme_bn": "ব্যক্তিগত তথ্য",
+  "subtheme_en": "Personal information",
+  "items_zh": "身份、习惯、爱好、来处等",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-033",
+  "level": 2,
+  "theme_zh": "基本信息",
+  "theme_bn": "মৌলিক তথ্য",
+  "theme_en": "Basic information",
+  "subtheme_zh": "事件信息",
+  "subtheme_bn": "ঘটনার তথ্য",
+  "subtheme_en": "Event information",
+  "items_zh": "事件、人物、时间、方式、地址、原因、变化、状态等",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-034",
+  "level": 2,
+  "theme_zh": "基本信息",
+  "theme_bn": "মৌলিক তথ্য",
+  "theme_en": "Basic information",
+  "subtheme_zh": "物品信息",
+  "subtheme_bn": "জিনিসের তথ্য",
+  "subtheme_en": "Object information",
+  "items_zh": "名称、颜色、差别、数量、所在、特点等",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-035",
+  "level": 2,
+  "theme_zh": "基本信息",
+  "theme_bn": "মৌলিক তথ্য",
+  "theme_en": "Basic information",
+  "subtheme_zh": "环境信息",
+  "subtheme_bn": "পরিবেশের তথ্য",
+  "subtheme_en": "Surroundings",
+  "items_zh": "天气",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-036",
+  "level": 2,
+  "theme_zh": "基本信息",
+  "theme_bn": "মৌলিক তথ্য",
+  "theme_en": "Basic information",
+  "subtheme_zh": "环境信息",
+  "subtheme_bn": "পরিবেশের তথ্য",
+  "subtheme_en": "Surroundings",
+  "items_zh": "环境特征",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-037",
+  "level": 2,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "交往",
+  "subtheme_bn": "মেলামেশা",
+  "subtheme_en": "Social interaction",
+  "items_zh": "基本礼貌行为",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-038",
+  "level": 2,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "交往",
+  "subtheme_bn": "মেলামেশা",
+  "subtheme_en": "Social interaction",
+  "items_zh": "简单互动行为",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-039",
+  "level": 2,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "交往",
+  "subtheme_bn": "মেলামেশা",
+  "subtheme_en": "Social interaction",
+  "items_zh": "意愿感受",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-040",
+  "level": 2,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "饮食",
+  "subtheme_bn": "খাবার ও পানীয়",
+  "subtheme_en": "Food and drink",
+  "items_zh": "食物饮品",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-041",
+  "level": 2,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "饮食",
+  "subtheme_bn": "খাবার ও পানীয়",
+  "subtheme_en": "Food and drink",
+  "items_zh": "饮食习惯",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-042",
+  "level": 2,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "饮食",
+  "subtheme_bn": "খাবার ও পানীয়",
+  "subtheme_en": "Food and drink",
+  "items_zh": "就餐",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-043",
+  "level": 2,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "交通出行",
+  "subtheme_bn": "যাতায়াত",
+  "subtheme_en": "Transport and travel",
+  "items_zh": "问路",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-044",
+  "level": 2,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "交通出行",
+  "subtheme_bn": "যাতায়াত",
+  "subtheme_en": "Transport and travel",
+  "items_zh": "出行方式",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-045",
+  "level": 2,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "交通出行",
+  "subtheme_bn": "যাতায়াত",
+  "subtheme_en": "Transport and travel",
+  "items_zh": "出行安排",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-046",
+  "level": 2,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "交通出行",
+  "subtheme_bn": "যাতায়াত",
+  "subtheme_en": "Transport and travel",
+  "items_zh": "出行感受",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-047",
+  "level": 2,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "购物",
+  "subtheme_bn": "কেনাকাটা",
+  "subtheme_en": "Shopping",
+  "items_zh": "商品选购",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-048",
+  "level": 2,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "购物",
+  "subtheme_bn": "কেনাকাটা",
+  "subtheme_en": "Shopping",
+  "items_zh": "商品描述",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-049",
+  "level": 2,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "医疗健康",
+  "subtheme_bn": "চিকিৎসা ও স্বাস্থ্য",
+  "subtheme_en": "Health care",
+  "items_zh": "生病",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-050",
+  "level": 2,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "医疗健康",
+  "subtheme_bn": "চিকিৎসা ও স্বাস্থ্য",
+  "subtheme_en": "Health care",
+  "items_zh": "就医",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-051",
+  "level": 2,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "休闲",
+  "subtheme_bn": "অবসর",
+  "subtheme_en": "Leisure",
+  "items_zh": "休闲活动",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-052",
+  "level": 2,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "休闲",
+  "subtheme_bn": "অবসর",
+  "subtheme_en": "Leisure",
+  "items_zh": "休闲安排",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-053",
+  "level": 2,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "家庭生活",
+  "subtheme_bn": "পারিবারিক জীবন",
+  "subtheme_en": "Family life",
+  "items_zh": "家庭关系",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-054",
+  "level": 2,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "家庭生活",
+  "subtheme_bn": "পারিবারিক জীবন",
+  "subtheme_en": "Family life",
+  "items_zh": "家庭活动",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-055",
+  "level": 2,
+  "theme_zh": "教育情况",
+  "theme_bn": "শিক্ষা",
+  "theme_en": "Education",
+  "subtheme_zh": "学习情况",
+  "subtheme_bn": "পড়াশোনার অবস্থা",
+  "subtheme_en": "Study",
+  "items_zh": "基本情况",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-056",
+  "level": 2,
+  "theme_zh": "教育情况",
+  "theme_bn": "শিক্ষা",
+  "theme_en": "Education",
+  "subtheme_zh": "学习情况",
+  "subtheme_bn": "পড়াশোনার অবস্থা",
+  "subtheme_en": "Study",
+  "items_zh": "学习经历",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-057",
+  "level": 2,
+  "theme_zh": "教育情况",
+  "theme_bn": "শিক্ষা",
+  "theme_en": "Education",
+  "subtheme_zh": "校园生活",
+  "subtheme_bn": "ক্যাম্পাস জীবন",
+  "subtheme_en": "Campus life",
+  "items_zh": "学校情况",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-058",
+  "level": 2,
+  "theme_zh": "教育情况",
+  "theme_bn": "শিক্ষা",
+  "theme_en": "Education",
+  "subtheme_zh": "校园生活",
+  "subtheme_bn": "ক্যাম্পাস জীবন",
+  "subtheme_en": "Campus life",
+  "items_zh": "课后活动",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-059",
+  "level": 2,
+  "theme_zh": "职场生活",
+  "theme_bn": "কর্মজীবন",
+  "theme_en": "Working life",
+  "subtheme_zh": "工作情况",
+  "subtheme_bn": "কাজের অবস্থা",
+  "subtheme_en": "Work",
+  "items_zh": "工作信息",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-060",
+  "level": 2,
+  "theme_zh": "职场生活",
+  "theme_bn": "কর্মজীবন",
+  "theme_en": "Working life",
+  "subtheme_zh": "工作情况",
+  "subtheme_bn": "কাজের অবস্থা",
+  "subtheme_en": "Work",
+  "items_zh": "工作经历、工作感受",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-061",
+  "level": 2,
+  "theme_zh": "职场生活",
+  "theme_bn": "কর্মজীবন",
+  "theme_en": "Working life",
+  "subtheme_zh": "职业",
+  "subtheme_bn": "পেশা",
+  "subtheme_en": "Occupation",
+  "items_zh": "职业状况",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-062",
+  "level": 2,
+  "theme_zh": "文化与传统",
+  "theme_bn": "সংস্কৃতি ও ঐতিহ্য",
+  "theme_en": "Culture and tradition",
+  "subtheme_zh": "传统习俗",
+  "subtheme_bn": "ঐতিহ্যবাহী রীতি",
+  "subtheme_en": "Traditional customs",
+  "items_zh": "节日",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-063",
+  "level": 2,
+  "theme_zh": "文化与传统",
+  "theme_bn": "সংস্কৃতি ও ঐতিহ্য",
+  "theme_en": "Culture and tradition",
+  "subtheme_zh": "饮食文化",
+  "subtheme_bn": "খাদ্যসংস্কৃতি",
+  "subtheme_en": "Food culture",
+  "items_zh": "中餐印象",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-064",
+  "level": 2,
+  "theme_zh": "文化与传统",
+  "theme_bn": "সংস্কৃতি ও ঐতিহ্য",
+  "theme_en": "Culture and tradition",
+  "subtheme_zh": "姓氏文化",
+  "subtheme_bn": "পদবির সংস্কৃতি",
+  "subtheme_en": "Surname culture",
+  "items_zh": "主要姓氏、正式称谓等",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-065",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "个人情况",
+  "subtheme_bn": "ব্যক্তিগত অবস্থা",
+  "subtheme_en": "Personal situation",
+  "items_zh": "个人信息",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-066",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "个人情况",
+  "subtheme_bn": "ব্যক্তিগত অবস্থা",
+  "subtheme_en": "Personal situation",
+  "items_zh": "个人特征",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-067",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "日常事务",
+  "subtheme_bn": "দৈনন্দিন কাজ",
+  "subtheme_en": "Everyday errands",
+  "items_zh": "事务处理",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-068",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "日常事务",
+  "subtheme_bn": "দৈনন্দিন কাজ",
+  "subtheme_en": "Everyday errands",
+  "items_zh": "业务办理",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-069",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "交往",
+  "subtheme_bn": "মেলামেশা",
+  "subtheme_en": "Social interaction",
+  "items_zh": "礼貌行为",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-070",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "交往",
+  "subtheme_bn": "মেলামেশা",
+  "subtheme_en": "Social interaction",
+  "items_zh": "意愿感受",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-071",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "饮食",
+  "subtheme_bn": "খাবার ও পানীয়",
+  "subtheme_en": "Food and drink",
+  "items_zh": "食物饮品",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-072",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "饮食",
+  "subtheme_bn": "খাবার ও পানীয়",
+  "subtheme_en": "Food and drink",
+  "items_zh": "饮食习惯",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-073",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "饮食",
+  "subtheme_bn": "খাবার ও পানীয়",
+  "subtheme_en": "Food and drink",
+  "items_zh": "就餐",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-074",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "交通出行",
+  "subtheme_bn": "যাতায়াত",
+  "subtheme_en": "Transport and travel",
+  "items_zh": "出行方式",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-075",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "交通出行",
+  "subtheme_bn": "যাতায়াত",
+  "subtheme_en": "Transport and travel",
+  "items_zh": "出行安排",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-076",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "交通出行",
+  "subtheme_bn": "যাতায়াত",
+  "subtheme_en": "Transport and travel",
+  "items_zh": "出行经历",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-077",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "交通出行",
+  "subtheme_bn": "যাতায়াত",
+  "subtheme_en": "Transport and travel",
+  "items_zh": "交通规则",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-078",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "购物",
+  "subtheme_bn": "কেনাকাটা",
+  "subtheme_en": "Shopping",
+  "items_zh": "商品选购",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-079",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "购物",
+  "subtheme_bn": "কেনাকাটা",
+  "subtheme_en": "Shopping",
+  "items_zh": "购物经历",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-080",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "医疗健康",
+  "subtheme_bn": "চিকিৎসা ও স্বাস্থ্য",
+  "subtheme_en": "Health care",
+  "items_zh": "生病",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-081",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "医疗健康",
+  "subtheme_bn": "চিকিৎসা ও স্বাস্থ্য",
+  "subtheme_en": "Health care",
+  "items_zh": "就医",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-082",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "医疗健康",
+  "subtheme_bn": "চিকিৎসা ও স্বাস্থ্য",
+  "subtheme_en": "Health care",
+  "items_zh": "探病",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-083",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "医疗健康",
+  "subtheme_bn": "চিকিৎসা ও স্বাস্থ্য",
+  "subtheme_en": "Health care",
+  "items_zh": "健康观念",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-084",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "休闲",
+  "subtheme_bn": "অবসর",
+  "subtheme_en": "Leisure",
+  "items_zh": "休闲活动",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-085",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "休闲",
+  "subtheme_bn": "অবসর",
+  "subtheme_en": "Leisure",
+  "items_zh": "活动体验",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-086",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "社区",
+  "subtheme_bn": "পাড়া ও এলাকা",
+  "subtheme_en": "Community",
+  "items_zh": "居住情况",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-087",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "家庭生活",
+  "subtheme_bn": "পারিবারিক জীবন",
+  "subtheme_en": "Family life",
+  "items_zh": "生活习惯",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-088",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "家庭生活",
+  "subtheme_bn": "পারিবারিক জীবন",
+  "subtheme_en": "Family life",
+  "items_zh": "家庭关系",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-089",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "家庭生活",
+  "subtheme_bn": "পারিবারিক জীবন",
+  "subtheme_en": "Family life",
+  "items_zh": "家庭事务",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-090",
+  "level": 3,
+  "theme_zh": "日常生活",
+  "theme_bn": "দৈনন্দিন জীবন",
+  "theme_en": "Daily life",
+  "subtheme_zh": "家庭生活",
+  "subtheme_bn": "পারিবারিক জীবন",
+  "subtheme_en": "Family life",
+  "items_zh": "居家生活",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-091",
+  "level": 3,
+  "theme_zh": "教育情况",
+  "theme_bn": "শিক্ষা",
+  "theme_en": "Education",
+  "subtheme_zh": "学习情况",
+  "subtheme_bn": "পড়াশোনার অবস্থা",
+  "subtheme_en": "Study",
+  "items_zh": "课程情况",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-092",
+  "level": 3,
+  "theme_zh": "教育情况",
+  "theme_bn": "শিক্ষা",
+  "theme_en": "Education",
+  "subtheme_zh": "学习情况",
+  "subtheme_bn": "পড়াশোনার অবস্থা",
+  "subtheme_en": "Study",
+  "items_zh": "学习活动",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-093",
+  "level": 3,
+  "theme_zh": "教育情况",
+  "theme_bn": "শিক্ষা",
+  "theme_en": "Education",
+  "subtheme_zh": "学习情况",
+  "subtheme_bn": "পড়াশোনার অবস্থা",
+  "subtheme_en": "Study",
+  "items_zh": "学习环境",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-094",
+  "level": 3,
+  "theme_zh": "教育情况",
+  "theme_bn": "শিক্ষা",
+  "theme_en": "Education",
+  "subtheme_zh": "学习情况",
+  "subtheme_bn": "পড়াশোনার অবস্থা",
+  "subtheme_en": "Study",
+  "items_zh": "学习经历",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-095",
+  "level": 3,
+  "theme_zh": "教育情况",
+  "theme_bn": "শিক্ষা",
+  "theme_en": "Education",
+  "subtheme_zh": "校园生活",
+  "subtheme_bn": "ক্যাম্পাস জীবন",
+  "subtheme_en": "Campus life",
+  "items_zh": "校园活动",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-096",
+  "level": 3,
+  "theme_zh": "教育情况",
+  "theme_bn": "শিক্ষা",
+  "theme_en": "Education",
+  "subtheme_zh": "校园生活",
+  "subtheme_bn": "ক্যাম্পাস জীবন",
+  "subtheme_en": "Campus life",
+  "items_zh": "学校情况",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-097",
+  "level": 3,
+  "theme_zh": "教育情况",
+  "theme_bn": "শিক্ষা",
+  "theme_en": "Education",
+  "subtheme_zh": "教育问题",
+  "subtheme_bn": "শিক্ষা বিষয়ক প্রশ্ন",
+  "subtheme_en": "Education issues",
+  "items_zh": "家庭教育",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-098",
+  "level": 3,
+  "theme_zh": "职场生活",
+  "theme_bn": "কর্মজীবন",
+  "theme_en": "Working life",
+  "subtheme_zh": "日常办公",
+  "subtheme_bn": "অফিসের দৈনন্দিন কাজ",
+  "subtheme_en": "Office routine",
+  "items_zh": "办公事务",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-099",
+  "level": 3,
+  "theme_zh": "职场生活",
+  "theme_bn": "কর্মজীবন",
+  "theme_en": "Working life",
+  "subtheme_zh": "日常办公",
+  "subtheme_bn": "অফিসের দৈনন্দিন কাজ",
+  "subtheme_en": "Office routine",
+  "items_zh": "工作表现",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-100",
+  "level": 3,
+  "theme_zh": "职场生活",
+  "theme_bn": "কর্মজীবন",
+  "theme_en": "Working life",
+  "subtheme_zh": "日常办公",
+  "subtheme_bn": "অফিসের দৈনন্দিন কাজ",
+  "subtheme_en": "Office routine",
+  "items_zh": "工作环境",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-101",
+  "level": 3,
+  "theme_zh": "职场生活",
+  "theme_bn": "কর্মজীবন",
+  "theme_en": "Working life",
+  "subtheme_zh": "日常办公",
+  "subtheme_bn": "অফিসের দৈনন্দিন কাজ",
+  "subtheme_en": "Office routine",
+  "items_zh": "同事相处",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-102",
+  "level": 3,
+  "theme_zh": "职场生活",
+  "theme_bn": "কর্মজীবন",
+  "theme_en": "Working life",
+  "subtheme_zh": "职业与经历",
+  "subtheme_bn": "পেশা ও অভিজ্ঞতা",
+  "subtheme_en": "Career and experience",
+  "items_zh": "工作经历",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-103",
+  "level": 3,
+  "theme_zh": "职场生活",
+  "theme_bn": "কর্মজীবন",
+  "theme_en": "Working life",
+  "subtheme_zh": "职业与经历",
+  "subtheme_bn": "পেশা ও অভিজ্ঞতা",
+  "subtheme_en": "Career and experience",
+  "items_zh": "职业评价",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-104",
+  "level": 3,
+  "theme_zh": "自然与环境",
+  "theme_bn": "প্রকৃতি ও পরিবেশ",
+  "theme_en": "Nature and environment",
+  "subtheme_zh": "自然",
+  "subtheme_bn": "প্রকৃতি",
+  "subtheme_en": "Nature",
+  "items_zh": "气候",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-105",
+  "level": 3,
+  "theme_zh": "自然与环境",
+  "theme_bn": "প্রকৃতি ও পরিবেশ",
+  "theme_en": "Nature and environment",
+  "subtheme_zh": "自然",
+  "subtheme_bn": "প্রকৃতি",
+  "subtheme_en": "Nature",
+  "items_zh": "季节",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-106",
+  "level": 3,
+  "theme_zh": "自然与环境",
+  "theme_bn": "প্রকৃতি ও পরিবেশ",
+  "theme_en": "Nature and environment",
+  "subtheme_zh": "自然",
+  "subtheme_bn": "প্রকৃতি",
+  "subtheme_en": "Nature",
+  "items_zh": "动植物",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-107",
+  "level": 3,
+  "theme_zh": "自然与环境",
+  "theme_bn": "প্রকৃতি ও পরিবেশ",
+  "theme_en": "Nature and environment",
+  "subtheme_zh": "自然",
+  "subtheme_bn": "প্রকৃতি",
+  "subtheme_en": "Nature",
+  "items_zh": "自然风景",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-108",
+  "level": 3,
+  "theme_zh": "自然与环境",
+  "theme_bn": "প্রকৃতি ও পরিবেশ",
+  "theme_en": "Nature and environment",
+  "subtheme_zh": "环境",
+  "subtheme_bn": "পরিবেশ",
+  "subtheme_en": "Environment",
+  "items_zh": "环境状况",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-109",
+  "level": 3,
+  "theme_zh": "自然与环境",
+  "theme_bn": "প্রকৃতি ও পরিবেশ",
+  "theme_en": "Nature and environment",
+  "subtheme_zh": "环境",
+  "subtheme_bn": "পরিবেশ",
+  "subtheme_en": "Environment",
+  "items_zh": "环境保护",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-110",
+  "level": 3,
+  "theme_zh": "当代社会",
+  "theme_bn": "সমসাময়িক সমাজ",
+  "theme_en": "Contemporary society",
+  "subtheme_zh": "社会情况",
+  "subtheme_bn": "সামাজিক অবস্থা",
+  "subtheme_en": "Society",
+  "items_zh": "现代生活",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-111",
+  "level": 3,
+  "theme_zh": "当代社会",
+  "theme_bn": "সমসাময়িক সমাজ",
+  "theme_en": "Contemporary society",
+  "subtheme_zh": "社会情况",
+  "subtheme_bn": "সামাজিক অবস্থা",
+  "subtheme_en": "Society",
+  "items_zh": "城市发展",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-112",
+  "level": 3,
+  "theme_zh": "当代社会",
+  "theme_bn": "সমসাময়িক সমাজ",
+  "theme_en": "Contemporary society",
+  "subtheme_zh": "文艺",
+  "subtheme_bn": "শিল্প-সাহিত্য",
+  "subtheme_en": "Arts",
+  "items_zh": "文艺活动",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-113",
+  "level": 3,
+  "theme_zh": "当代社会",
+  "theme_bn": "সমসাময়িক সমাজ",
+  "theme_en": "Contemporary society",
+  "subtheme_zh": "体育",
+  "subtheme_bn": "খেলাধুলা",
+  "subtheme_en": "Sports",
+  "items_zh": "运动项目",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-114",
+  "level": 3,
+  "theme_zh": "当代社会",
+  "theme_bn": "সমসাময়িক সমাজ",
+  "theme_en": "Contemporary society",
+  "subtheme_zh": "体育",
+  "subtheme_bn": "খেলাধুলা",
+  "subtheme_en": "Sports",
+  "items_zh": "体育比赛",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-115",
+  "level": 3,
+  "theme_zh": "文化与传统",
+  "theme_bn": "সংস্কৃতি ও ঐতিহ্য",
+  "theme_en": "Culture and tradition",
+  "subtheme_zh": "饮食文化",
+  "subtheme_bn": "খাদ্যসংস্কৃতি",
+  "subtheme_en": "Food culture",
+  "items_zh": "特色饮食",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-116",
+  "level": 3,
+  "theme_zh": "文化与传统",
+  "theme_bn": "সংস্কৃতি ও ঐতিহ্য",
+  "theme_en": "Culture and tradition",
+  "subtheme_zh": "饮食文化",
+  "subtheme_bn": "খাদ্যসংস্কৃতি",
+  "subtheme_en": "Food culture",
+  "items_zh": "餐具",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-117",
+  "level": 3,
+  "theme_zh": "文化与传统",
+  "theme_bn": "সংস্কৃতি ও ঐতিহ্য",
+  "theme_en": "Culture and tradition",
+  "subtheme_zh": "风俗传统",
+  "subtheme_bn": "রীতি ও ঐতিহ্য",
+  "subtheme_en": "Customs and traditions",
+  "items_zh": "传统节日与习俗",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ },
+ {
+  "id": "TOP-118",
+  "level": 3,
+  "theme_zh": "文化与传统",
+  "theme_bn": "সংস্কৃতি ও ঐতিহ্য",
+  "theme_en": "Culture and tradition",
+  "subtheme_zh": "风俗传统",
+  "subtheme_bn": "রীতি ও ঐতিহ্য",
+  "subtheme_en": "Customs and traditions",
+  "items_zh": "地区差异",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "translation": "ai_draft"
+  }
+ }
+]

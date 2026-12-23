@@ -1,0 +1,2506 @@
+[
+ {
+  "id": "L1-01",
+  "level": 1,
+  "order": 1,
+  "title_bn": "পরিচয় ও শুভেচ্ছা",
+  "title_en": "Greetings",
+  "vocabulary_ids": [
+   "V-0147",
+   "V-0146",
+   "V-0150",
+   "V-0148",
+   "V-0221",
+   "V-0222",
+   "V-0241",
+   "V-0014",
+   "V-0045",
+   "V-0120",
+   "V-0271",
+   "V-0182",
+   "V-0128",
+   "V-0091",
+   "V-0188",
+   "V-0115",
+   "V-0013",
+   "V-0165",
+   "V-0107",
+   "V-0248"
+  ],
+  "grammar_ids": [
+   "G-009",
+   "G-045",
+   "G-046",
+   "G-047",
+   "G-050",
+   "G-052"
+  ],
+  "topic_ids": [
+   "TOP-001",
+   "TOP-008",
+   "TOP-009"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L1-01-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [
+   "DLG-1-001"
+  ],
+  "reading_ids": []
+ },
+ {
+  "id": "L1-02",
+  "level": 1,
+  "order": 2,
+  "title_bn": "মানুষ, দেশ ও ভাষা",
+  "title_en": "People, country, language",
+  "vocabulary_ids": [
+   "V-0200",
+   "V-0204",
+   "V-0202",
+   "V-0201",
+   "V-0205",
+   "V-0203",
+   "V-0170",
+   "V-0066",
+   "V-0289",
+   "V-0290",
+   "V-0069",
+   "V-0070",
+   "V-0131",
+   "V-0181",
+   "V-0030",
+   "V-0144",
+   "V-0253",
+   "V-0041",
+   "V-0196",
+   "V-0082"
+  ],
+  "grammar_ids": [
+   "G-008",
+   "G-016",
+   "G-020",
+   "G-024",
+   "G-048",
+   "G-002"
+  ],
+  "topic_ids": [
+   "TOP-001",
+   "TOP-002"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L1-02-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": []
+ },
+ {
+  "id": "L1-03",
+  "level": 1,
+  "order": 3,
+  "title_bn": "আমার পরিবার",
+  "title_en": "My family",
+  "vocabulary_ids": [
+   "V-0003",
+   "V-0114",
+   "V-0058",
+   "V-0092",
+   "V-0031",
+   "V-0123",
+   "V-0086",
+   "V-0087",
+   "V-0048",
+   "V-0153",
+   "V-0068",
+   "V-0142",
+   "V-0152",
+   "V-0263",
+   "V-0122",
+   "V-0104",
+   "V-0060",
+   "V-0078",
+   "V-0001",
+   "V-0026"
+  ],
+  "grammar_ids": [
+   "G-012",
+   "G-023",
+   "G-028",
+   "G-029",
+   "G-039",
+   "G-053"
+  ],
+  "topic_ids": [
+   "TOP-002"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L1-03-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": [
+   "READ-1-001"
+  ]
+ },
+ {
+  "id": "L1-04",
+  "level": 1,
+  "order": 4,
+  "title_bn": "সংখ্যা ও বয়স",
+  "title_en": "Numbers and age",
+  "vocabulary_ids": [
+   "V-0112",
+   "V-0254",
+   "V-0049",
+   "V-0173",
+   "V-0198",
+   "V-0223",
+   "V-0113",
+   "V-0160",
+   "V-0002",
+   "V-0095",
+   "V-0184",
+   "V-0006",
+   "V-0162",
+   "V-0111",
+   "V-0085",
+   "V-0047",
+   "V-0199",
+   "V-0032",
+   "V-0007",
+   "V-0255"
+  ],
+  "grammar_ids": [
+   "G-001",
+   "G-011",
+   "G-032",
+   "G-068"
+  ],
+  "topic_ids": [
+   "TOP-001",
+   "TOP-003"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L1-04-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": []
+ },
+ {
+  "id": "L1-05",
+  "level": 1,
+  "order": 5,
+  "title_bn": "তারিখ ও সময়",
+  "title_en": "Dates and time",
+  "vocabulary_ids": [
+   "V-0149",
+   "V-0269",
+   "V-0076",
+   "V-0172",
+   "V-0243",
+   "V-0244",
+   "V-0245",
+   "V-0094",
+   "V-0130",
+   "V-0297",
+   "V-0093",
+   "V-0129",
+   "V-0168",
+   "V-0207",
+   "V-0033",
+   "V-0055",
+   "V-0056",
+   "V-0236",
+   "V-0186",
+   "V-0232"
+  ],
+  "grammar_ids": [
+   "G-014",
+   "G-036",
+   "G-044",
+   "G-069",
+   "G-070"
+  ],
+  "topic_ids": [
+   "TOP-003"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L1-05-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [
+   "DLG-1-002"
+  ],
+  "reading_ids": []
+ },
+ {
+  "id": "L1-06",
+  "level": 1,
+  "order": 6,
+  "title_bn": "দৈনন্দিন রুটিন",
+  "title_en": "Daily routine",
+  "vocabulary_ids": [
+   "V-0275",
+   "V-0178",
+   "V-0291",
+   "V-0229",
+   "V-0217",
+   "V-0005",
+   "V-0161",
+   "V-0195",
+   "V-0194",
+   "V-0246",
+   "V-0274",
+   "V-0224",
+   "V-0216",
+   "V-0185",
+   "V-0273",
+   "V-0215",
+   "V-0118",
+   "V-0299",
+   "V-0252",
+   "V-0300"
+  ],
+  "grammar_ids": [
+   "G-007",
+   "G-017",
+   "G-026",
+   "G-063",
+   "G-040"
+  ],
+  "topic_ids": [
+   "TOP-003",
+   "TOP-009"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L1-06-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": [
+   "READ-1-002"
+  ]
+ },
+ {
+  "id": "L1-07",
+  "level": 1,
+  "order": 7,
+  "title_bn": "খাবার ও পানীয়",
+  "title_en": "Food and drink",
+  "vocabulary_ids": [
+   "V-0021",
+   "V-0077",
+   "V-0050",
+   "V-0125",
+   "V-0127",
+   "V-0126",
+   "V-0008",
+   "V-0090",
+   "V-0084",
+   "V-0016",
+   "V-0017",
+   "V-0192",
+   "V-0151",
+   "V-0193",
+   "V-0159",
+   "V-0009",
+   "V-0072",
+   "V-0233",
+   "V-0051",
+   "V-0256"
+  ],
+  "grammar_ids": [
+   "G-005",
+   "G-013",
+   "G-030",
+   "G-038",
+   "G-062",
+   "G-025"
+  ],
+  "topic_ids": [
+   "TOP-011",
+   "TOP-012",
+   "TOP-029",
+   "TOP-030"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L1-07-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [
+   "DLG-1-003"
+  ],
+  "reading_ids": []
+ },
+ {
+  "id": "L1-08",
+  "level": 1,
+  "order": 8,
+  "title_bn": "কেনাকাটা",
+  "title_en": "Shopping",
+  "vocabulary_ids": [
+   "V-0116",
+   "V-0117",
+   "V-0164",
+   "V-0105",
+   "V-0268",
+   "V-0065",
+   "V-0157",
+   "V-0174",
+   "V-0019",
+   "V-0039",
+   "V-0040",
+   "V-0259",
+   "V-0089",
+   "V-0023",
+   "V-0061",
+   "V-0206",
+   "V-0180",
+   "V-0046",
+   "V-0010",
+   "V-0287"
+  ],
+  "grammar_ids": [
+   "G-006",
+   "G-051",
+   "G-058",
+   "G-067"
+  ],
+  "topic_ids": [
+   "TOP-016",
+   "TOP-017",
+   "TOP-018"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L1-08-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [
+   "DLG-1-004"
+  ],
+  "reading_ids": [
+   "READ-1-003"
+  ]
+ },
+ {
+  "id": "L1-09",
+  "level": 1,
+  "order": 9,
+  "title_bn": "ঘর ও জিনিসপত্র",
+  "title_en": "Home and objects",
+  "vocabulary_ids": [
+   "V-0052",
+   "V-0295",
+   "V-0262",
+   "V-0035",
+   "V-0036",
+   "V-0034",
+   "V-0189",
+   "V-0190",
+   "V-0119",
+   "V-0064",
+   "V-0279",
+   "V-0136",
+   "V-0281",
+   "V-0138",
+   "V-0284",
+   "V-0141",
+   "V-0132",
+   "V-0135",
+   "V-0025",
+   "V-0234"
+  ],
+  "grammar_ids": [
+   "G-010",
+   "G-035",
+   "G-042",
+   "G-037"
+  ],
+  "topic_ids": [
+   "TOP-004",
+   "TOP-005"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L1-09-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": []
+ },
+ {
+  "id": "L1-10",
+  "level": 1,
+  "order": 10,
+  "title_bn": "জায়গা ও দিক",
+  "title_en": "Places and directions",
+  "vocabulary_ids": [
+   "V-0272",
+   "V-0110",
+   "V-0212",
+   "V-0213",
+   "V-0163",
+   "V-0080",
+   "V-0175",
+   "V-0226",
+   "V-0011",
+   "V-0282",
+   "V-0139",
+   "V-0283",
+   "V-0140",
+   "V-0280",
+   "V-0137",
+   "V-0134",
+   "V-0133",
+   "V-0294",
+   "V-0063",
+   "V-0261"
+  ],
+  "grammar_ids": [
+   "G-003",
+   "G-021",
+   "G-034",
+   "G-054",
+   "G-055"
+  ],
+  "topic_ids": [
+   "TOP-007",
+   "TOP-013"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L1-10-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [
+   "DLG-1-005"
+  ],
+  "reading_ids": []
+ },
+ {
+  "id": "L1-11",
+  "level": 1,
+  "order": 11,
+  "title_bn": "যাতায়াত",
+  "title_en": "Getting around",
+  "vocabulary_ids": [
+   "V-0167",
+   "V-0106",
+   "V-0081",
+   "V-0029",
+   "V-0020",
+   "V-0022",
+   "V-0083",
+   "V-0053",
+   "V-0097",
+   "V-0098",
+   "V-0298",
+   "V-0278",
+   "V-0166",
+   "V-0219",
+   "V-0220",
+   "V-0276",
+   "V-0145",
+   "V-0102",
+   "V-0288",
+   "V-0171"
+  ],
+  "grammar_ids": [
+   "G-004",
+   "G-056",
+   "G-057",
+   "G-033"
+  ],
+  "topic_ids": [
+   "TOP-013",
+   "TOP-014",
+   "TOP-015"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L1-11-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": []
+ },
+ {
+  "id": "L1-12",
+  "level": 1,
+  "order": 12,
+  "title_bn": "স্কুল ও পড়াশোনা",
+  "title_en": "School and study",
+  "vocabulary_ids": [
+   "V-0250",
+   "V-0027",
+   "V-0028",
+   "V-0237",
+   "V-0238",
+   "V-0292",
+   "V-0293",
+   "V-0211",
+   "V-0103",
+   "V-0177",
+   "V-0228",
+   "V-0179",
+   "V-0247",
+   "V-0249",
+   "V-0042",
+   "V-0043",
+   "V-0240",
+   "V-0296",
+   "V-0191",
+   "V-0044"
+  ],
+  "grammar_ids": [
+   "G-022",
+   "G-059",
+   "G-064",
+   "G-065"
+  ],
+  "topic_ids": [
+   "TOP-021",
+   "TOP-022",
+   "TOP-023",
+   "TOP-024"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L1-12-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": [
+   "READ-1-006"
+  ]
+ },
+ {
+  "id": "L1-13",
+  "level": 1,
+  "order": 13,
+  "title_bn": "কাজ, বন্ধু ও অসুস্থতা",
+  "title_en": "Work, friends, illness",
+  "vocabulary_ids": [
+   "V-0062",
+   "V-0176",
+   "V-0227",
+   "V-0260",
+   "V-0231",
+   "V-0155",
+   "V-0156",
+   "V-0143",
+   "V-0154",
+   "V-0235",
+   "V-0187",
+   "V-0121",
+   "V-0015",
+   "V-0183",
+   "V-0012",
+   "V-0100",
+   "V-0024",
+   "V-0218",
+   "V-0197",
+   "V-0124"
+  ],
+  "grammar_ids": [
+   "G-027",
+   "G-066",
+   "G-018"
+  ],
+  "topic_ids": [
+   "TOP-010",
+   "TOP-019",
+   "TOP-026",
+   "TOP-027",
+   "TOP-028"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L1-13-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [
+   "DLG-1-006"
+  ],
+  "reading_ids": [
+   "READ-1-004"
+  ]
+ },
+ {
+  "id": "L1-14",
+  "level": 1,
+  "order": 14,
+  "title_bn": "আবহাওয়া ও বর্ণনা",
+  "title_en": "Weather and description",
+  "vocabulary_ids": [
+   "V-0208",
+   "V-0109",
+   "V-0169",
+   "V-0251",
+   "V-0267",
+   "V-0230",
+   "V-0079",
+   "V-0285",
+   "V-0054",
+   "V-0265",
+   "V-0071",
+   "V-0073",
+   "V-0074",
+   "V-0158",
+   "V-0242",
+   "V-0057",
+   "V-0277",
+   "V-0108",
+   "V-0004",
+   "V-0067"
+  ],
+  "grammar_ids": [
+   "G-043",
+   "G-015",
+   "G-031",
+   "G-061"
+  ],
+  "topic_ids": [
+   "TOP-005",
+   "TOP-006"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L1-14-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": [
+   "READ-1-005"
+  ]
+ },
+ {
+  "id": "L1-15",
+  "level": 1,
+  "order": 15,
+  "title_bn": "শখ ও অবসর",
+  "title_en": "Hobbies and leisure",
+  "vocabulary_ids": [
+   "V-0018",
+   "V-0037",
+   "V-0038",
+   "V-0059",
+   "V-0075",
+   "V-0088",
+   "V-0096",
+   "V-0099",
+   "V-0101",
+   "V-0209",
+   "V-0210",
+   "V-0214",
+   "V-0225",
+   "V-0239",
+   "V-0257",
+   "V-0258",
+   "V-0264",
+   "V-0266",
+   "V-0270",
+   "V-0286"
+  ],
+  "grammar_ids": [
+   "G-019",
+   "G-041",
+   "G-049",
+   "G-060"
+  ],
+  "topic_ids": [
+   "TOP-020",
+   "TOP-025"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L1-15-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": []
+ },
+ {
+  "id": "L2-01",
+  "level": 2,
+  "order": 1,
+  "title_bn": "শরীর, স্বাস্থ্য ও পরিচয়",
+  "title_en": "Body, health, identity",
+  "vocabulary_ids": [
+   "V-0429",
+   "V-0445",
+   "V-0433",
+   "V-0467",
+   "V-0440",
+   "V-0468",
+   "V-0469",
+   "V-0436",
+   "V-0388",
+   "V-0341",
+   "V-0344",
+   "V-0314",
+   "V-0456",
+   "V-0457",
+   "V-0463",
+   "V-0494",
+   "V-0464",
+   "V-0465",
+   "V-0430",
+   "V-0454"
+  ],
+  "grammar_ids": [
+   "G-125",
+   "G-116",
+   "G-081",
+   "G-079",
+   "G-145",
+   "G-083",
+   "G-129",
+   "G-124"
+  ],
+  "topic_ids": [
+   "TOP-031",
+   "TOP-049",
+   "TOP-050"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L2-01-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [
+   "DLG-2-001"
+  ],
+  "reading_ids": [
+   "READ-2-004"
+  ]
+ },
+ {
+  "id": "L2-02",
+  "level": 2,
+  "order": 2,
+  "title_bn": "পরিবার ও কাছের মানুষ",
+  "title_en": "Family and close people",
+  "vocabulary_ids": [
+   "V-0470",
+   "V-0409",
+   "V-0487",
+   "V-0417",
+   "V-0410",
+   "V-0412",
+   "V-0461",
+   "V-0462",
+   "V-0325",
+   "V-0369",
+   "V-0343",
+   "V-0345",
+   "V-0472",
+   "V-0305",
+   "V-0306",
+   "V-0404",
+   "V-0399",
+   "V-0352",
+   "V-0365",
+   "V-0452"
+  ],
+  "grammar_ids": [
+   "G-077",
+   "G-085",
+   "G-096",
+   "G-098",
+   "G-094",
+   "G-136",
+   "G-107",
+   "G-073"
+  ],
+  "topic_ids": [
+   "TOP-032",
+   "TOP-053",
+   "TOP-054",
+   "TOP-064"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L2-02-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": []
+ },
+ {
+  "id": "L2-03",
+  "level": 2,
+  "order": 3,
+  "title_bn": "রং, পোশাক ও কেনাকাটা",
+  "title_en": "Colours, clothes, shopping",
+  "vocabulary_ids": [
+   "V-0466",
+   "V-0303",
+   "V-0353",
+   "V-0355",
+   "V-0396",
+   "V-0383",
+   "V-0434",
+   "V-0435",
+   "V-0307",
+   "V-0443",
+   "V-0424",
+   "V-0358",
+   "V-0357",
+   "V-0309",
+   "V-0498",
+   "V-0312",
+   "V-0360",
+   "V-0334",
+   "V-0405",
+   "V-0437"
+  ],
+  "grammar_ids": [
+   "G-080",
+   "G-095",
+   "G-131",
+   "G-132",
+   "G-133",
+   "G-128",
+   "G-105",
+   "G-137",
+   "G-108"
+  ],
+  "topic_ids": [
+   "TOP-034",
+   "TOP-047",
+   "TOP-048"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L2-03-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [
+   "DLG-2-002"
+  ],
+  "reading_ids": []
+ },
+ {
+  "id": "L2-04",
+  "level": 2,
+  "order": 4,
+  "title_bn": "রেস্তোরাঁ ও খাবার",
+  "title_en": "Eating out",
+  "vocabulary_ids": [
+   "V-0339",
+   "V-0336",
+   "V-0377",
+   "V-0408",
+   "V-0354",
+   "V-0395",
+   "V-0423",
+   "V-0483",
+   "V-0375",
+   "V-0448",
+   "V-0471",
+   "V-0493",
+   "V-0386",
+   "V-0473",
+   "V-0333",
+   "V-0351",
+   "V-0301",
+   "V-0330",
+   "V-0331",
+   "V-0376"
+  ],
+  "grammar_ids": [
+   "G-112",
+   "G-101",
+   "G-144",
+   "G-086",
+   "G-118",
+   "G-082",
+   "G-115",
+   "G-139"
+  ],
+  "topic_ids": [
+   "TOP-040",
+   "TOP-041",
+   "TOP-042",
+   "TOP-063"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L2-04-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [
+   "DLG-2-003"
+  ],
+  "reading_ids": []
+ },
+ {
+  "id": "L2-05",
+  "level": 2,
+  "order": 5,
+  "title_bn": "জায়গা ও দিক",
+  "title_en": "Places and positions",
+  "vocabulary_ids": [
+   "V-0356",
+   "V-0419",
+   "V-0390",
+   "V-0447",
+   "V-0426",
+   "V-0459",
+   "V-0403",
+   "V-0413",
+   "V-0481",
+   "V-0482",
+   "V-0499",
+   "V-0500",
+   "V-0400",
+   "V-0401",
+   "V-0321",
+   "V-0366",
+   "V-0391",
+   "V-0373",
+   "V-0484",
+   "V-0389"
+  ],
+  "grammar_ids": [
+   "G-071",
+   "G-072",
+   "G-130",
+   "G-110",
+   "G-084",
+   "G-090"
+  ],
+  "topic_ids": [
+   "TOP-036"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L2-05-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": []
+ },
+ {
+  "id": "L2-06",
+  "level": 2,
+  "order": 6,
+  "title_bn": "যাতায়াত ও ভ্রমণ",
+  "title_en": "Transport and travel",
+  "vocabulary_ids": [
+   "V-0315",
+   "V-0328",
+   "V-0335",
+   "V-0346",
+   "V-0363",
+   "V-0364",
+   "V-0402",
+   "V-0416",
+   "V-0392",
+   "V-0393",
+   "V-0394",
+   "V-0317",
+   "V-0446",
+   "V-0486",
+   "V-0324",
+   "V-0451",
+   "V-0495",
+   "V-0496",
+   "V-0384",
+   "V-0397"
+  ],
+  "grammar_ids": [
+   "G-091",
+   "G-092",
+   "G-093",
+   "G-113",
+   "G-106",
+   "G-097",
+   "G-135"
+  ],
+  "topic_ids": [
+   "TOP-043",
+   "TOP-044",
+   "TOP-045",
+   "TOP-046"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L2-06-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [
+   "DLG-2-004"
+  ],
+  "reading_ids": [
+   "READ-2-002"
+  ]
+ },
+ {
+  "id": "L2-07",
+  "level": 2,
+  "order": 7,
+  "title_bn": "আসা-যাওয়া ও চলাফেরা",
+  "title_en": "Coming and going",
+  "vocabulary_ids": [
+   "V-0316",
+   "V-0318",
+   "V-0320",
+   "V-0319",
+   "V-0348",
+   "V-0350",
+   "V-0347",
+   "V-0361",
+   "V-0362",
+   "V-0370",
+   "V-0371",
+   "V-0372",
+   "V-0425",
+   "V-0427",
+   "V-0458",
+   "V-0460",
+   "V-0418",
+   "V-0329",
+   "V-0338",
+   "V-0422"
+  ],
+  "grammar_ids": [
+   "G-119",
+   "G-120",
+   "G-121",
+   "G-104",
+   "G-109",
+   "G-088",
+   "G-127"
+  ],
+  "topic_ids": [
+   "TOP-037",
+   "TOP-038"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L2-07-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": [
+   "READ-2-005"
+  ]
+ },
+ {
+  "id": "L2-08",
+  "level": 2,
+  "order": 8,
+  "title_bn": "স্কুল ও পরীক্ষা",
+  "title_en": "School and exams",
+  "vocabulary_ids": [
+   "V-0304",
+   "V-0308",
+   "V-0310",
+   "V-0322",
+   "V-0326",
+   "V-0337",
+   "V-0342",
+   "V-0367",
+   "V-0368",
+   "V-0379",
+   "V-0380",
+   "V-0381",
+   "V-0442",
+   "V-0474",
+   "V-0480",
+   "V-0398",
+   "V-0453",
+   "V-0475",
+   "V-0439",
+   "V-0438"
+  ],
+  "grammar_ids": [
+   "G-076",
+   "G-089",
+   "G-099",
+   "G-100",
+   "G-122",
+   "G-134",
+   "G-140",
+   "G-141",
+   "G-117"
+  ],
+  "topic_ids": [
+   "TOP-055",
+   "TOP-056",
+   "TOP-057"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L2-08-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [
+   "DLG-2-005"
+  ],
+  "reading_ids": [
+   "READ-2-006"
+  ]
+ },
+ {
+  "id": "L2-09",
+  "level": 2,
+  "order": 9,
+  "title_bn": "শখ ও খেলাধুলা",
+  "title_en": "Hobbies and sports",
+  "vocabulary_ids": [
+   "V-0302",
+   "V-0387",
+   "V-0497",
+   "V-0421",
+   "V-0327",
+   "V-0441",
+   "V-0414",
+   "V-0415",
+   "V-0485",
+   "V-0477",
+   "V-0478",
+   "V-0444",
+   "V-0359",
+   "V-0428",
+   "V-0450",
+   "V-0374",
+   "V-0479",
+   "V-0378",
+   "V-0385",
+   "V-0455"
+  ],
+  "grammar_ids": [
+   "G-075",
+   "G-126",
+   "G-138",
+   "G-111",
+   "G-123",
+   "G-143",
+   "G-103"
+  ],
+  "topic_ids": [
+   "TOP-039",
+   "TOP-051",
+   "TOP-052",
+   "TOP-058"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L2-09-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [
+   "DLG-2-006"
+  ],
+  "reading_ids": [
+   "READ-2-003"
+  ]
+ },
+ {
+  "id": "L2-10",
+  "level": 2,
+  "order": 10,
+  "title_bn": "আবহাওয়া, সময় ও অবস্থা",
+  "title_en": "Weather, time, situations",
+  "vocabulary_ids": [
+   "V-0420",
+   "V-0476",
+   "V-0411",
+   "V-0340",
+   "V-0323",
+   "V-0431",
+   "V-0492",
+   "V-0449",
+   "V-0349",
+   "V-0432",
+   "V-0382",
+   "V-0311",
+   "V-0313",
+   "V-0406",
+   "V-0407",
+   "V-0488",
+   "V-0489",
+   "V-0490",
+   "V-0491",
+   "V-0332"
+  ],
+  "grammar_ids": [
+   "G-074",
+   "G-078",
+   "G-102",
+   "G-114",
+   "G-142",
+   "G-146",
+   "G-147",
+   "G-148",
+   "G-087"
+  ],
+  "topic_ids": [
+   "TOP-033",
+   "TOP-035",
+   "TOP-062"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L2-10-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": [
+   "READ-2-001"
+  ]
+ },
+ {
+  "id": "L3-01",
+  "level": 3,
+  "order": 1,
+  "title_bn": "আবহাওয়া ও ঋতু",
+  "title_en": "Weather and seasons",
+  "vocabulary_ids": [
+   "V-0568",
+   "V-0889",
+   "V-0810",
+   "V-0601",
+   "V-0694",
+   "V-0693",
+   "V-0848",
+   "V-0629",
+   "V-0651",
+   "V-0849",
+   "V-0958",
+   "V-0753",
+   "V-0820",
+   "V-0951",
+   "V-0534",
+   "V-0744",
+   "V-0681",
+   "V-0526",
+   "V-0528",
+   "V-0862"
+  ],
+  "grammar_ids": [
+   "G-187",
+   "G-196",
+   "G-232",
+   "G-237"
+  ],
+  "topic_ids": [
+   "TOP-104",
+   "TOP-105"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L3-01-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": [
+   "READ-3-005"
+  ]
+ },
+ {
+  "id": "L3-02",
+  "level": 3,
+  "order": 2,
+  "title_bn": "প্রকৃতি ও প্রাণী",
+  "title_en": "Nature and animals",
+  "vocabulary_ids": [
+   "V-0603",
+   "V-0604",
+   "V-0576",
+   "V-0764",
+   "V-0785",
+   "V-0918",
+   "V-0689",
+   "V-0919",
+   "V-0547",
+   "V-0548",
+   "V-0842",
+   "V-0726",
+   "V-0675",
+   "V-0955",
+   "V-0823",
+   "V-0668",
+   "V-0661",
+   "V-0567",
+   "V-0789",
+   "V-0679"
+  ],
+  "grammar_ids": [
+   "G-163",
+   "G-226",
+   "G-227"
+  ],
+  "topic_ids": [
+   "TOP-106",
+   "TOP-107",
+   "TOP-108",
+   "TOP-109"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L3-02-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": []
+ },
+ {
+  "id": "L3-03",
+  "level": 3,
+  "order": 3,
+  "title_bn": "দিক ও অবস্থান",
+  "title_en": "Directions",
+  "vocabulary_ids": [
+   "V-0517",
+   "V-0518",
+   "V-0597",
+   "V-0598",
+   "V-0599",
+   "V-0600",
+   "V-0776",
+   "V-0777",
+   "V-0880",
+   "V-0881",
+   "V-0882",
+   "V-0884",
+   "V-0622",
+   "V-0981",
+   "V-0982",
+   "V-0592",
+   "V-0633",
+   "V-0826",
+   "V-0770",
+   "V-0894"
+  ],
+  "grammar_ids": [
+   "G-151",
+   "G-173",
+   "G-193"
+  ],
+  "topic_ids": [
+   "TOP-107",
+   "TOP-118"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L3-03-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": []
+ },
+ {
+  "id": "L3-04",
+  "level": 3,
+  "order": 4,
+  "title_bn": "শহর ও রাস্তা",
+  "title_en": "City and streets",
+  "vocabulary_ids": [
+   "V-0560",
+   "V-0833",
+   "V-0897",
+   "V-0707",
+   "V-0765",
+   "V-0762",
+   "V-0763",
+   "V-0670",
+   "V-0649",
+   "V-0936",
+   "V-0863",
+   "V-0854",
+   "V-0811",
+   "V-0533",
+   "V-0591",
+   "V-0590",
+   "V-0865",
+   "V-0582",
+   "V-0717",
+   "V-0758"
+  ],
+  "grammar_ids": [
+   "G-202",
+   "G-203",
+   "G-165"
+  ],
+  "topic_ids": [
+   "TOP-077",
+   "TOP-086",
+   "TOP-111"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L3-04-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": []
+ },
+ {
+  "id": "L3-05",
+  "level": 3,
+  "order": 5,
+  "title_bn": "যাতায়াত ও ভ্রমণ",
+  "title_en": "Transport and travel",
+  "vocabulary_ids": [
+   "V-0644",
+   "V-0754",
+   "V-0803",
+   "V-0991",
+   "V-0800",
+   "V-0847",
+   "V-0966",
+   "V-0699",
+   "V-0802",
+   "V-0869",
+   "V-0562",
+   "V-0561",
+   "V-0706",
+   "V-0747",
+   "V-0909",
+   "V-0893",
+   "V-0674",
+   "V-0944",
+   "V-0619",
+   "V-0974"
+  ],
+  "grammar_ids": [
+   "G-160",
+   "G-205",
+   "G-225",
+   "G-212"
+  ],
+  "topic_ids": [
+   "TOP-074",
+   "TOP-075",
+   "TOP-076"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L3-05-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [
+   "DLG-3-001"
+  ],
+  "reading_ids": []
+ },
+ {
+  "id": "L3-06",
+  "level": 3,
+  "order": 6,
+  "title_bn": "ঘরবাড়ি",
+  "title_en": "Home",
+  "vocabulary_ids": [
+   "V-0623",
+   "V-0879",
+   "V-0835",
+   "V-0549",
+   "V-0594",
+   "V-0761",
+   "V-0508",
+   "V-0509",
+   "V-0822",
+   "V-0588",
+   "V-0739",
+   "V-0536",
+   "V-0886",
+   "V-0875",
+   "V-0887",
+   "V-0571",
+   "V-0821",
+   "V-0636",
+   "V-0963",
+   "V-0589"
+  ],
+  "grammar_ids": [
+   "G-215",
+   "G-217",
+   "G-188"
+  ],
+  "topic_ids": [
+   "TOP-086",
+   "TOP-089",
+   "TOP-090"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L3-06-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [
+   "DLG-3-002"
+  ],
+  "reading_ids": [
+   "READ-3-001"
+  ]
+ },
+ {
+  "id": "L3-07",
+  "level": 3,
+  "order": 7,
+  "title_bn": "খাবার ও পানীয়",
+  "title_en": "Food and drink",
+  "vocabulary_ids": [
+   "V-0545",
+   "V-0580",
+   "V-0535",
+   "V-0620",
+   "V-0742",
+   "V-0938",
+   "V-0720",
+   "V-0794",
+   "V-0850",
+   "V-0892",
+   "V-0883",
+   "V-0905",
+   "V-0855",
+   "V-0553",
+   "V-0515",
+   "V-0610",
+   "V-0734",
+   "V-0809",
+   "V-0866",
+   "V-0695"
+  ],
+  "grammar_ids": [
+   "G-161",
+   "G-211",
+   "G-184"
+  ],
+  "topic_ids": [
+   "TOP-071",
+   "TOP-072",
+   "TOP-073",
+   "TOP-115"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L3-07-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [
+   "DLG-3-003"
+  ],
+  "reading_ids": [
+   "READ-3-006"
+  ]
+ },
+ {
+  "id": "L3-08",
+  "level": 3,
+  "order": 8,
+  "title_bn": "দৈনন্দিন জিনিস ও কাজ",
+  "title_en": "Everyday things and actions",
+  "vocabulary_ids": [
+   "V-0741",
+   "V-0825",
+   "V-0871",
+   "V-0792",
+   "V-0796",
+   "V-0750",
+   "V-0916",
+   "V-0917",
+   "V-0844",
+   "V-0652",
+   "V-0653",
+   "V-0728",
+   "V-0593",
+   "V-0836",
+   "V-0624",
+   "V-0680",
+   "V-0941",
+   "V-0506",
+   "V-0990",
+   "V-0628"
+  ],
+  "grammar_ids": [
+   "G-216",
+   "G-181",
+   "G-219"
+  ],
+  "topic_ids": [
+   "TOP-067",
+   "TOP-087",
+   "TOP-116"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L3-08-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": []
+ },
+ {
+  "id": "L3-09",
+  "level": 3,
+  "order": 9,
+  "title_bn": "পোশাক ও কেনাকাটা",
+  "title_en": "Clothes and shopping",
+  "vocabulary_ids": [
+   "V-0558",
+   "V-0824",
+   "V-0577",
+   "V-0812",
+   "V-0606",
+   "V-0901",
+   "V-0845",
+   "V-0667",
+   "V-0575",
+   "V-0605",
+   "V-0780",
+   "V-0716",
+   "V-0648",
+   "V-0704",
+   "V-0768",
+   "V-0725",
+   "V-0937",
+   "V-0907",
+   "V-0925",
+   "V-0834"
+  ],
+  "grammar_ids": [
+   "G-162",
+   "G-179",
+   "G-183"
+  ],
+  "topic_ids": [
+   "TOP-078",
+   "TOP-079"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L3-09-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": []
+ },
+ {
+  "id": "L3-10",
+  "level": 3,
+  "order": 10,
+  "title_bn": "শরীর ও স্বাস্থ্য",
+  "title_en": "Body and health",
+  "vocabulary_ids": [
+   "V-0612",
+   "V-0705",
+   "V-0864",
+   "V-0861",
+   "V-0995",
+   "V-0827",
+   "V-0769",
+   "V-0502",
+   "V-0793",
+   "V-0840",
+   "V-0638",
+   "V-0615",
+   "V-0537",
+   "V-0988",
+   "V-0564",
+   "V-0698",
+   "V-0702",
+   "V-0608",
+   "V-0971",
+   "V-0912"
+  ],
+  "grammar_ids": [
+   "G-152",
+   "G-182",
+   "G-208",
+   "G-171"
+  ],
+  "topic_ids": [
+   "TOP-066",
+   "TOP-080",
+   "TOP-081",
+   "TOP-082",
+   "TOP-083"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L3-10-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": [
+   "READ-3-003"
+  ]
+ },
+ {
+  "id": "L3-11",
+  "level": 3,
+  "order": 11,
+  "title_bn": "পরিবার ও মানুষ",
+  "title_en": "Family and people",
+  "vocabulary_ids": [
+   "V-0501",
+   "V-0841",
+   "V-0503",
+   "V-0631",
+   "V-0713",
+   "V-0574",
+   "V-0746",
+   "V-0774",
+   "V-0787",
+   "V-0775",
+   "V-0788",
+   "V-0711",
+   "V-0563",
+   "V-0968",
+   "V-0784",
+   "V-0745",
+   "V-0736",
+   "V-1000",
+   "V-0532",
+   "V-0962"
+  ],
+  "grammar_ids": [
+   "G-150",
+   "G-149",
+   "G-158",
+   "G-180"
+  ],
+  "topic_ids": [
+   "TOP-065",
+   "TOP-066",
+   "TOP-088"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L3-11-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": []
+ },
+ {
+  "id": "L3-12",
+  "level": 3,
+  "order": 12,
+  "title_bn": "অনুভূতি",
+  "title_en": "Feelings",
+  "vocabulary_ids": [
+   "V-0729",
+   "V-0779",
+   "V-0829",
+   "V-0740",
+   "V-0662",
+   "V-0790",
+   "V-0579",
+   "V-0626",
+   "V-0969",
+   "V-0691",
+   "V-0767",
+   "V-0637",
+   "V-0898",
+   "V-0902",
+   "V-0957",
+   "V-0888",
+   "V-0732",
+   "V-0814",
+   "V-0799",
+   "V-0690"
+  ],
+  "grammar_ids": [
+   "G-210",
+   "G-221",
+   "G-207",
+   "G-199"
+  ],
+  "topic_ids": [
+   "TOP-070"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L3-12-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": []
+ },
+ {
+  "id": "L3-13",
+  "level": 3,
+  "order": 13,
+  "title_bn": "সম্পর্ক ও যোগাযোগ",
+  "title_en": "Relationships and contact",
+  "vocabulary_ids": [
+   "V-0654",
+   "V-0655",
+   "V-0514",
+   "V-0677",
+   "V-0701",
+   "V-0954",
+   "V-0664",
+   "V-0755",
+   "V-0756",
+   "V-0609",
+   "V-0748",
+   "V-0906",
+   "V-0630",
+   "V-0942",
+   "V-0943",
+   "V-0614",
+   "V-0837",
+   "V-0666",
+   "V-0682",
+   "V-0857"
+  ],
+  "grammar_ids": [
+   "G-172",
+   "G-153",
+   "G-204",
+   "G-218"
+  ],
+  "topic_ids": [
+   "TOP-069",
+   "TOP-088"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L3-13-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [
+   "DLG-3-004"
+  ],
+  "reading_ids": [
+   "READ-3-004"
+  ]
+ },
+ {
+  "id": "L3-14",
+  "level": 3,
+  "order": 14,
+  "title_bn": "স্কুলজীবন",
+  "title_en": "School life",
+  "vocabulary_ids": [
+   "V-0507",
+   "V-0565",
+   "V-0783",
+   "V-0915",
+   "V-0899",
+   "V-0900",
+   "V-0760",
+   "V-0759",
+   "V-0708",
+   "V-0737",
+   "V-0738",
+   "V-0921",
+   "V-0607",
+   "V-0669",
+   "V-0804",
+   "V-0999",
+   "V-0627",
+   "V-0843",
+   "V-0853",
+   "V-0625"
+  ],
+  "grammar_ids": [
+   "G-198",
+   "G-200",
+   "G-242"
+  ],
+  "topic_ids": [
+   "TOP-091",
+   "TOP-095",
+   "TOP-096"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L3-14-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": []
+ },
+ {
+  "id": "L3-15",
+  "level": 3,
+  "order": 15,
+  "title_bn": "ভাষা শেখা",
+  "title_en": "Learning a language",
+  "vocabulary_ids": [
+   "V-0867",
+   "V-0952",
+   "V-0722",
+   "V-0723",
+   "V-0569",
+   "V-0992",
+   "V-0523",
+   "V-0524",
+   "V-0980",
+   "V-0967",
+   "V-0751",
+   "V-0752",
+   "V-0634",
+   "V-0529",
+   "V-0550",
+   "V-0807",
+   "V-0773",
+   "V-0815",
+   "V-0602",
+   "V-0621"
+  ],
+  "grammar_ids": [
+   "G-195",
+   "G-209",
+   "G-229",
+   "G-206"
+  ],
+  "topic_ids": [
+   "TOP-092",
+   "TOP-093",
+   "TOP-094"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L3-15-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [
+   "DLG-3-005"
+  ],
+  "reading_ids": [
+   "READ-3-002"
+  ]
+ },
+ {
+  "id": "L3-16",
+  "level": 3,
+  "order": 16,
+  "title_bn": "পরীক্ষা ও চেষ্টা",
+  "title_en": "Exams and effort",
+  "vocabulary_ids": [
+   "V-0559",
+   "V-0846",
+   "V-0852",
+   "V-0786",
+   "V-0817",
+   "V-0570",
+   "V-0697",
+   "V-0781",
+   "V-0778",
+   "V-0818",
+   "V-0700",
+   "V-0551",
+   "V-0583",
+   "V-0584",
+   "V-0585",
+   "V-0688",
+   "V-0891",
+   "V-0692",
+   "V-0874",
+   "V-0868"
+  ],
+  "grammar_ids": [
+   "G-239",
+   "G-240",
+   "G-228",
+   "G-197"
+  ],
+  "topic_ids": [
+   "TOP-092",
+   "TOP-094",
+   "TOP-097"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L3-16-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": []
+ },
+ {
+  "id": "L3-17",
+  "level": 3,
+  "order": 17,
+  "title_bn": "অফিস ও কাজ",
+  "title_en": "Office and work",
+  "vocabulary_ids": [
+   "V-0512",
+   "V-0647",
+   "V-0859",
+   "V-0718",
+   "V-0956",
+   "V-0684",
+   "V-0683",
+   "V-0727",
+   "V-0510",
+   "V-0511",
+   "V-0714",
+   "V-0724",
+   "V-0860",
+   "V-0908",
+   "V-0542",
+   "V-0543",
+   "V-0808",
+   "V-0911",
+   "V-0640",
+   "V-0985"
+  ],
+  "grammar_ids": [
+   "G-170",
+   "G-178",
+   "G-177"
+  ],
+  "topic_ids": [
+   "TOP-098",
+   "TOP-099",
+   "TOP-100",
+   "TOP-101",
+   "TOP-102",
+   "TOP-103"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L3-17-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [
+   "DLG-3-006"
+  ],
+  "reading_ids": []
+ },
+ {
+  "id": "L3-18",
+  "level": 3,
+  "order": 18,
+  "title_bn": "খেলা, বিনোদন ও সংবাদ",
+  "title_en": "Sports, entertainment, news",
+  "vocabulary_ids": [
+   "V-0522",
+   "V-0546",
+   "V-0960",
+   "V-0961",
+   "V-0950",
+   "V-0872",
+   "V-0945",
+   "V-0856",
+   "V-0709",
+   "V-0530",
+   "V-0935",
+   "V-0904",
+   "V-0516",
+   "V-0595",
+   "V-0613",
+   "V-0873",
+   "V-0657",
+   "V-0947",
+   "V-0772",
+   "V-0771"
+  ],
+  "grammar_ids": [
+   "G-222",
+   "G-223",
+   "G-224",
+   "G-168"
+  ],
+  "topic_ids": [
+   "TOP-084",
+   "TOP-112",
+   "TOP-113",
+   "TOP-114"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L3-18-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": []
+ },
+ {
+  "id": "L3-19",
+  "level": 3,
+  "order": 19,
+  "title_bn": "ছবি, সংস্কৃতি ও উৎসব",
+  "title_en": "Photos, culture, festivals",
+  "vocabulary_ids": [
+   "V-0676",
+   "V-0791",
+   "V-0895",
+   "V-0970",
+   "V-0972",
+   "V-0973",
+   "V-0910",
+   "V-0639",
+   "V-0650",
+   "V-0703",
+   "V-0878",
+   "V-0749",
+   "V-0710",
+   "V-0659",
+   "V-0903",
+   "V-0870",
+   "V-0696",
+   "V-0986",
+   "V-0572",
+   "V-0757"
+  ],
+  "grammar_ids": [
+   "G-234",
+   "G-233",
+   "G-241",
+   "G-174"
+  ],
+  "topic_ids": [
+   "TOP-085",
+   "TOP-112",
+   "TOP-117"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L3-19-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": []
+ },
+ {
+  "id": "L3-20",
+  "level": 3,
+  "order": 20,
+  "title_bn": "সময়ের কথা",
+  "title_en": "Talking about time",
+  "vocabulary_ids": [
+   "V-0719",
+   "V-0735",
+   "V-0806",
+   "V-0673",
+   "V-0805",
+   "V-0672",
+   "V-0513",
+   "V-0660",
+   "V-0930",
+   "V-0929",
+   "V-0671",
+   "V-0540",
+   "V-0642",
+   "V-0641",
+   "V-0643",
+   "V-0766",
+   "V-0998",
+   "V-0795",
+   "V-0928",
+   "V-0983"
+  ],
+  "grammar_ids": [
+   "G-166",
+   "G-214",
+   "G-230",
+   "G-243"
+  ],
+  "topic_ids": [
+   "TOP-102"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L3-20-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": []
+ },
+ {
+  "id": "L3-21",
+  "level": 3,
+  "order": 21,
+  "title_bn": "অভ্যাস ও ক্রম",
+  "title_en": "Habits and sequence",
+  "vocabulary_ids": [
+   "V-0890",
+   "V-0813",
+   "V-0997",
+   "V-0712",
+   "V-0554",
+   "V-0555",
+   "V-0993",
+   "V-0994",
+   "V-0949",
+   "V-0922",
+   "V-0885",
+   "V-0828",
+   "V-0801",
+   "V-0544",
+   "V-0923",
+   "V-0926",
+   "V-0578",
+   "V-0596",
+   "V-0539",
+   "V-0984"
+  ],
+  "grammar_ids": [
+   "G-167",
+   "G-220",
+   "G-190",
+   "G-231"
+  ],
+  "topic_ids": [
+   "TOP-087",
+   "TOP-090"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L3-21-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": []
+ },
+ {
+  "id": "L3-22",
+  "level": 3,
+  "order": 22,
+  "title_bn": "পরিমাণ ও তুলনা",
+  "title_en": "Degree and comparison",
+  "vocabulary_ids": [
+   "V-0520",
+   "V-0646",
+   "V-0851",
+   "V-0858",
+   "V-0959",
+   "V-0663",
+   "V-0687",
+   "V-0573",
+   "V-0552",
+   "V-0927",
+   "V-0541",
+   "V-0896",
+   "V-0665",
+   "V-0975",
+   "V-0976",
+   "V-0977",
+   "V-0931",
+   "V-0934",
+   "V-0987",
+   "V-0830"
+  ],
+  "grammar_ids": [
+   "G-164",
+   "G-169",
+   "G-189",
+   "G-244",
+   "G-191"
+  ],
+  "topic_ids": [
+   "TOP-066",
+   "TOP-118"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L3-22-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": []
+ },
+ {
+  "id": "L3-23",
+  "level": 3,
+  "order": 23,
+  "title_bn": "বাক্য জোড়া দেওয়া",
+  "title_en": "Linking ideas",
+  "vocabulary_ids": [
+   "V-0538",
+   "V-0611",
+   "V-0819",
+   "V-0586",
+   "V-0731",
+   "V-0733",
+   "V-0685",
+   "V-0686",
+   "V-0978",
+   "V-0979",
+   "V-0566",
+   "V-0932",
+   "V-0521",
+   "V-0656",
+   "V-0645",
+   "V-0876",
+   "V-0877",
+   "V-0519",
+   "V-0678",
+   "V-0715"
+  ],
+  "grammar_ids": [
+   "G-235",
+   "G-236",
+   "G-238",
+   "G-192",
+   "G-176",
+   "G-175"
+  ],
+  "topic_ids": [
+   "TOP-068"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L3-23-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": []
+ },
+ {
+  "id": "L3-24",
+  "level": 3,
+  "order": 24,
+  "title_bn": "মতামত ও পরামর্শ",
+  "title_en": "Opinions and advice",
+  "vocabulary_ids": [
+   "V-0816",
+   "V-0933",
+   "V-0730",
+   "V-0797",
+   "V-0581",
+   "V-0924",
+   "V-0525",
+   "V-0587",
+   "V-0635",
+   "V-0939",
+   "V-0996",
+   "V-0920",
+   "V-0914",
+   "V-0989",
+   "V-0505",
+   "V-0504",
+   "V-0953",
+   "V-0964",
+   "V-0965",
+   "V-0831"
+  ],
+  "grammar_ids": [
+   "G-185",
+   "G-186",
+   "G-194",
+   "G-155",
+   "G-213",
+   "G-157"
+  ],
+  "topic_ids": [
+   "TOP-070",
+   "TOP-083"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L3-24-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": []
+ },
+ {
+  "id": "L3-25",
+  "level": 3,
+  "order": 25,
+  "title_bn": "সমাজ ও পৃথিবী",
+  "title_en": "Society and the world",
+  "vocabulary_ids": [
+   "V-0658",
+   "V-0832",
+   "V-0743",
+   "V-0618",
+   "V-0527",
+   "V-0616",
+   "V-0617",
+   "V-0940",
+   "V-0838",
+   "V-0839",
+   "V-0946",
+   "V-0948",
+   "V-0632",
+   "V-0531",
+   "V-0798",
+   "V-0721",
+   "V-0556",
+   "V-0557",
+   "V-0913",
+   "V-0782"
+  ],
+  "grammar_ids": [
+   "G-156",
+   "G-159",
+   "G-201",
+   "G-154"
+  ],
+  "topic_ids": [
+   "TOP-110",
+   "TOP-111"
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "supplementary",
+  "exercise_ids": [
+   "EX-L3-25-01"
+  ],
+  "task_ids": [],
+  "dialogue_ids": [],
+  "reading_ids": []
+ }
+]

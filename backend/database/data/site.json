@@ -1,0 +1,122 @@
+{
+ "faqs": [
+  {
+   "question": {
+    "en": "Do I need to know any Chinese to start?",
+    "bn": "শুরু করতে কি আগে থেকে চীনা জানা লাগবে?"
+   },
+   "answer": {
+    "en": "No. HSK 1 starts with greetings, tones and pinyin, and every word has a Bengali and an English meaning.",
+    "bn": "না। HSK 1 শুরু হয় শুভেচ্ছা, টোন ও পিনইন দিয়ে। প্রতিটি শব্দের বাংলা ও ইংরেজি অর্থ আছে।"
+   }
+  },
+  {
+   "question": {
+    "en": "Which HSK version do you follow?",
+    "bn": "কোন HSK সংস্করণ অনুসরণ করা হয়?"
+   },
+   "answer": {
+    "en": "HSK 3.0, using the syllabus published in November 2025: 300 words for HSK 1, 200 more for HSK 2 and 500 more for HSK 3. We do not mix in HSK 2.0 lists.",
+    "bn": "HSK 3.0, নভেম্বর ২০২৫-এ প্রকাশিত সিলেবাস অনুযায়ী: HSK 1-এ ৩০০, HSK 2-এ আরও ২০০ ও HSK 3-এ আরও ৫০০ শব্দ। HSK 2.0-এর তালিকা এর সঙ্গে মেশানো হয় না।"
+   }
+  },
+  {
+   "question": {
+    "en": "Do I get an official HSK certificate?",
+    "bn": "আমি কি অফিসিয়াল HSK সার্টিফিকেট পাব?"
+   },
+   "answer": {
+    "en": "No. Our mock tests are practice only. The official certificate comes from the HSK exam itself, taken at an authorised test centre. We do give a course completion certificate.",
+    "bn": "না। আমাদের মক টেস্ট শুধু অনুশীলনের জন্য। অফিসিয়াল সার্টিফিকেট পেতে অনুমোদিত কেন্দ্রে HSK পরীক্ষা দিতে হয়। কোর্স শেষ করলে আমরা কোর্স সমাপ্তির সনদ দিই।"
+   }
+  },
+  {
+   "question": {
+    "en": "Will my plan renew by itself?",
+    "bn": "প্ল্যান কি নিজে থেকে নবায়ন হয়?"
+   },
+   "answer": {
+    "en": "No. You pay for a period and nothing more is charged. We send a reminder three days before it ends.",
+    "bn": "না। আপনি নির্দিষ্ট সময়ের জন্য টাকা দেন, এরপর আর কিছু কাটা হয় না। মেয়াদ শেষের তিন দিন আগে আমরা মনে করিয়ে দিই।"
+   }
+  },
+  {
+   "question": {
+    "en": "Who recorded the audio?",
+    "bn": "অডিও কার কণ্ঠে?"
+   },
+   "answer": {
+    "en": "Where a recording exists, its label says who made it. Everything else is read by the synthetic Chinese voice of your own device, and is marked that way.",
+    "bn": "রেকর্ড করা অডিও থাকলে তার লেবেলে লেখা থাকে সেটি কার। বাকি সব আপনার ডিভাইসের কৃত্রিম চীনা কণ্ঠে পড়া হয়, এবং সেভাবেই চিহ্নিত থাকে।"
+   }
+  },
+  {
+   "question": {
+    "en": "Can I use it on my phone?",
+    "bn": "ফোনে ব্যবহার করা যাবে?"
+   },
+   "answer": {
+    "en": "Yes. The website works on phones, tablets and computers, and your progress is the same everywhere.",
+    "bn": "হ্যাঁ। ফোন, ট্যাব ও কম্পিউটারে চলে। আপনার অগ্রগতি সব জায়গায় একই থাকে।"
+   }
+  }
+ ],
+ "pages": {
+  "about": {
+   "title": {
+    "en": "About us",
+    "bn": "আমাদের সম্পর্কে"
+   },
+   "body": {
+    "en": "Chinese Mastery BD teaches Mandarin Chinese through Bengali and English, from the first greeting to HSK 3.\n\n## What you learn here\nThe word, character and grammar lists follow the HSK 3.0 syllabus of November 2025. Explanations, translations and most example sentences are written by us.\n\n## How we check content\nEvery item keeps its source and its review status. Text that a reviewer has not checked yet carries a visible label. If you find a mistake, please tell us.\n\n## Independence\nWe are not connected with Chinese Testing International or any other official exam body. \"HSK\" is named only to say which exam the lessons prepare for.",
+    "bn": "Chinese Mastery BD বাংলা ও ইংরেজিতে চীনা ভাষা শেখায়: প্রথম শুভেচ্ছা থেকে HSK 3 পর্যন্ত।\n\n## এখানে কী শিখবেন\nশব্দ, অক্ষর ও ব্যাকরণের তালিকা নভেম্বর ২০২৫-এর HSK 3.0 সিলেবাস অনুযায়ী। ব্যাখ্যা, অনুবাদ ও বেশির ভাগ উদাহরণ আমাদের লেখা।\n\n## কনটেন্ট কীভাবে যাচাই হয়\nপ্রতিটি বিষয়ের উৎস ও যাচাইয়ের অবস্থা রাখা হয়। যে লেখা এখনো কেউ যাচাই করেননি, তাতে লেবেল দেখা যায়। ভুল পেলে আমাদের জানান।\n\n## স্বাধীন প্রতিষ্ঠান\nআমরা Chinese Testing International বা অন্য কোনো অফিসিয়াল পরীক্ষা কর্তৃপক্ষের অংশ নই। কোন পরীক্ষার প্রস্তুতি, শুধু তা বোঝাতেই \"HSK\" নামটি ব্যবহার করা হয়।"
+   }
+  },
+  "terms": {
+   "title": {
+    "en": "Terms of use",
+    "bn": "ব্যবহারের শর্ত"
+   },
+   "body": {
+    "en": "## Your account\nGive correct details and keep your password to yourself. One account is for one person.\n\n## Plans and payment\nA paid plan opens more content for the period you chose. It does not renew by itself. Prices are shown before you pay.\n\n## Fair use\nLessons, audio and tests are for your own study. Do not copy, resell or publish them.\n\n## Tests and certificates\nMock tests and completion certificates are not official HSK results or certificates.\n\n## Changes\nWe may improve or change the service. If a change takes away something you paid for, you can ask for a refund of the unused time.",
+    "bn": "## আপনার অ্যাকাউন্ট\nসঠিক তথ্য দিন এবং পাসওয়ার্ড কাউকে দেবেন না। একটি অ্যাকাউন্ট একজনের জন্য।\n\n## প্ল্যান ও পেমেন্ট\nপেইড প্ল্যানে আপনার বেছে নেওয়া সময়ের জন্য বেশি কনটেন্ট খোলে। এটি নিজে থেকে নবায়ন হয় না। টাকা দেওয়ার আগেই দাম দেখানো হয়।\n\n## সঠিক ব্যবহার\nলেসন, অডিও ও পরীক্ষা আপনার নিজের পড়ার জন্য। এগুলো কপি, বিক্রি বা প্রকাশ করবেন না।\n\n## পরীক্ষা ও সনদ\nমক টেস্ট ও কোর্স সমাপ্তির সনদ অফিসিয়াল HSK ফল বা সার্টিফিকেট নয়।\n\n## পরিবর্তন\nআমরা সেবাটি উন্নত বা পরিবর্তন করতে পারি। আপনি টাকা দিয়ে নেওয়া কোনো সুবিধা এতে বাদ গেলে অব্যবহৃত সময়ের টাকা ফেরত চাইতে পারবেন।"
+   }
+  },
+  "privacy": {
+   "title": {
+    "en": "Privacy policy",
+    "bn": "গোপনীয়তা নীতি"
+   },
+   "body": {
+    "en": "## What we keep\nYour name, email, country, time zone and learning progress. If you record your voice, the recording is private to your account and you can delete it at any time.\n\n## Payments\nCard numbers go straight to the payment provider. We never see or store them. We keep the amount, date and transaction number.\n\n## Cookies\nWe use one cookie to keep you signed in and one to protect forms. Usage statistics run only if you allow them.\n\n## Speech-to-text\nWhen you use it, your browser may send your voice to the browser maker's service. We store only the text and the recording you choose to save.\n\n## Deleting your account\nYou can delete your account on the profile page. Your personal data is erased. Payment records are kept without your name.",
+    "bn": "## আমরা কী রাখি\nআপনার নাম, ইমেইল, দেশ, সময় অঞ্চল ও শেখার অগ্রগতি। কণ্ঠ রেকর্ড করলে তা শুধু আপনার অ্যাকাউন্টে থাকে, যেকোনো সময় মুছতে পারবেন।\n\n## পেমেন্ট\nকার্ডের নম্বর সরাসরি পেমেন্ট প্রতিষ্ঠানের কাছে যায়। আমরা তা দেখি না, রাখিও না। আমরা শুধু পরিমাণ, তারিখ ও লেনদেন নম্বর রাখি।\n\n## কুকি\nএকটি কুকি আপনাকে লগইন অবস্থায় রাখে, আরেকটি ফর্ম সুরক্ষিত রাখে। ব্যবহারের পরিসংখ্যান শুধু আপনি অনুমতি দিলে চলে।\n\n## কথা থেকে লেখা\nএই সুবিধা ব্যবহার করলে আপনার ব্রাউজার কণ্ঠটি তার নির্মাতার সেবায় পাঠাতে পারে। আমরা শুধু লেখাটি ও আপনার জমা রাখা রেকর্ডিং রাখি।\n\n## অ্যাকাউন্ট মোছা\nপ্রোফাইল পাতা থেকে অ্যাকাউন্ট মুছতে পারবেন। ব্যক্তিগত তথ্য মুছে যায়। পেমেন্টের হিসাব নাম ছাড়া রাখা হয়।"
+   }
+  },
+  "refund-policy": {
+   "title": {
+    "en": "Refund policy",
+    "bn": "টাকা ফেরতের নীতি"
+   },
+   "body": {
+    "en": "You can ask for a full refund within 7 days of paying if you have used the plan only a little. Write to our support email with your invoice number.\n\nAfter 7 days we refund only if the service did not work as described, or if you were charged by mistake.\n\nThe money goes back the same way you paid. Banks and mobile wallets may take several working days. When a payment is refunded in full, the plan it bought ends.",
+    "bn": "টাকা দেওয়ার ৭ দিনের মধ্যে, প্ল্যানটি অল্প ব্যবহার করে থাকলে, পুরো টাকা ফেরত চাইতে পারবেন। ইনভয়েস নম্বরসহ আমাদের সাপোর্ট ইমেইলে লিখুন।\n\n৭ দিনের পরে টাকা ফেরত দেওয়া হয় শুধু যদি সেবাটি বর্ণনা অনুযায়ী কাজ না করে, বা ভুল করে টাকা কাটা হয়।\n\nযেভাবে টাকা দিয়েছেন, সেভাবেই ফেরত যাবে। ব্যাংক বা মোবাইল ওয়ালেটে কয়েক কর্মদিবস লাগতে পারে। পুরো টাকা ফেরত হলে সেই প্ল্যানটি শেষ হয়ে যায়।"
+   }
+  }
+ },
+ "posts": {
+  "hsk-3-levels-1-to-3": {
+   "title": {
+    "en": "HSK 3.0 levels 1 to 3: what you need to learn",
+    "bn": "HSK 3.0 লেভেল ১ থেকে ৩: কী কী শিখতে হবে"
+   },
+   "excerpt": {
+    "en": "How many words, characters and grammar points each of the first three levels asks for.",
+    "bn": "প্রথম তিন লেভেলে কত শব্দ, অক্ষর ও ব্যাকরণ লাগে, এক নজরে।"
+   },
+   "body": {
+    "en": "The syllabus published in November 2025 sets out what each level of HSK 3.0 covers. These are the numbers for the first three levels.\n\n- HSK 1: 300 words, 246 characters and 70 grammar points\n- HSK 2: 200 new words, 125 new characters and 78 new grammar points\n- HSK 3: 500 new words, 284 new characters and 96 new grammar points\n\nBy the end of HSK 3 that makes 1,000 words, 655 characters and 244 grammar points.\n\n## Where to begin\nStart with tones and pinyin. They take a week or two, and every later word becomes easier to remember. Then follow the lessons in order: each one brings about 20 words with the grammar that uses them.\n\n## Ten words a day\nAt ten new words a day, with reviews, the HSK 1 list takes about a month. Flashcards decide for you which old words are due, so you can spend your time on the ones you are about to forget.",
+    "bn": "নভেম্বর ২০২৫-এ প্রকাশিত সিলেবাসে HSK 3.0-এর প্রতিটি লেভেলে কী আছে তা বলা আছে। প্রথম তিন লেভেলের হিসাব এই:\n\n- HSK 1: ৩০০ শব্দ, ২৪৬ অক্ষর ও ৭০টি ব্যাকরণ নিয়ম\n- HSK 2: নতুন ২০০ শব্দ, ১২৫ অক্ষর ও ৭৮টি ব্যাকরণ নিয়ম\n- HSK 3: নতুন ৫০০ শব্দ, ২৮৪ অক্ষর ও ৯৬টি ব্যাকরণ নিয়ম\n\nHSK 3 শেষে মোট ১,০০০ শব্দ, ৬৫৫ অক্ষর ও ২৪৪টি ব্যাকরণ নিয়ম।\n\n## কোথা থেকে শুরু করবেন\nটোন ও পিনইন দিয়ে শুরু করুন। এক-দুই সপ্তাহ লাগে, এরপর প্রতিটি শব্দ মনে রাখা সহজ হয়। তারপর লেসনগুলো ক্রম ধরে পড়ুন। প্রতিটিতে প্রায় ২০টি শব্দ ও তার সঙ্গে দরকারি ব্যাকরণ আছে।\n\n## দিনে দশটি শব্দ\nরিভিশনসহ দিনে দশটি নতুন শব্দ শিখলে HSK 1-এর তালিকা শেষ হতে মাসখানেক লাগে। কোন পুরোনো শব্দ আজ দেখতে হবে তা ফ্ল্যাশকার্ডই ঠিক করে দেয়, তাই যেগুলো ভুলতে বসেছেন সেগুলোতেই সময় দিতে পারবেন।"
+   }
+  }
+ }
+}

@@ -1,0 +1,310 @@
+[
+ {
+  "id": "PAR-001",
+  "level": 1,
+  "lesson_id": "L1-01",
+  "title_bn": "নিজের পরিচয়",
+  "task_bn": "আপনার নাম, বয়স, পেশা ও আপনি কী শিখছেন তা লিখুন।",
+  "keywords": [
+   "我叫",
+   "岁",
+   "是",
+   "学习"
+  ],
+  "outline_bn": [
+   "নাম",
+   "বয়স",
+   "শিক্ষার্থী না চাকরিজীবী",
+   "কী শিখছেন"
+  ],
+  "model_zh": "你好！我叫小明。我今年二十岁。我是大学生。我现在学习汉语。认识你很高兴！",
+  "model_pinyin": "Nǐ hǎo! Wǒ jiào Xiǎomíng. Wǒ jīnnián èrshí suì. Wǒ shì dàxuéshēng. Wǒ xiànzài xuéxí Hànyǔ. Rènshi nǐ hěn gāoxìng!",
+  "model_bn": "হ্যালো! আমার নাম শিয়াওমিং। এ বছর আমার বয়স বিশ। আমি বিশ্ববিদ্যালয়ের শিক্ষার্থী। আমি এখন চীনা ভাষা শিখছি। তোমার সঙ্গে পরিচিত হয়ে খুব খুশি হলাম!",
+  "suggested_length": 20,
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "PAR-002",
+  "level": 1,
+  "lesson_id": "L1-03",
+  "title_bn": "আমার পরিবার",
+  "task_bn": "পরিবারে কয়জন আছে, কে কী করে তা লিখুন।",
+  "keywords": [
+   "我家",
+   "口",
+   "工作",
+   "喜欢"
+  ],
+  "outline_bn": [
+   "মোট কয়জন",
+   "বাবা-মা কী করেন",
+   "ভাইবোন",
+   "কে কী পছন্দ করে"
+  ],
+  "model_zh": "我家有四口人。爸爸是老师，妈妈是医生，她在医院工作。我有一个弟弟，他是小学生，他喜欢看书。我爱我的家人。",
+  "model_pinyin": "Wǒ jiā yǒu sì kǒu rén. Bàba shì lǎoshī, māma shì yīshēng, tā zài yīyuàn gōngzuò. Wǒ yǒu yī gè dìdi, tā shì xiǎoxuéshēng, tā xǐhuan kàn shū. Wǒ ài wǒ de jiārén.",
+  "model_bn": "আমার পরিবারে চারজন মানুষ। বাবা শিক্ষক, মা চিকিৎসক, তিনি হাসপাতালে কাজ করেন। আমার একটি ছোট ভাই আছে, সে প্রাথমিকে পড়ে, বই পড়তে পছন্দ করে। আমি আমার পরিবারকে ভালোবাসি।",
+  "suggested_length": 30,
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "PAR-003",
+  "level": 1,
+  "lesson_id": "L1-06",
+  "title_bn": "আমার একদিন",
+  "task_bn": "সকাল থেকে রাত পর্যন্ত কখন কী করেন তা লিখুন।",
+  "keywords": [
+   "点",
+   "起床",
+   "吃",
+   "睡觉"
+  ],
+  "outline_bn": [
+   "কখন ওঠেন",
+   "সকালে কী করেন",
+   "বিকেলে কী করেন",
+   "কখন ঘুমান"
+  ],
+  "model_zh": "我早上七点起床，七点半吃早饭。我八点去学校。下午我回家学习。晚上我看电视，十点半睡觉。",
+  "model_pinyin": "Wǒ zǎoshang qī diǎn qǐchuáng, qī diǎn bàn chī zǎofàn. Wǒ bā diǎn qù xuéxiào. Xiàwǔ wǒ huí jiā xuéxí. Wǎnshang wǒ kàn diànshì, shí diǎn bàn shuìjiào.",
+  "model_bn": "আমি সকাল সাতটায় উঠি, সাড়ে সাতটায় নাশতা খাই। আটটায় স্কুলে যাই। বিকেলে বাড়ি ফিরে পড়ি। রাতে টিভি দেখি, সাড়ে দশটায় ঘুমাই।",
+  "suggested_length": 30,
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "PAR-004",
+  "level": 1,
+  "lesson_id": "L1-08",
+  "title_bn": "দোকানে কেনাকাটা",
+  "task_bn": "কোথায় গিয়ে কী কিনলেন, দাম কেমন ছিল তা লিখুন।",
+  "keywords": [
+   "去",
+   "买了",
+   "块",
+   "便宜"
+  ],
+  "outline_bn": [
+   "কখন কোথায় গেলেন",
+   "কী কিনলেন",
+   "দাম কত",
+   "কেমন লাগল"
+  ],
+  "model_zh": "昨天我去商店买东西。我买了一件衣服和两本书。衣服一百块，很便宜。我很喜欢这件衣服。",
+  "model_pinyin": "Zuótiān wǒ qù shāngdiàn mǎi dōngxi. Wǒ mǎi le yī jiàn yīfu hé liǎng běn shū. Yīfu yī bǎi kuài, hěn piányi. Wǒ hěn xǐhuan zhè jiàn yīfu.",
+  "model_bn": "গতকাল আমি দোকানে জিনিস কিনতে গিয়েছিলাম। একটি পোশাক ও দুটি বই কিনেছি। পোশাকটির দাম একশ ইউয়ান, খুব সস্তা। পোশাকটি আমার খুব পছন্দ।",
+  "suggested_length": 30,
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "PAR-005",
+  "level": 2,
+  "lesson_id": "L2-09",
+  "title_bn": "আমার শখ",
+  "task_bn": "আপনার শখ কী, কখন করেন, কেন ভালো লাগে তা লিখুন।",
+  "keywords": [
+   "爱好",
+   "经常",
+   "因为",
+   "得"
+  ],
+  "outline_bn": [
+   "কী শখ",
+   "কতবার করেন",
+   "কার সঙ্গে",
+   "কেন ভালো লাগে"
+  ],
+  "model_zh": "我的爱好是跑步。我经常早上跟哥哥一起跑步。哥哥跑得很快，我跑得有点儿慢。我喜欢跑步，因为运动对身体很好。",
+  "model_pinyin": "Wǒ de àihào shì pǎobù. Wǒ jīngcháng zǎoshang gēn gēge yìqǐ pǎobù. Gēge pǎo de hěn kuài, wǒ pǎo de yǒudiǎnr màn. Wǒ xǐhuan pǎobù, yīnwèi yùndòng duì shēntǐ hěn hǎo.",
+  "model_bn": "আমার শখ দৌড়ানো। আমি প্রায়ই সকালে বড় ভাইয়ের সঙ্গে দৌড়াই। বড় ভাই জোরে দৌড়ায়, আমি একটু ধীরে। আমি দৌড়াতে পছন্দ করি, কারণ ব্যায়াম শরীরের জন্য ভালো।",
+  "suggested_length": 50,
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "PAR-006",
+  "level": 2,
+  "lesson_id": "L2-06",
+  "title_bn": "ভ্রমণের পরিকল্পনা",
+  "task_bn": "কোথায় যেতে চান, কীভাবে যাবেন, কী করবেন তা লিখুন।",
+  "keywords": [
+   "旅游",
+   "坐",
+   "准备",
+   "希望"
+  ],
+  "outline_bn": [
+   "কোথায়",
+   "কার সঙ্গে",
+   "কীভাবে",
+   "কী দেখতে চান"
+  ],
+  "model_zh": "我想去中国旅游。我准备跟朋友一起坐飞机去。我们想坐火车，也想吃中国菜。现在我每天学习汉语。我希望快点儿去中国。",
+  "model_pinyin": "Wǒ xiǎng qù Zhōngguó lǚyóu. Wǒ zhǔnbèi gēn péngyou yìqǐ zuò fēijī qù. Wǒmen xiǎng zuò huǒchē, yě xiǎng chī Zhōngguó cài. Xiànzài wǒ měi tiān xuéxí Hànyǔ. Wǒ xīwàng kuài diǎnr qù Zhōngguó.",
+  "model_bn": "আমি চীনে বেড়াতে যেতে চাই। বন্ধুর সঙ্গে বিমানে যাওয়ার পরিকল্পনা করছি। আমরা ট্রেনে চড়তে চাই, চীনা খাবারও খেতে চাই। এখন আমি প্রতিদিন চীনা শিখি। আশা করি তাড়াতাড়ি চীনে যাব।",
+  "suggested_length": 50,
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "PAR-007",
+  "level": 2,
+  "lesson_id": "L2-01",
+  "title_bn": "অসুস্থতার দিন",
+  "task_bn": "কী হয়েছিল, কে সাহায্য করেছে, এখন কেমন আছেন তা লিখুন।",
+  "keywords": [
+   "疼",
+   "医院",
+   "药",
+   "已经"
+  ],
+  "outline_bn": [
+   "কী সমস্যা",
+   "কোথায় গেলেন",
+   "ডাক্তার কী বললেন",
+   "এখন কেমন"
+  ],
+  "model_zh": "昨天我头疼，很不舒服。妈妈跟我一起去了医院。医生给了我一些药，让我多喝水。我吃了药就睡觉了。今天我已经好了。",
+  "model_pinyin": "Zuótiān wǒ tóu téng, hěn bù shūfu. Māma gēn wǒ yìqǐ qù le yīyuàn. Yīshēng gěi le wǒ yìxiē yào, ràng wǒ duō hē shuǐ. Wǒ chī le yào jiù shuìjiào le. Jīntiān wǒ yǐjīng hǎo le.",
+  "model_bn": "গতকাল আমার মাথাব্যথা ছিল, খুব খারাপ লাগছিল। মা আমার সঙ্গে হাসপাতালে গিয়েছিলেন। ডাক্তার কিছু ওষুধ দিলেন, বেশি পানি খেতে বললেন। ওষুধ খেয়েই ঘুমিয়ে পড়ি। আজ আমি ভালো হয়ে গেছি।",
+  "suggested_length": 50,
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "PAR-008",
+  "level": 2,
+  "lesson_id": "L2-02",
+  "title_bn": "আমার ভালো বন্ধু",
+  "task_bn": "বন্ধুটি দেখতে কেমন, আপনারা একসঙ্গে কী করেন তা লিখুন।",
+  "keywords": [
+   "个子",
+   "比",
+   "一起",
+   "虽然"
+  ],
+  "outline_bn": [
+   "নাম",
+   "দেখতে কেমন",
+   "কী করেন",
+   "কেন ভালো লাগে"
+  ],
+  "model_zh": "我的好朋友叫小天。她个子很高，比我高。我们经常一起学习，一起去游泳。虽然她很忙，但是她经常帮我。我很喜欢她。",
+  "model_pinyin": "Wǒ de hǎo péngyou jiào Xiǎotiān. Tā gèzi hěn gāo, bǐ wǒ gāo. Wǒmen jīngcháng yìqǐ xuéxí, yìqǐ qù yóuyǒng. Suīrán tā hěn máng, dànshì tā jīngcháng bāng wǒ. Wǒ hěn xǐhuan tā.",
+  "model_bn": "আমার ভালো বন্ধুর নাম শিয়াওথিয়ান। সে বেশ লম্বা, আমার চেয়ে লম্বা। আমরা প্রায়ই একসঙ্গে পড়ি, সাঁতার কাটতে যাই। সে ব্যস্ত হলেও প্রায়ই আমাকে সাহায্য করে। আমি তাকে খুব পছন্দ করি।",
+  "suggested_length": 50,
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "PAR-009",
+  "level": 3,
+  "lesson_id": "L3-04",
+  "title_bn": "আমার শহর",
+  "task_bn": "শহরটি কোথায়, কী কী আছে, আপনার কেন ভালো লাগে তা লিখুন।",
+  "keywords": [
+   "城市",
+   "附近",
+   "方便",
+   "变化",
+   "而且"
+  ],
+  "outline_bn": [
+   "কেমন শহর",
+   "বাসার আশপাশে কী আছে",
+   "যাতায়াত",
+   "কী বদলেছে",
+   "আপনার মত"
+  ],
+  "model_zh": "我住在一个很大的城市。我家附近有公园、银行和图书馆，生活很方便。这几年，这个城市变化很大。以前路上的车很少，现在车越来越多，而且还有了地铁。周末的时候，我喜欢去公园锻炼。我很喜欢这里。",
+  "model_pinyin": "Wǒ zhù zài yī gè hěn dà de chéngshì. Wǒ jiā fùjìn yǒu gōngyuán, yínháng hé túshūguǎn, shēnghuó hěn fāngbiàn. Zhè jǐ nián, zhège chéngshì biànhuà hěn dà. Yǐqián lùshang de chē hěn shǎo, xiànzài chē yuè lái yuè duō, érqiě hái yǒu le dìtiě. Zhōumò de shíhou, wǒ xǐhuan qù gōngyuán duànliàn. Wǒ hěn xǐhuan zhèlǐ.",
+  "model_bn": "আমি একটি বড় শহরে থাকি। বাড়ির আশপাশে পার্ক, ব্যাংক ও গ্রন্থাগার আছে, জীবন খুব সুবিধাজনক। এই কয়েক বছরে শহরটির অনেক পরিবর্তন হয়েছে। আগে রাস্তায় গাড়ি কম ছিল, এখন গাড়ি বাড়ছে, মেট্রোও হয়েছে। সপ্তাহান্তে আমি পার্কে শরীরচর্চা করতে পছন্দ করি। জায়গাটি আমার খুব প্রিয়।",
+  "suggested_length": 80,
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "PAR-010",
+  "level": 3,
+  "lesson_id": "L3-15",
+  "title_bn": "চীনা শেখার অভিজ্ঞতা",
+  "task_bn": "কখন শুরু করলেন, কী কঠিন, কীভাবে সমাধান করলেন তা লিখুন।",
+  "keywords": [
+   "开始",
+   "难",
+   "办法",
+   "坚持",
+   "提高"
+  ],
+  "outline_bn": [
+   "কখন শুরু",
+   "কী কঠিন লেগেছে",
+   "কী উপায় বের করলেন",
+   "ফল",
+   "পরামর্শ"
+  ],
+  "model_zh": "我是去年开始学习汉语的。刚开始的时候，我觉得汉字特别难，总是记不住。后来我想出了一个办法：每天写十个汉字，再用它们写句子。我还常常听汉语节目。坚持了一年以后，我的水平提高了很多。我认为，只要努力，就能学好汉语。",
+  "model_pinyin": "Wǒ shì qùnián kāishǐ xuéxí Hànyǔ de. Gāng kāishǐ de shíhou, wǒ juéde Hànzì tèbié nán, zǒngshì jì bù zhù. Hòulái wǒ xiǎng chū le yī gè bànfǎ: Měi tiān xiě shí gè Hànzì, zài yòng tāmen xiě jùzi. Wǒ hái chángcháng tīng Hànyǔ jiémù. Jiānchí le yī nián yǐhòu, wǒ de shuǐpíng tígāo le hěn duō. Wǒ rènwéi, zhǐyào nǔlì, jiù néng xué hǎo Hànyǔ.",
+  "model_bn": "আমি গত বছর চীনা শেখা শুরু করেছি। শুরুতে চীনা অক্ষর ভীষণ কঠিন লাগত, মনে থাকত না। পরে একটি উপায় বের করলাম: প্রতিদিন দশটি অক্ষর লেখা, তারপর সেগুলো দিয়ে বাক্য লেখা। প্রায়ই চীনা অনুষ্ঠানও শুনি। এক বছর লেগে থাকার পর আমার মান অনেক বেড়েছে। আমার মতে, চেষ্টা করলেই চীনা ভালো শেখা যায়।",
+  "suggested_length": 80,
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "PAR-011",
+  "level": 3,
+  "lesson_id": "L3-17",
+  "title_bn": "ছুটি চেয়ে ইমেইল",
+  "task_bn": "ম্যানেজার বা শিক্ষককে ছুটি চেয়ে ছোট একটি ইমেইল লিখুন।",
+  "keywords": [
+   "您好",
+   "请",
+   "因为",
+   "帮忙",
+   "谢谢"
+  ],
+  "outline_bn": [
+   "সম্বোধন",
+   "কবে ছুটি চান",
+   "কারণ",
+   "আপনার কাজের কী হবে",
+   "ধন্যবাদ"
+  ],
+  "model_zh": "经理，您好！我明天想请一天假，因为我感冒了，还有点儿发烧，需要去医院检查一下。明天下午的会议我不能参加了，我已经请同事帮忙。如果有重要的事情，请给我打电话。谢谢您！",
+  "model_pinyin": "Jīnglǐ, nín hǎo! Wǒ míngtiān xiǎng qǐng yī tiān jiǎ, yīnwèi wǒ gǎnmào le, hái yǒudiǎnr fāshāo, xūyào qù yīyuàn jiǎnchá yíxià. Míngtiān xiàwǔ de huìyì wǒ bù néng cānjiā le, wǒ yǐjīng qǐng tóngshì bāngmáng. Rúguǒ yǒu zhòngyào de shìqing, qǐng gěi wǒ dǎ diànhuà. Xièxie nín!",
+  "model_bn": "ম্যানেজার, শুভেচ্ছা! আমি কাল একদিনের ছুটি চাই, কারণ আমার সর্দি হয়েছে, একটু জ্বরও আছে, হাসপাতালে দেখানো দরকার। কাল বিকেলের সভায় থাকতে পারব না, সহকর্মীকে সাহায্য করতে বলেছি। জরুরি কিছু হলে আমাকে ফোন করবেন। আপনাকে ধন্যবাদ!",
+  "suggested_length": 80,
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "PAR-012",
+  "level": 3,
+  "lesson_id": "L3-21",
+  "title_bn": "একটি ভালো অভ্যাস",
+  "task_bn": "আপনার একটি ভালো অভ্যাস ও তার উপকার নিয়ে লিখুন।",
+  "keywords": [
+   "习惯",
+   "每天",
+   "为了",
+   "如果",
+   "重要"
+  ],
+  "outline_bn": [
+   "কী অভ্যাস",
+   "কবে থেকে",
+   "কীভাবে করেন",
+   "কী উপকার",
+   "আপনার মত"
+  ],
+  "model_zh": "我有一个好习惯，就是每天早上锻炼身体。为了健康，我六点就起床，先去公园跑步，然后回家洗澡、吃早饭。如果下雨，我就在家里运动。坚持了半年以后，我瘦了，也很少感冒。我觉得健康比什么都重要。",
+  "model_pinyin": "Wǒ yǒu yī gè hǎo xíguàn, jiù shì měi tiān zǎoshang duànliàn shēntǐ. Wèile jiànkāng, wǒ liù diǎn jiù qǐchuáng, xiān qù gōngyuán pǎobù, ránhòu huí jiā xǐzǎo, chī zǎofàn. Rúguǒ xià yǔ, wǒ jiù zài jiā lǐ yùndòng. Jiānchí le bàn nián yǐhòu, wǒ shòu le, yě hěn shǎo gǎnmào. Wǒ juéde jiànkāng bǐ shénme dōu zhòngyào.",
+  "model_bn": "আমার একটি ভালো অভ্যাস আছে: প্রতিদিন সকালে শরীরচর্চা করা। সুস্থ থাকার জন্য আমি ছয়টাতেই উঠি, আগে পার্কে দৌড়াই, তারপর বাড়ি ফিরে গোসল করে নাশতা খাই। বৃষ্টি হলে বাড়িতেই ব্যায়াম করি। ছয় মাস লেগে থাকার পর আমি রোগা হয়েছি, সর্দিও খুব কম হয়। আমার মতে সুস্থতা সবকিছুর চেয়ে গুরুত্বপূর্ণ।",
+  "suggested_length": 80,
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ }
+]

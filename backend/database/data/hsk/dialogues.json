@@ -1,0 +1,1264 @@
+[
+ {
+  "id": "DLG-1-001",
+  "level": 1,
+  "lesson_id": "L1-01",
+  "title_zh": "认识新朋友",
+  "title_pinyin": "Rènshi xīn péngyou",
+  "title_bn": "নতুন বন্ধুর সঙ্গে পরিচয়",
+  "lines": [
+   {
+    "speaker": "A",
+    "zh": "你好！你叫什么名字？",
+    "pinyin": "Nǐ hǎo! Nǐ jiào shénme míngzi?",
+    "bn": "হ্যালো! তোমার নাম কী?",
+    "audio": "AUD-DLG-1-001-1"
+   },
+   {
+    "speaker": "B",
+    "zh": "你好！我叫小明。你呢？",
+    "pinyin": "Nǐ hǎo! Wǒ jiào Xiǎomíng. Nǐ ne?",
+    "bn": "হ্যালো! আমার নাম শিয়াওমিং। আর তুমি?",
+    "audio": "AUD-DLG-1-001-2"
+   },
+   {
+    "speaker": "A",
+    "zh": "我叫小天。你是学生吗？",
+    "pinyin": "Wǒ jiào Xiǎotiān. Nǐ shì xuéshēng ma?",
+    "bn": "আমার নাম শিয়াওথিয়ান। তুমি কি শিক্ষার্থী?",
+    "audio": "AUD-DLG-1-001-3"
+   },
+   {
+    "speaker": "B",
+    "zh": "是，我是大学生。你呢？",
+    "pinyin": "Shì, wǒ shì dàxuéshēng. Nǐ ne?",
+    "bn": "হ্যাঁ, আমি বিশ্ববিদ্যালয়ের শিক্ষার্থী। আর তুমি?",
+    "audio": "AUD-DLG-1-001-4"
+   },
+   {
+    "speaker": "A",
+    "zh": "我也是学生。认识你很高兴！",
+    "pinyin": "Wǒ yě shì xuéshēng. Rènshi nǐ hěn gāoxìng!",
+    "bn": "আমিও শিক্ষার্থী। তোমার সঙ্গে পরিচিত হয়ে খুব খুশি হলাম!",
+    "audio": "AUD-DLG-1-001-5"
+   }
+  ],
+  "questions": [
+   {
+    "q_bn": "শিয়াওমিং কী করে?",
+    "options": [
+     "বিশ্ববিদ্যালয়ে পড়ে",
+     "স্কুলে পড়ায়",
+     "হাসপাতালে কাজ করে"
+    ],
+    "answer": 0
+   },
+   {
+    "q_bn": "প্রথমে কে কথা বলেছে?",
+    "options": [
+     "শিয়াওথিয়ান",
+     "শিয়াওমিং",
+     "একজন শিক্ষক"
+    ],
+    "answer": 0
+   }
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "DLG-1-002",
+  "level": 1,
+  "lesson_id": "L1-05",
+  "title_zh": "今天星期几？",
+  "title_pinyin": "Jīntiān xīngqījǐ?",
+  "title_bn": "আজ কী বার?",
+  "lines": [
+   {
+    "speaker": "A",
+    "zh": "今天星期几？",
+    "pinyin": "Jīntiān xīngqījǐ?",
+    "bn": "আজ কী বার?",
+    "audio": "AUD-DLG-1-002-1"
+   },
+   {
+    "speaker": "B",
+    "zh": "今天星期五。",
+    "pinyin": "Jīntiān xīngqīwǔ.",
+    "bn": "আজ শুক্রবার।",
+    "audio": "AUD-DLG-1-002-2"
+   },
+   {
+    "speaker": "A",
+    "zh": "你下午有课吗？",
+    "pinyin": "Nǐ xiàwǔ yǒu kè ma?",
+    "bn": "বিকেলে কি তোমার ক্লাস আছে?",
+    "audio": "AUD-DLG-1-002-3"
+   },
+   {
+    "speaker": "B",
+    "zh": "没有。我三点去看电影，你去吗？",
+    "pinyin": "Méiyǒu. Wǒ sān diǎn qù kàn diànyǐng, nǐ qù ma?",
+    "bn": "না। আমি তিনটায় সিনেমা দেখতে যাব, তুমি যাবে?",
+    "audio": "AUD-DLG-1-002-4"
+   },
+   {
+    "speaker": "A",
+    "zh": "好，我也想去！",
+    "pinyin": "Hǎo, wǒ yě xiǎng qù!",
+    "bn": "আচ্ছা, আমিও যেতে চাই!",
+    "audio": "AUD-DLG-1-002-5"
+   }
+  ],
+  "questions": [
+   {
+    "q_bn": "আজ কী বার?",
+    "options": [
+     "শুক্রবার",
+     "বৃহস্পতিবার",
+     "শনিবার"
+    ],
+    "answer": 0
+   },
+   {
+    "q_bn": "তারা কখন সিনেমা দেখতে যাবে?",
+    "options": [
+     "তিনটায়",
+     "পাঁচটায়",
+     "দুইটায়"
+    ],
+    "answer": 0
+   }
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "DLG-1-003",
+  "level": 1,
+  "lesson_id": "L1-07",
+  "title_zh": "在饭店",
+  "title_pinyin": "Zài fàndiàn",
+  "title_bn": "রেস্তোরাঁয়",
+  "lines": [
+   {
+    "speaker": "A",
+    "zh": "你想吃什么？",
+    "pinyin": "Nǐ xiǎng chī shénme?",
+    "bn": "তুমি কী খেতে চাও?",
+    "audio": "AUD-DLG-1-003-1"
+   },
+   {
+    "speaker": "B",
+    "zh": "我想吃饺子。你呢？",
+    "pinyin": "Wǒ xiǎng chī jiǎozi. Nǐ ne?",
+    "bn": "আমি জিয়াওজি খেতে চাই। আর তুমি?",
+    "audio": "AUD-DLG-1-003-2"
+   },
+   {
+    "speaker": "A",
+    "zh": "我吃面条儿。你喝茶吗？",
+    "pinyin": "Wǒ chī miàntiáor. Nǐ hē chá ma?",
+    "bn": "আমি নুডলস খাব। তুমি কি চা খাবে?",
+    "audio": "AUD-DLG-1-003-3"
+   },
+   {
+    "speaker": "B",
+    "zh": "我不喝茶，我喝水。",
+    "pinyin": "Wǒ bù hē chá, wǒ hē shuǐ.",
+    "bn": "আমি চা খাব না, পানি খাব।",
+    "audio": "AUD-DLG-1-003-4"
+   },
+   {
+    "speaker": "A",
+    "zh": "好的。",
+    "pinyin": "Hǎo de.",
+    "bn": "আচ্ছা।",
+    "audio": "AUD-DLG-1-003-5"
+   }
+  ],
+  "questions": [
+   {
+    "q_bn": "দ্বিতীয় জন কী খেতে চায়?",
+    "options": [
+     "জিয়াওজি",
+     "নুডলস",
+     "ভাত"
+    ],
+    "answer": 0
+   },
+   {
+    "q_bn": "দ্বিতীয় জন কী পান করবে?",
+    "options": [
+     "পানি",
+     "চা",
+     "দুধ"
+    ],
+    "answer": 0
+   }
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "DLG-1-004",
+  "level": 1,
+  "lesson_id": "L1-08",
+  "title_zh": "买衣服",
+  "title_pinyin": "Mǎi yīfu",
+  "title_bn": "পোশাক কেনা",
+  "lines": [
+   {
+    "speaker": "A",
+    "zh": "你好，这件衣服多少钱？",
+    "pinyin": "Nǐ hǎo, zhè jiàn yīfu duōshao qián?",
+    "bn": "হ্যালো, এই পোশাকটির দাম কত?",
+    "audio": "AUD-DLG-1-004-1"
+   },
+   {
+    "speaker": "B",
+    "zh": "三百块。",
+    "pinyin": "Sān bǎi kuài.",
+    "bn": "তিনশ ইউয়ান।",
+    "audio": "AUD-DLG-1-004-2"
+   },
+   {
+    "speaker": "A",
+    "zh": "太贵了！那件呢？",
+    "pinyin": "Tài guì le! Nà jiàn ne?",
+    "bn": "অনেক দাম! আর ওটি?",
+    "audio": "AUD-DLG-1-004-3"
+   },
+   {
+    "speaker": "B",
+    "zh": "那件便宜，一百二十块。",
+    "pinyin": "Nà jiàn piányi, yī bǎi èrshí kuài.",
+    "bn": "ওটি সস্তা, একশ বিশ ইউয়ান।",
+    "audio": "AUD-DLG-1-004-4"
+   },
+   {
+    "speaker": "A",
+    "zh": "好，我买那件。",
+    "pinyin": "Hǎo, wǒ mǎi nà jiàn.",
+    "bn": "আচ্ছা, আমি ওটি কিনব।",
+    "audio": "AUD-DLG-1-004-5"
+   }
+  ],
+  "questions": [
+   {
+    "q_bn": "প্রথম পোশাকটির দাম কত?",
+    "options": [
+     "তিনশ ইউয়ান",
+     "একশ বিশ ইউয়ান",
+     "দুইশ ইউয়ান"
+    ],
+    "answer": 0
+   },
+   {
+    "q_bn": "ক্রেতা কোন পোশাকটি কিনল?",
+    "options": [
+     "সস্তাটি",
+     "দামিটি",
+     "কোনোটিই না"
+    ],
+    "answer": 0
+   }
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "DLG-1-005",
+  "level": 1,
+  "lesson_id": "L1-10",
+  "title_zh": "医院在哪儿？",
+  "title_pinyin": "Yīyuàn zài nǎr?",
+  "title_bn": "হাসপাতাল কোথায়?",
+  "lines": [
+   {
+    "speaker": "A",
+    "zh": "请问，医院在哪儿？",
+    "pinyin": "Qǐngwèn, yīyuàn zài nǎr?",
+    "bn": "মাফ করবেন, হাসপাতালটি কোথায়?",
+    "audio": "AUD-DLG-1-005-1"
+   },
+   {
+    "speaker": "B",
+    "zh": "在学校后边。",
+    "pinyin": "Zài xuéxiào hòubian.",
+    "bn": "স্কুলের পেছনে।",
+    "audio": "AUD-DLG-1-005-2"
+   },
+   {
+    "speaker": "A",
+    "zh": "怎么去？",
+    "pinyin": "Zěnme qù?",
+    "bn": "কীভাবে যাব?",
+    "audio": "AUD-DLG-1-005-3"
+   },
+   {
+    "speaker": "B",
+    "zh": "你坐出租车去吧，十分钟到。",
+    "pinyin": "Nǐ zuò chūzūchē qù ba, shí fēnzhōng dào.",
+    "bn": "ট্যাক্সিতে যান, দশ মিনিটে পৌঁছে যাবেন।",
+    "audio": "AUD-DLG-1-005-4"
+   },
+   {
+    "speaker": "A",
+    "zh": "谢谢你！",
+    "pinyin": "Xièxie nǐ!",
+    "bn": "ধন্যবাদ!",
+    "audio": "AUD-DLG-1-005-5"
+   },
+   {
+    "speaker": "B",
+    "zh": "不客气。",
+    "pinyin": "Bú kèqi.",
+    "bn": "স্বাগতম।",
+    "audio": "AUD-DLG-1-005-6"
+   }
+  ],
+  "questions": [
+   {
+    "q_bn": "হাসপাতালটি কোথায়?",
+    "options": [
+     "স্কুলের পেছনে",
+     "স্কুলের সামনে",
+     "স্কুলের ভেতরে"
+    ],
+    "answer": 0
+   },
+   {
+    "q_bn": "যেতে কত সময় লাগবে?",
+    "options": [
+     "দশ মিনিট",
+     "বিশ মিনিট",
+     "এক ঘণ্টা"
+    ],
+    "answer": 0
+   }
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "DLG-1-006",
+  "level": 1,
+  "lesson_id": "L1-13",
+  "title_zh": "打电话",
+  "title_pinyin": "Dǎ diànhuà",
+  "title_bn": "ফোন করা",
+  "lines": [
+   {
+    "speaker": "A",
+    "zh": "喂，你好！小明在家吗？",
+    "pinyin": "Wèi, nǐ hǎo! Xiǎomíng zài jiā ma?",
+    "bn": "হ্যালো! শিয়াওমিং কি বাড়িতে আছে?",
+    "audio": "AUD-DLG-1-006-1"
+   },
+   {
+    "speaker": "B",
+    "zh": "他不在家，他去学校了。",
+    "pinyin": "Tā bù zài jiā, tā qù xuéxiào le.",
+    "bn": "সে বাড়িতে নেই, স্কুলে গেছে।",
+    "audio": "AUD-DLG-1-006-2"
+   },
+   {
+    "speaker": "A",
+    "zh": "他几点回家？",
+    "pinyin": "Tā jǐ diǎn huí jiā?",
+    "bn": "সে কয়টায় বাড়ি ফিরবে?",
+    "audio": "AUD-DLG-1-006-3"
+   },
+   {
+    "speaker": "B",
+    "zh": "下午五点。",
+    "pinyin": "Xiàwǔ wǔ diǎn.",
+    "bn": "বিকেল পাঁচটায়।",
+    "audio": "AUD-DLG-1-006-4"
+   },
+   {
+    "speaker": "A",
+    "zh": "好的，谢谢。再见！",
+    "pinyin": "Hǎo de, xièxie. Zàijiàn!",
+    "bn": "আচ্ছা, ধন্যবাদ। বিদায়!",
+    "audio": "AUD-DLG-1-006-5"
+   }
+  ],
+  "questions": [
+   {
+    "q_bn": "শিয়াওমিং এখন কোথায়?",
+    "options": [
+     "স্কুলে",
+     "বাড়িতে",
+     "দোকানে"
+    ],
+    "answer": 0
+   },
+   {
+    "q_bn": "সে কখন বাড়ি ফিরবে?",
+    "options": [
+     "বিকেল পাঁচটায়",
+     "দুপুর বারোটায়",
+     "রাত আটটায়"
+    ],
+    "answer": 0
+   }
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "DLG-2-001",
+  "level": 2,
+  "lesson_id": "L2-01",
+  "title_zh": "我头疼",
+  "title_pinyin": "Wǒ tóu téng",
+  "title_bn": "আমার মাথাব্যথা",
+  "lines": [
+   {
+    "speaker": "A",
+    "zh": "你怎么了？",
+    "pinyin": "Nǐ zěnme le?",
+    "bn": "তোমার কী হয়েছে?",
+    "audio": "AUD-DLG-2-001-1"
+   },
+   {
+    "speaker": "B",
+    "zh": "我头疼，身体不舒服。",
+    "pinyin": "Wǒ tóu téng, shēntǐ bù shūfu.",
+    "bn": "আমার মাথাব্যথা, শরীর ভালো লাগছে না।",
+    "audio": "AUD-DLG-2-001-2"
+   },
+   {
+    "speaker": "A",
+    "zh": "你吃药了吗？",
+    "pinyin": "Nǐ chī yào le ma?",
+    "bn": "তুমি কি ওষুধ খেয়েছ?",
+    "audio": "AUD-DLG-2-001-3"
+   },
+   {
+    "speaker": "B",
+    "zh": "还没有。",
+    "pinyin": "Hái méiyǒu.",
+    "bn": "এখনও না।",
+    "audio": "AUD-DLG-2-001-4"
+   },
+   {
+    "speaker": "A",
+    "zh": "我跟你一起去医院吧。",
+    "pinyin": "Wǒ gēn nǐ yìqǐ qù yīyuàn ba.",
+    "bn": "চলো, আমি তোমার সঙ্গে হাসপাতালে যাই।",
+    "audio": "AUD-DLG-2-001-5"
+   },
+   {
+    "speaker": "B",
+    "zh": "好，谢谢你！",
+    "pinyin": "Hǎo, xièxie nǐ!",
+    "bn": "আচ্ছা, ধন্যবাদ!",
+    "audio": "AUD-DLG-2-001-6"
+   }
+  ],
+  "questions": [
+   {
+    "q_bn": "দ্বিতীয় জনের কী সমস্যা?",
+    "options": [
+     "মাথাব্যথা",
+     "দাঁতে ব্যথা",
+     "পায়ে ব্যথা"
+    ],
+    "answer": 0
+   },
+   {
+    "q_bn": "তারা এখন কী করবে?",
+    "options": [
+     "হাসপাতালে যাবে",
+     "ওষুধের দোকানে যাবে",
+     "বাড়িতে ঘুমাবে"
+    ],
+    "answer": 0
+   }
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "DLG-2-002",
+  "level": 2,
+  "lesson_id": "L2-03",
+  "title_zh": "买裤子",
+  "title_pinyin": "Mǎi kùzi",
+  "title_bn": "প্যান্ট কেনা",
+  "lines": [
+   {
+    "speaker": "A",
+    "zh": "您想买什么？",
+    "pinyin": "Nín xiǎng mǎi shénme?",
+    "bn": "আপনি কী কিনতে চান?",
+    "audio": "AUD-DLG-2-002-1"
+   },
+   {
+    "speaker": "B",
+    "zh": "我想买一条裤子。",
+    "pinyin": "Wǒ xiǎng mǎi yī tiáo kùzi.",
+    "bn": "আমি একটি প্যান্ট কিনতে চাই।",
+    "audio": "AUD-DLG-2-002-2"
+   },
+   {
+    "speaker": "A",
+    "zh": "您喜欢什么颜色？",
+    "pinyin": "Nín xǐhuan shénme yánsè?",
+    "bn": "আপনার কোন রং পছন্দ?",
+    "audio": "AUD-DLG-2-002-3"
+   },
+   {
+    "speaker": "B",
+    "zh": "黑色的。这条有点儿长。",
+    "pinyin": "Hēisè de. Zhè tiáo yǒudiǎnr cháng.",
+    "bn": "কালো। এটি একটু লম্বা।",
+    "audio": "AUD-DLG-2-002-4"
+   },
+   {
+    "speaker": "A",
+    "zh": "那您看看这条。",
+    "pinyin": "Nà nín kànkan zhè tiáo.",
+    "bn": "তাহলে এটি দেখুন।",
+    "audio": "AUD-DLG-2-002-5"
+   },
+   {
+    "speaker": "B",
+    "zh": "这条不错，我就买这条。",
+    "pinyin": "Zhè tiáo búcuò, wǒ jiù mǎi zhè tiáo.",
+    "bn": "এটি বেশ ভালো, এটিই কিনব।",
+    "audio": "AUD-DLG-2-002-6"
+   }
+  ],
+  "questions": [
+   {
+    "q_bn": "ক্রেতা কোন রঙের প্যান্ট চায়?",
+    "options": [
+     "কালো",
+     "সাদা",
+     "লাল"
+    ],
+    "answer": 0
+   },
+   {
+    "q_bn": "প্রথম প্যান্টটির সমস্যা কী ছিল?",
+    "options": [
+     "একটু লম্বা",
+     "দাম বেশি",
+     "রং ভালো না"
+    ],
+    "answer": 0
+   }
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "DLG-2-003",
+  "level": 2,
+  "lesson_id": "L2-04",
+  "title_zh": "点菜",
+  "title_pinyin": "Diǎn cài",
+  "title_bn": "খাবার অর্ডার করা",
+  "lines": [
+   {
+    "speaker": "A",
+    "zh": "你来点菜吧。",
+    "pinyin": "Nǐ lái diǎn cài ba.",
+    "bn": "তুমিই খাবার অর্ডার করো।",
+    "audio": "AUD-DLG-2-003-1"
+   },
+   {
+    "speaker": "B",
+    "zh": "你想吃鱼还是吃肉？",
+    "pinyin": "Nǐ xiǎng chī yú háishi chī ròu?",
+    "bn": "তুমি মাছ খাবে, নাকি মাংস?",
+    "audio": "AUD-DLG-2-003-2"
+   },
+   {
+    "speaker": "A",
+    "zh": "我想吃鱼。",
+    "pinyin": "Wǒ xiǎng chī yú.",
+    "bn": "আমি মাছ খেতে চাই।",
+    "audio": "AUD-DLG-2-003-3"
+   },
+   {
+    "speaker": "B",
+    "zh": "好。你喝过这儿的绿茶吗？",
+    "pinyin": "Hǎo. Nǐ hē guo zhèr de lǜchá ma?",
+    "bn": "আচ্ছা। তুমি কি এখানকার সবুজ চা খেয়েছ?",
+    "audio": "AUD-DLG-2-003-4"
+   },
+   {
+    "speaker": "A",
+    "zh": "没喝过。",
+    "pinyin": "Méi hē guo.",
+    "bn": "খাইনি।",
+    "audio": "AUD-DLG-2-003-5"
+   },
+   {
+    "speaker": "B",
+    "zh": "那我们喝一杯吧，很不错。",
+    "pinyin": "Nà wǒmen hē yī bēi ba, hěn búcuò.",
+    "bn": "তাহলে চলো এক কাপ খাই, বেশ ভালো।",
+    "audio": "AUD-DLG-2-003-6"
+   }
+  ],
+  "questions": [
+   {
+    "q_bn": "প্রথম জন কী খেতে চায়?",
+    "options": [
+     "মাছ",
+     "মাংস",
+     "জিয়াওজি"
+    ],
+    "answer": 0
+   },
+   {
+    "q_bn": "তারা কী পান করবে?",
+    "options": [
+     "সবুজ চা",
+     "লাল চা",
+     "কফি"
+    ],
+    "answer": 0
+   }
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "DLG-2-004",
+  "level": 2,
+  "lesson_id": "L2-06",
+  "title_zh": "去机场",
+  "title_pinyin": "Qù jīchǎng",
+  "title_bn": "বিমানবন্দরে যাওয়া",
+  "lines": [
+   {
+    "speaker": "A",
+    "zh": "去机场坐地铁还是打车？",
+    "pinyin": "Qù jīchǎng zuò dìtiě háishi dǎchē?",
+    "bn": "বিমানবন্দরে মেট্রোতে যাব, নাকি ট্যাক্সিতে?",
+    "audio": "AUD-DLG-2-004-1"
+   },
+   {
+    "speaker": "B",
+    "zh": "坐地铁吧，地铁比打车便宜。",
+    "pinyin": "Zuò dìtiě ba, dìtiě bǐ dǎchē piányi.",
+    "bn": "মেট্রোতে চলো, ট্যাক্সির চেয়ে সস্তা।",
+    "audio": "AUD-DLG-2-004-2"
+   },
+   {
+    "speaker": "A",
+    "zh": "要多长时间？",
+    "pinyin": "Yào duō cháng shíjiān?",
+    "bn": "কত সময় লাগবে?",
+    "audio": "AUD-DLG-2-004-3"
+   },
+   {
+    "speaker": "B",
+    "zh": "一个小时。",
+    "pinyin": "Yī gè xiǎoshí.",
+    "bn": "এক ঘণ্টা।",
+    "audio": "AUD-DLG-2-004-4"
+   },
+   {
+    "speaker": "A",
+    "zh": "那我们现在就走吧。",
+    "pinyin": "Nà wǒmen xiànzài jiù zǒu ba.",
+    "bn": "তাহলে চলো এখনই যাই।",
+    "audio": "AUD-DLG-2-004-5"
+   }
+  ],
+  "questions": [
+   {
+    "q_bn": "তারা কীভাবে যাবে?",
+    "options": [
+     "মেট্রোতে",
+     "ট্যাক্সিতে",
+     "বাসে"
+    ],
+    "answer": 0
+   },
+   {
+    "q_bn": "কেন তারা এভাবে যাবে?",
+    "options": [
+     "সস্তা বলে",
+     "কাছে বলে",
+     "আরামদায়ক বলে"
+    ],
+    "answer": 0
+   }
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "DLG-2-005",
+  "level": 2,
+  "lesson_id": "L2-08",
+  "title_zh": "你考得怎么样？",
+  "title_pinyin": "Nǐ kǎo de zěnmeyàng?",
+  "title_bn": "পরীক্ষা কেমন হলো?",
+  "lines": [
+   {
+    "speaker": "A",
+    "zh": "你考得怎么样？",
+    "pinyin": "Nǐ kǎo de zěnmeyàng?",
+    "bn": "তোমার পরীক্ষা কেমন হয়েছে?",
+    "audio": "AUD-DLG-2-005-1"
+   },
+   {
+    "speaker": "B",
+    "zh": "不太好，有两个题我写错了。",
+    "pinyin": "Bù tài hǎo, yǒu liǎng gè tí wǒ xiě cuò le.",
+    "bn": "তেমন ভালো না, দুটি প্রশ্ন ভুল লিখেছি।",
+    "audio": "AUD-DLG-2-005-2"
+   },
+   {
+    "speaker": "A",
+    "zh": "没关系，你已经学得很好了。",
+    "pinyin": "Méi guānxi, nǐ yǐjīng xué de hěn hǎo le.",
+    "bn": "কোনো সমস্যা নেই, তুমি এর মধ্যেই অনেক ভালো শিখেছ।",
+    "audio": "AUD-DLG-2-005-3"
+   },
+   {
+    "speaker": "B",
+    "zh": "谢谢你帮我。",
+    "pinyin": "Xièxie nǐ bāng wǒ.",
+    "bn": "আমাকে সাহায্য করার জন্য ধন্যবাদ।",
+    "audio": "AUD-DLG-2-005-4"
+   },
+   {
+    "speaker": "A",
+    "zh": "不客气，我们是好朋友。",
+    "pinyin": "Bú kèqi, wǒmen shì hǎo péngyou.",
+    "bn": "স্বাগতম, আমরা তো ভালো বন্ধু।",
+    "audio": "AUD-DLG-2-005-5"
+   }
+  ],
+  "questions": [
+   {
+    "q_bn": "কয়টি প্রশ্ন ভুল হয়েছে?",
+    "options": [
+     "দুটি",
+     "তিনটি",
+     "একটি"
+    ],
+    "answer": 0
+   },
+   {
+    "q_bn": "দুজনের সম্পর্ক কী?",
+    "options": [
+     "বন্ধু",
+     "শিক্ষক ও ছাত্র",
+     "ভাইবোন"
+    ],
+    "answer": 0
+   }
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "DLG-2-006",
+  "level": 2,
+  "lesson_id": "L2-09",
+  "title_zh": "你有什么爱好？",
+  "title_pinyin": "Nǐ yǒu shénme àihào?",
+  "title_bn": "তোমার শখ কী?",
+  "lines": [
+   {
+    "speaker": "A",
+    "zh": "你有什么爱好？",
+    "pinyin": "Nǐ yǒu shénme àihào?",
+    "bn": "তোমার শখ কী?",
+    "audio": "AUD-DLG-2-006-1"
+   },
+   {
+    "speaker": "B",
+    "zh": "我喜欢运动，最喜欢游泳。你呢？",
+    "pinyin": "Wǒ xǐhuan yùndòng, zuì xǐhuan yóuyǒng. Nǐ ne?",
+    "bn": "আমি খেলাধুলা পছন্দ করি, সবচেয়ে বেশি সাঁতার। আর তুমি?",
+    "audio": "AUD-DLG-2-006-2"
+   },
+   {
+    "speaker": "A",
+    "zh": "我喜欢踢足球。",
+    "pinyin": "Wǒ xǐhuan tī zúqiú.",
+    "bn": "আমি ফুটবল খেলতে পছন্দ করি।",
+    "audio": "AUD-DLG-2-006-3"
+   },
+   {
+    "speaker": "B",
+    "zh": "你踢得怎么样？",
+    "pinyin": "Nǐ tī de zěnmeyàng?",
+    "bn": "তুমি কেমন খেলো?",
+    "audio": "AUD-DLG-2-006-4"
+   },
+   {
+    "speaker": "A",
+    "zh": "踢得不太好，但是我很喜欢。",
+    "pinyin": "Tī de bù tài hǎo, dànshì wǒ hěn xǐhuan.",
+    "bn": "তেমন ভালো না, কিন্তু আমার খুব পছন্দ।",
+    "audio": "AUD-DLG-2-006-5"
+   }
+  ],
+  "questions": [
+   {
+    "q_bn": "দ্বিতীয় জনের সবচেয়ে প্রিয় কী?",
+    "options": [
+     "সাঁতার",
+     "ফুটবল",
+     "দৌড়"
+    ],
+    "answer": 0
+   },
+   {
+    "q_bn": "প্রথম জন কেমন ফুটবল খেলে?",
+    "options": [
+     "তেমন ভালো না",
+     "খুব ভালো",
+     "কখনও খেলেনি"
+    ],
+    "answer": 0
+   }
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "DLG-3-001",
+  "level": 3,
+  "lesson_id": "L3-05",
+  "title_zh": "周末去爬山",
+  "title_pinyin": "Zhōumò qù pá shān",
+  "title_bn": "সপ্তাহান্তে পাহাড়ে যাওয়া",
+  "lines": [
+   {
+    "speaker": "A",
+    "zh": "周末我们去哪儿？",
+    "pinyin": "Zhōumò wǒmen qù nǎr?",
+    "bn": "সপ্তাহান্তে আমরা কোথায় যাব?",
+    "audio": "AUD-DLG-3-001-1"
+   },
+   {
+    "speaker": "B",
+    "zh": "去爬山吧，我已经查了地图。",
+    "pinyin": "Qù pá shān ba, wǒ yǐjīng chá le dìtú.",
+    "bn": "চলো পাহাড়ে চড়তে যাই, আমি মানচিত্র দেখে নিয়েছি।",
+    "audio": "AUD-DLG-3-001-2"
+   },
+   {
+    "speaker": "A",
+    "zh": "怎么去比较方便？",
+    "pinyin": "Zěnme qù bǐjiào fāngbiàn?",
+    "bn": "কীভাবে গেলে সুবিধা হবে?",
+    "audio": "AUD-DLG-3-001-3"
+   },
+   {
+    "speaker": "B",
+    "zh": "坐高铁，只要一个小时。",
+    "pinyin": "Zuò gāotiě, zhǐyào yī gè xiǎoshí.",
+    "bn": "দ্রুতগতির ট্রেনে, মাত্র এক ঘণ্টা লাগবে।",
+    "audio": "AUD-DLG-3-001-4"
+   },
+   {
+    "speaker": "A",
+    "zh": "太好了！别忘了带相机。",
+    "pinyin": "Tài hǎo le! Bié wàng le dài xiàngjī.",
+    "bn": "দারুণ! ক্যামেরা আনতে ভুলো না।",
+    "audio": "AUD-DLG-3-001-5"
+   }
+  ],
+  "questions": [
+   {
+    "q_bn": "তারা সপ্তাহান্তে কী করবে?",
+    "options": [
+     "পাহাড়ে চড়বে",
+     "সিনেমা দেখবে",
+     "সমুদ্র দেখতে যাবে"
+    ],
+    "answer": 0
+   },
+   {
+    "q_bn": "কী আনতে মনে করিয়ে দেওয়া হলো?",
+    "options": [
+     "ক্যামেরা",
+     "মানচিত্র",
+     "ছাতা"
+    ],
+    "answer": 0
+   }
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "DLG-3-002",
+  "level": 3,
+  "lesson_id": "L3-06",
+  "title_zh": "我搬家了",
+  "title_pinyin": "Wǒ bānjiā le",
+  "title_bn": "আমি বাসা বদলেছি",
+  "lines": [
+   {
+    "speaker": "A",
+    "zh": "听说你搬家了？",
+    "pinyin": "Tīngshuō nǐ bānjiā le?",
+    "bn": "শুনলাম তুমি বাসা বদলেছ?",
+    "audio": "AUD-DLG-3-002-1"
+   },
+   {
+    "speaker": "B",
+    "zh": "是啊，上个星期搬的。",
+    "pinyin": "Shì a, shàng gè xīngqī bān de.",
+    "bn": "হ্যাঁ, গত সপ্তাহে।",
+    "audio": "AUD-DLG-3-002-2"
+   },
+   {
+    "speaker": "A",
+    "zh": "新房子怎么样？",
+    "pinyin": "Xīn fángzi zěnmeyàng?",
+    "bn": "নতুন বাসাটি কেমন?",
+    "audio": "AUD-DLG-3-002-3"
+   },
+   {
+    "speaker": "B",
+    "zh": "比以前的大，而且离公司很近。",
+    "pinyin": "Bǐ yǐqián de dà, érqiě lí gōngsī hěn jìn.",
+    "bn": "আগেরটির চেয়ে বড়, তাছাড়া অফিসের খুব কাছে।",
+    "audio": "AUD-DLG-3-002-4"
+   },
+   {
+    "speaker": "A",
+    "zh": "附近有超市吗？",
+    "pinyin": "Fùjìn yǒu chāoshì ma?",
+    "bn": "আশপাশে কি সুপারমার্কেট আছে?",
+    "audio": "AUD-DLG-3-002-5"
+   },
+   {
+    "speaker": "B",
+    "zh": "有，楼下就有一家。",
+    "pinyin": "Yǒu, lóuxià jiù yǒu yī jiā.",
+    "bn": "আছে, নিচেই একটি আছে।",
+    "audio": "AUD-DLG-3-002-6"
+   }
+  ],
+  "questions": [
+   {
+    "q_bn": "সে কবে বাসা বদলেছে?",
+    "options": [
+     "গত সপ্তাহে",
+     "গতকাল",
+     "গত মাসে"
+    ],
+    "answer": 0
+   },
+   {
+    "q_bn": "নতুন বাসাটি কেমন?",
+    "options": [
+     "বড় ও অফিসের কাছে",
+     "ছোট কিন্তু সস্তা",
+     "বড় কিন্তু অফিস থেকে দূরে"
+    ],
+    "answer": 0
+   }
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "DLG-3-003",
+  "level": 3,
+  "lesson_id": "L3-07",
+  "title_zh": "今天我请客",
+  "title_pinyin": "Jīntiān wǒ qǐngkè",
+  "title_bn": "আজ আমি খাওয়াব",
+  "lines": [
+   {
+    "speaker": "A",
+    "zh": "今天我请客，你想吃什么？",
+    "pinyin": "Jīntiān wǒ qǐngkè, nǐ xiǎng chī shénme?",
+    "bn": "আজ আমি খাওয়াব, তুমি কী খেতে চাও?",
+    "audio": "AUD-DLG-3-003-1"
+   },
+   {
+    "speaker": "B",
+    "zh": "我都可以。听说这里的鱼很有名。",
+    "pinyin": "Wǒ dōu kěyǐ. Tīngshuō zhèlǐ de yú hěn yǒumíng.",
+    "bn": "আমার যেকোনো কিছু হলেই চলবে। শুনেছি এখানকার মাছ বিখ্যাত।",
+    "audio": "AUD-DLG-3-003-2"
+   },
+   {
+    "speaker": "A",
+    "zh": "对，我们来一条鱼吧。",
+    "pinyin": "Duì, wǒmen lái yī tiáo yú ba.",
+    "bn": "ঠিক, চলো একটি মাছ নিই।",
+    "audio": "AUD-DLG-3-003-3"
+   },
+   {
+    "speaker": "B",
+    "zh": "我有点儿渴，想先喝点儿饮料。",
+    "pinyin": "Wǒ yǒudiǎnr kě, xiǎng xiān hē diǎnr yǐnliào.",
+    "bn": "আমার একটু তৃষ্ণা পেয়েছে, আগে একটু পানীয় খেতে চাই।",
+    "audio": "AUD-DLG-3-003-4"
+   },
+   {
+    "speaker": "A",
+    "zh": "服务员，请给我们看一下菜单。",
+    "pinyin": "Fúwùyuán, qǐng gěi wǒmen kàn yíxià càidān.",
+    "bn": "এই যে ভাই, আমাদের মেনুটি একটু দেখান।",
+    "audio": "AUD-DLG-3-003-5"
+   }
+  ],
+  "questions": [
+   {
+    "q_bn": "এই রেস্তোরাঁয় কী বিখ্যাত?",
+    "options": [
+     "মাছ",
+     "মাংস",
+     "নুডলস"
+    ],
+    "answer": 0
+   },
+   {
+    "q_bn": "দ্বিতীয় জন আগে কী চায়?",
+    "options": [
+     "পানীয়",
+     "মেনু",
+     "মাছ"
+    ],
+    "answer": 0
+   }
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "DLG-3-004",
+  "level": 3,
+  "lesson_id": "L3-13",
+  "title_zh": "手机不见了",
+  "title_pinyin": "Shǒujī bújiàn le",
+  "title_bn": "মোবাইল হারিয়ে গেছে",
+  "lines": [
+   {
+    "speaker": "A",
+    "zh": "你怎么这么着急？",
+    "pinyin": "Nǐ zěnme zhème zháojí?",
+    "bn": "তুমি এত অস্থির কেন?",
+    "audio": "AUD-DLG-3-004-1"
+   },
+   {
+    "speaker": "B",
+    "zh": "我的手机不见了！",
+    "pinyin": "Wǒ de shǒujī bújiàn le!",
+    "bn": "আমার মোবাইল পাচ্ছি না!",
+    "audio": "AUD-DLG-3-004-2"
+   },
+   {
+    "speaker": "A",
+    "zh": "你刚才去过哪儿？",
+    "pinyin": "Nǐ gāngcái qù guo nǎr?",
+    "bn": "তুমি একটু আগে কোথায় গিয়েছিলে?",
+    "audio": "AUD-DLG-3-004-3"
+   },
+   {
+    "speaker": "B",
+    "zh": "我去了图书馆。",
+    "pinyin": "Wǒ qù le túshūguǎn.",
+    "bn": "আমি গ্রন্থাগারে গিয়েছিলাম।",
+    "audio": "AUD-DLG-3-004-4"
+   },
+   {
+    "speaker": "A",
+    "zh": "别担心，我们一起回去找。",
+    "pinyin": "Bié dānxīn, wǒmen yìqǐ huíqù zhǎo.",
+    "bn": "চিন্তা কোরো না, চলো একসঙ্গে ফিরে গিয়ে খুঁজি।",
+    "audio": "AUD-DLG-3-004-5"
+   },
+   {
+    "speaker": "B",
+    "zh": "等一下，找到了！在书包里。",
+    "pinyin": "Děng yíxià, zhǎo dào le! Zài shūbāo lǐ.",
+    "bn": "দাঁড়াও, পেয়েছি! স্কুলব্যাগের ভেতরে।",
+    "audio": "AUD-DLG-3-004-6"
+   }
+  ],
+  "questions": [
+   {
+    "q_bn": "মোবাইলটি কোথায় পাওয়া গেল?",
+    "options": [
+     "স্কুলব্যাগে",
+     "গ্রন্থাগারে",
+     "বাড়িতে"
+    ],
+    "answer": 0
+   },
+   {
+    "q_bn": "দ্বিতীয় জন একটু আগে কোথায় ছিল?",
+    "options": [
+     "গ্রন্থাগারে",
+     "দোকানে",
+     "শ্রেণিকক্ষে"
+    ],
+    "answer": 0
+   }
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "DLG-3-005",
+  "level": 3,
+  "lesson_id": "L3-15",
+  "title_zh": "怎么练习中文？",
+  "title_pinyin": "Zěnme liànxí Zhōngwén?",
+  "title_bn": "কীভাবে চীনা অনুশীলন করো?",
+  "lines": [
+   {
+    "speaker": "A",
+    "zh": "你的中文越来越好了！",
+    "pinyin": "Nǐ de Zhōngwén yuè lái yuè hǎo le!",
+    "bn": "তোমার চীনা দিন দিন ভালো হচ্ছে!",
+    "audio": "AUD-DLG-3-005-1"
+   },
+   {
+    "speaker": "B",
+    "zh": "谢谢，我每天都练习。",
+    "pinyin": "Xièxie, wǒ měi tiān dōu liànxí.",
+    "bn": "ধন্যবাদ, আমি প্রতিদিন অনুশীলন করি।",
+    "audio": "AUD-DLG-3-005-2"
+   },
+   {
+    "speaker": "A",
+    "zh": "你是怎么练习的？",
+    "pinyin": "Nǐ shì zěnme liànxí de?",
+    "bn": "তুমি কীভাবে অনুশীলন করো?",
+    "audio": "AUD-DLG-3-005-3"
+   },
+   {
+    "speaker": "B",
+    "zh": "我一边听音乐，一边学新词。",
+    "pinyin": "Wǒ yìbiān tīng yīnyuè, yìbiān xué xīn cí.",
+    "bn": "আমি গান শুনতে শুনতে নতুন শব্দ শিখি।",
+    "audio": "AUD-DLG-3-005-4"
+   },
+   {
+    "speaker": "A",
+    "zh": "这个办法不错。",
+    "pinyin": "Zhège bànfǎ búcuò.",
+    "bn": "এই উপায়টি বেশ ভালো।",
+    "audio": "AUD-DLG-3-005-5"
+   },
+   {
+    "speaker": "B",
+    "zh": "最重要的是坚持。",
+    "pinyin": "Zuì zhòngyào de shì jiānchí.",
+    "bn": "সবচেয়ে জরুরি হলো লেগে থাকা।",
+    "audio": "AUD-DLG-3-005-6"
+   }
+  ],
+  "questions": [
+   {
+    "q_bn": "সে কীভাবে নতুন শব্দ শেখে?",
+    "options": [
+     "গান শুনতে শুনতে",
+     "সিনেমা দেখে",
+     "বন্ধুর সঙ্গে কথা বলে"
+    ],
+    "answer": 0
+   },
+   {
+    "q_bn": "তার মতে সবচেয়ে জরুরি কী?",
+    "options": [
+     "লেগে থাকা",
+     "ভালো শিক্ষক",
+     "বেশি বই"
+    ],
+    "answer": 0
+   }
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "DLG-3-006",
+  "level": 3,
+  "lesson_id": "L3-17",
+  "title_zh": "向经理请假",
+  "title_pinyin": "Xiàng jīnglǐ qǐngjià",
+  "title_bn": "ম্যানেজারের কাছে ছুটি চাওয়া",
+  "lines": [
+   {
+    "speaker": "A",
+    "zh": "经理，我今天想请假。",
+    "pinyin": "Jīnglǐ, wǒ jīntiān xiǎng qǐngjià.",
+    "bn": "ম্যানেজার, আমি আজ ছুটি চাই।",
+    "audio": "AUD-DLG-3-006-1"
+   },
+   {
+    "speaker": "B",
+    "zh": "你怎么了？",
+    "pinyin": "Nǐ zěnme le?",
+    "bn": "তোমার কী হয়েছে?",
+    "audio": "AUD-DLG-3-006-2"
+   },
+   {
+    "speaker": "A",
+    "zh": "我发烧了，要去医院。",
+    "pinyin": "Wǒ fāshāo le, yào qù yīyuàn.",
+    "bn": "আমার জ্বর হয়েছে, হাসপাতালে যেতে হবে।",
+    "audio": "AUD-DLG-3-006-3"
+   },
+   {
+    "speaker": "B",
+    "zh": "下午的会议怎么办？",
+    "pinyin": "Xiàwǔ de huìyì zěnme bàn?",
+    "bn": "বিকেলের সভার কী হবে?",
+    "audio": "AUD-DLG-3-006-4"
+   },
+   {
+    "speaker": "A",
+    "zh": "我已经请同事帮忙了。",
+    "pinyin": "Wǒ yǐjīng qǐng tóngshì bāngmáng le.",
+    "bn": "আমি ইতিমধ্যে সহকর্মীকে সাহায্য করতে বলেছি।",
+    "audio": "AUD-DLG-3-006-5"
+   },
+   {
+    "speaker": "B",
+    "zh": "行，你放心去吧。",
+    "pinyin": "Xíng, nǐ fàngxīn qù ba.",
+    "bn": "ঠিক আছে, নিশ্চিন্তে যাও।",
+    "audio": "AUD-DLG-3-006-6"
+   }
+  ],
+  "questions": [
+   {
+    "q_bn": "সে কেন ছুটি চায়?",
+    "options": [
+     "জ্বর হয়েছে",
+     "বেড়াতে যাবে",
+     "বাসা বদলাবে"
+    ],
+    "answer": 0
+   },
+   {
+    "q_bn": "বিকেলে কী আছে?",
+    "options": [
+     "সভা",
+     "পরীক্ষা",
+     "প্রতিযোগিতা"
+    ],
+    "answer": 0
+   }
+  ],
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ }
+]

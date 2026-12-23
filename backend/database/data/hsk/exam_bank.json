@@ -1,0 +1,5038 @@
+[
+ {
+  "id": "XB-P1-01",
+  "level": 1,
+  "kind": "pair",
+  "set": "1",
+  "a_zh": "你叫什么名字？",
+  "a_py": "Nǐ jiào shénme míngzi?",
+  "b_zh": "我叫小明。",
+  "b_py": "Wǒ jiào Xiǎomíng.",
+  "a_bn": "তোমার নাম কী?",
+  "b_bn": "আমার নাম শিয়াওমিং।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P1-02",
+  "level": 1,
+  "kind": "pair",
+  "set": "1",
+  "a_zh": "你几点起床？",
+  "a_py": "Nǐ jǐ diǎn qǐchuáng?",
+  "b_zh": "六点半。",
+  "b_py": "Liù diǎn bàn.",
+  "a_bn": "তুমি কয়টায় ওঠো?",
+  "b_bn": "সাড়ে ছয়টায়।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P1-03",
+  "level": 1,
+  "kind": "pair",
+  "set": "1",
+  "a_zh": "这件衣服多少钱？",
+  "a_py": "Zhè jiàn yīfu duōshao qián?",
+  "b_zh": "八十块。",
+  "b_py": "Bāshí kuài.",
+  "a_bn": "এই পোশাকের দাম কত?",
+  "b_bn": "আশি ইউয়ান।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P1-04",
+  "level": 1,
+  "kind": "pair",
+  "set": "1",
+  "a_zh": "你爸爸在哪儿工作？",
+  "a_py": "Nǐ bàba zài nǎr gōngzuò?",
+  "b_zh": "在医院。",
+  "b_py": "Zài yīyuàn.",
+  "a_bn": "তোমার বাবা কোথায় কাজ করেন?",
+  "b_bn": "হাসপাতালে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P1-05",
+  "level": 1,
+  "kind": "pair",
+  "set": "1",
+  "a_zh": "今天天气怎么样？",
+  "a_py": "Jīntiān tiānqì zěnmeyàng?",
+  "b_zh": "很冷，在下雪。",
+  "b_py": "Hěn lěng, zài xià xuě.",
+  "a_bn": "আজ আবহাওয়া কেমন?",
+  "b_bn": "খুব ঠান্ডা, তুষার পড়ছে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P1-06",
+  "level": 1,
+  "kind": "pair",
+  "set": "1",
+  "a_zh": "你会说汉语吗？",
+  "a_py": "Nǐ huì shuō Hànyǔ ma?",
+  "b_zh": "会，我学习三年了。",
+  "b_py": "Huì, wǒ xuéxí sān nián le.",
+  "a_bn": "তুমি কি চীনা বলতে পারো?",
+  "b_bn": "পারি, তিন বছর ধরে শিখছি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P1-07",
+  "level": 1,
+  "kind": "pair",
+  "set": "2",
+  "a_zh": "对不起，我来晚了。",
+  "a_py": "Duìbuqǐ, wǒ lái wǎn le.",
+  "b_zh": "没关系。",
+  "b_py": "Méi guānxi.",
+  "a_bn": "দুঃখিত, আমার দেরি হয়ে গেছে।",
+  "b_bn": "কোনো সমস্যা নেই।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P1-08",
+  "level": 1,
+  "kind": "pair",
+  "set": "2",
+  "a_zh": "谢谢你！",
+  "a_py": "Xièxie nǐ!",
+  "b_zh": "不客气。",
+  "b_py": "Bú kèqi.",
+  "a_bn": "তোমাকে ধন্যবাদ!",
+  "b_bn": "স্বাগত।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P1-09",
+  "level": 1,
+  "kind": "pair",
+  "set": "2",
+  "a_zh": "那个人是谁？",
+  "a_py": "Nàge rén shì shéi?",
+  "b_zh": "是我们的老师。",
+  "b_py": "Shì wǒmen de lǎoshī.",
+  "a_bn": "ওই লোকটি কে?",
+  "b_bn": "আমাদের শিক্ষক।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P1-10",
+  "level": 1,
+  "kind": "pair",
+  "set": "2",
+  "a_zh": "你家有几口人？",
+  "a_py": "Nǐ jiā yǒu jǐ kǒu rén?",
+  "b_zh": "三口人。",
+  "b_py": "Sān kǒu rén.",
+  "a_bn": "তোমার পরিবারে কয়জন?",
+  "b_bn": "তিনজন।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P1-11",
+  "level": 1,
+  "kind": "pair",
+  "set": "2",
+  "a_zh": "明天星期几？",
+  "a_py": "Míngtiān xīngqījǐ?",
+  "b_zh": "星期二。",
+  "b_py": "Xīngqī’èr.",
+  "a_bn": "কাল কী বার?",
+  "b_bn": "মঙ্গলবার।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P1-12",
+  "level": 1,
+  "kind": "pair",
+  "set": "2",
+  "a_zh": "你想喝什么？",
+  "a_py": "Nǐ xiǎng hē shénme?",
+  "b_zh": "我想喝茶。",
+  "b_py": "Wǒ xiǎng hē chá.",
+  "a_bn": "তুমি কী খেতে চাও (পানীয়)?",
+  "b_bn": "আমি চা খেতে চাই।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P1-13",
+  "level": 1,
+  "kind": "pair",
+  "set": "3",
+  "a_zh": "你怎么去学校？",
+  "a_py": "Nǐ zěnme qù xuéxiào?",
+  "b_zh": "坐车去。",
+  "b_py": "Zuò chē qù.",
+  "a_bn": "তুমি স্কুলে কীভাবে যাও?",
+  "b_bn": "গাড়িতে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P1-14",
+  "level": 1,
+  "kind": "pair",
+  "set": "3",
+  "a_zh": "喂，你在做什么呢？",
+  "a_py": "Wèi, nǐ zài zuò shénme ne?",
+  "b_zh": "我在看电视呢。",
+  "b_py": "Wǒ zài kàn diànshì ne.",
+  "a_bn": "হ্যালো, কী করছ?",
+  "b_bn": "টিভি দেখছি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P1-15",
+  "level": 1,
+  "kind": "pair",
+  "set": "3",
+  "a_zh": "你女儿多大了？",
+  "a_py": "Nǐ nǚ’ér duō dà le?",
+  "b_zh": "她五岁了。",
+  "b_py": "Tā wǔ suì le.",
+  "a_bn": "তোমার মেয়ের বয়স কত?",
+  "b_bn": "তার বয়স পাঁচ।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P1-16",
+  "level": 1,
+  "kind": "pair",
+  "set": "3",
+  "a_zh": "我的书在哪儿？",
+  "a_py": "Wǒ de shū zài nǎr?",
+  "b_zh": "在桌子上。",
+  "b_py": "Zài zhuōzi shàng.",
+  "a_bn": "আমার বইটি কোথায়?",
+  "b_bn": "টেবিলের ওপর।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P1-17",
+  "level": 1,
+  "kind": "pair",
+  "set": "3",
+  "a_zh": "你买了什么？",
+  "a_py": "Nǐ mǎi le shénme?",
+  "b_zh": "两个面包。",
+  "b_py": "Liǎng gè miànbāo.",
+  "a_bn": "তুমি কী কিনেছ?",
+  "b_bn": "দুটি পাউরুটি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P1-18",
+  "level": 1,
+  "kind": "pair",
+  "set": "3",
+  "a_zh": "认识你很高兴。",
+  "a_py": "Rènshi nǐ hěn gāoxìng.",
+  "b_zh": "我也很高兴。",
+  "b_py": "Wǒ yě hěn gāoxìng.",
+  "a_bn": "তোমার সঙ্গে পরিচিত হয়ে খুশি হলাম।",
+  "b_bn": "আমিও খুশি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G1-01",
+  "level": 1,
+  "kind": "gap",
+  "set": "1",
+  "word": "医院",
+  "word_py": "yīyuàn",
+  "zh": "我生病了，要去医院。",
+  "py": "Wǒ shēngbìng le, yào qù yīyuàn.",
+  "gap_zh": "我生病了，要去＿＿。",
+  "bn": "আমি অসুস্থ, হাসপাতালে যেতে হবে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G1-02",
+  "level": 1,
+  "kind": "gap",
+  "set": "1",
+  "word": "便宜",
+  "word_py": "piányi",
+  "zh": "这个很便宜，五块钱。",
+  "py": "Zhège hěn piányi, wǔ kuài qián.",
+  "gap_zh": "这个很＿＿，五块钱。",
+  "bn": "এটি খুব সস্তা, পাঁচ ইউয়ান।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G1-03",
+  "level": 1,
+  "kind": "gap",
+  "set": "1",
+  "word": "睡觉",
+  "word_py": "shuìjiào",
+  "zh": "我晚上十点睡觉。",
+  "py": "Wǒ wǎnshang shí diǎn shuìjiào.",
+  "gap_zh": "我晚上十点＿＿。",
+  "bn": "আমি রাত দশটায় ঘুমাই।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G1-04",
+  "level": 1,
+  "kind": "gap",
+  "set": "1",
+  "word": "名字",
+  "word_py": "míngzi",
+  "zh": "你叫什么名字？",
+  "py": "Nǐ jiào shénme míngzi?",
+  "gap_zh": "你叫什么＿＿？",
+  "bn": "তোমার নাম কী?",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G1-05",
+  "level": 1,
+  "kind": "gap",
+  "set": "1",
+  "word": "没有",
+  "word_py": "méiyǒu",
+  "zh": "我没有哥哥，有一个姐姐。",
+  "py": "Wǒ méiyǒu gēge, yǒu yī gè jiějie.",
+  "gap_zh": "我＿＿哥哥，有一个姐姐。",
+  "bn": "আমার বড় ভাই নেই, একটি বড় বোন আছে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G1-06",
+  "level": 1,
+  "kind": "gap",
+  "set": "1",
+  "word": "怎么",
+  "word_py": "zěnme",
+  "zh": "这个字怎么写？",
+  "py": "Zhège zì zěnme xiě?",
+  "gap_zh": "这个字＿＿写？",
+  "bn": "এই অক্ষরটি কীভাবে লেখে?",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G1-07",
+  "level": 1,
+  "kind": "gap",
+  "set": "2",
+  "word": "几",
+  "word_py": "jǐ",
+  "zh": "现在几点？",
+  "py": "Xiànzài jǐ diǎn?",
+  "gap_zh": "现在＿＿点？",
+  "bn": "এখন কয়টা বাজে?",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G1-08",
+  "level": 1,
+  "kind": "gap",
+  "set": "2",
+  "word": "喝",
+  "word_py": "hē",
+  "zh": "你想喝水吗？",
+  "py": "Nǐ xiǎng hē shuǐ ma?",
+  "gap_zh": "你想＿＿水吗？",
+  "bn": "তুমি কি পানি খেতে চাও?",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G1-09",
+  "level": 1,
+  "kind": "gap",
+  "set": "2",
+  "word": "老师",
+  "word_py": "lǎoshī",
+  "zh": "她是我们的汉语老师。",
+  "py": "Tā shì wǒmen de Hànyǔ lǎoshī.",
+  "gap_zh": "她是我们的汉语＿＿。",
+  "bn": "তিনি আমাদের চীনা ভাষার শিক্ষক।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G1-10",
+  "level": 1,
+  "kind": "gap",
+  "set": "2",
+  "word": "昨天",
+  "word_py": "zuótiān",
+  "zh": "昨天是星期三，今天是星期四。",
+  "py": "Zuótiān shì xīngqīsān, jīntiān shì xīngqīsì.",
+  "gap_zh": "＿＿是星期三，今天是星期四。",
+  "bn": "গতকাল বুধবার ছিল, আজ বৃহস্পতিবার।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G1-11",
+  "level": 1,
+  "kind": "gap",
+  "set": "2",
+  "word": "本",
+  "word_py": "běn",
+  "zh": "我买了三本书。",
+  "py": "Wǒ mǎi le sān běn shū.",
+  "gap_zh": "我买了三＿＿书。",
+  "bn": "আমি তিনটি বই কিনেছি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G1-12",
+  "level": 1,
+  "kind": "gap",
+  "set": "2",
+  "word": "冷",
+  "word_py": "lěng",
+  "zh": "今天下雪，很冷。",
+  "py": "Jīntiān xià xuě, hěn lěng.",
+  "gap_zh": "今天下雪，很＿＿。",
+  "bn": "আজ তুষার পড়ছে, খুব ঠান্ডা।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G1-13",
+  "level": 1,
+  "kind": "gap",
+  "set": "3",
+  "word": "电影",
+  "word_py": "diànyǐng",
+  "zh": "我们去看电影吧。",
+  "py": "Wǒmen qù kàn diànyǐng ba.",
+  "gap_zh": "我们去看＿＿吧。",
+  "bn": "চলো সিনেমা দেখতে যাই।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G1-14",
+  "level": 1,
+  "kind": "gap",
+  "set": "3",
+  "word": "谁",
+  "word_py": "shéi",
+  "zh": "这是谁的手机？",
+  "py": "Zhè shì shéi de shǒujī?",
+  "gap_zh": "这是＿＿的手机？",
+  "bn": "এটি কার মোবাইল?",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G1-15",
+  "level": 1,
+  "kind": "gap",
+  "set": "3",
+  "word": "都",
+  "word_py": "dōu",
+  "zh": "他们都是学生。",
+  "py": "Tāmen dōu shì xuéshēng.",
+  "gap_zh": "他们＿＿是学生。",
+  "bn": "তারা সবাই শিক্ষার্থী।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G1-16",
+  "level": 1,
+  "kind": "gap",
+  "set": "3",
+  "word": "住",
+  "word_py": "zhù",
+  "zh": "你住在哪儿？",
+  "py": "Nǐ zhù zài nǎr?",
+  "gap_zh": "你＿＿在哪儿？",
+  "bn": "তুমি কোথায় থাকো?",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G1-17",
+  "level": 1,
+  "kind": "gap",
+  "set": "3",
+  "word": "漂亮",
+  "word_py": "piàoliang",
+  "zh": "这件衣服真漂亮！",
+  "py": "Zhè jiàn yīfu zhēn piàoliang!",
+  "gap_zh": "这件衣服真＿＿！",
+  "bn": "পোশাকটি সত্যিই সুন্দর!",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G1-18",
+  "level": 1,
+  "kind": "gap",
+  "set": "3",
+  "word": "吗",
+  "word_py": "ma",
+  "zh": "你是中国人吗？",
+  "py": "Nǐ shì Zhōngguórén ma?",
+  "gap_zh": "你是中国人＿＿？",
+  "bn": "আপনি কি চীনা?",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T1-01",
+  "level": 1,
+  "kind": "text",
+  "set": null,
+  "zh": "今天是星期六，我不工作。我想在家休息，看看书。",
+  "py": "Jīntiān shì xīngqīliù, wǒ bù gōngzuò. Wǒ xiǎng zài jiā xiūxi, kànkan shū.",
+  "q_zh": "他今天想做什么？",
+  "q_py": "Tā jīntiān xiǎng zuò shénme?",
+  "options": [
+   {
+    "zh": "休息",
+    "py": "Xiūxi"
+   },
+   {
+    "zh": "工作",
+    "py": "Gōngzuò"
+   },
+   {
+    "zh": "买书",
+    "py": "Mǎi shū"
+   }
+  ],
+  "bn": "আজ শনিবার, আমি কাজ করি না। বাড়িতে বিশ্রাম নিতে ও বই পড়তে চাই।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T1-02",
+  "level": 1,
+  "kind": "text",
+  "set": null,
+  "zh": "我女儿今年六岁，她很喜欢小狗，不喜欢小猫。",
+  "py": "Wǒ nǚ’ér jīnnián liù suì, tā hěn xǐhuan xiǎo gǒu, bù xǐhuan xiǎo māo.",
+  "q_zh": "女儿喜欢什么？",
+  "q_py": "Nǚ’ér xǐhuan shénme?",
+  "options": [
+   {
+    "zh": "小狗",
+    "py": "Xiǎo gǒu"
+   },
+   {
+    "zh": "小猫",
+    "py": "Xiǎo māo"
+   },
+   {
+    "zh": "看书",
+    "py": "Kàn shū"
+   }
+  ],
+  "bn": "আমার মেয়ের বয়স ছয়, সে কুকুরছানা পছন্দ করে, বিড়ালছানা করে না।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T1-03",
+  "level": 1,
+  "kind": "text",
+  "set": null,
+  "zh": "你好，我想买苹果。三个苹果多少钱？九块？太贵了。",
+  "py": "Nǐ hǎo, wǒ xiǎng mǎi píngguǒ. Sān gè píngguǒ duōshao qián? Jiǔ kuài? Tài guì le.",
+  "q_zh": "他想买什么？",
+  "q_py": "Tā xiǎng mǎi shénme?",
+  "options": [
+   {
+    "zh": "苹果",
+    "py": "Píngguǒ"
+   },
+   {
+    "zh": "面包",
+    "py": "Miànbāo"
+   },
+   {
+    "zh": "衣服",
+    "py": "Yīfu"
+   }
+  ],
+  "bn": "আমি আপেল কিনতে চাই। তিনটির দাম নয় ইউয়ান? বেশি দাম।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T1-04",
+  "level": 1,
+  "kind": "text",
+  "set": null,
+  "zh": "我现在在学校，下午四点回家。晚上我们去饭店吃饭。",
+  "py": "Wǒ xiànzài zài xuéxiào, xiàwǔ sì diǎn huí jiā. Wǎnshang wǒmen qù fàndiàn chī fàn.",
+  "q_zh": "他几点回家？",
+  "q_py": "Tā jǐ diǎn huí jiā?",
+  "options": [
+   {
+    "zh": "四点",
+    "py": "Sì diǎn"
+   },
+   {
+    "zh": "七点",
+    "py": "Qī diǎn"
+   },
+   {
+    "zh": "十点",
+    "py": "Shí diǎn"
+   }
+  ],
+  "bn": "আমি এখন স্কুলে, বিকেল চারটায় বাড়ি ফিরব। রাতে রেস্তোরাঁয় খাব।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T1-05",
+  "level": 1,
+  "kind": "text",
+  "set": null,
+  "zh": "妈妈不在家，她去商店了。你有什么事吗？",
+  "py": "Māma bù zài jiā, tā qù shāngdiàn le. Nǐ yǒu shénme shì ma?",
+  "q_zh": "妈妈在哪儿？",
+  "q_py": "Māma zài nǎr?",
+  "options": [
+   {
+    "zh": "商店",
+    "py": "Shāngdiàn"
+   },
+   {
+    "zh": "家",
+    "py": "Jiā"
+   },
+   {
+    "zh": "医院",
+    "py": "Yīyuàn"
+   }
+  ],
+  "bn": "মা বাড়িতে নেই, দোকানে গেছেন। তোমার কি কিছু দরকার?",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T1-06",
+  "level": 1,
+  "kind": "text",
+  "set": null,
+  "zh": "我哥哥是医生，他早上六点去医院，很忙。",
+  "py": "Wǒ gēge shì yīshēng, tā zǎoshang liù diǎn qù yīyuàn, hěn máng.",
+  "q_zh": "哥哥做什么工作？",
+  "q_py": "Gēge zuò shénme gōngzuò?",
+  "options": [
+   {
+    "zh": "医生",
+    "py": "Yīshēng"
+   },
+   {
+    "zh": "老师",
+    "py": "Lǎoshī"
+   },
+   {
+    "zh": "学生",
+    "py": "Xuéshēng"
+   }
+  ],
+  "bn": "আমার বড় ভাই চিকিৎসক, সকাল ছয়টায় হাসপাতালে যান।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T1-07",
+  "level": 1,
+  "kind": "text",
+  "set": null,
+  "zh": "昨天下雨，很冷。今天天气很好，我们去外边吧。",
+  "py": "Zuótiān xià yǔ, hěn lěng. Jīntiān tiānqì hěn hǎo, wǒmen qù wàibian ba.",
+  "q_zh": "今天天气怎么样？",
+  "q_py": "Jīntiān tiānqì zěnmeyàng?",
+  "options": [
+   {
+    "zh": "很好",
+    "py": "Hěn hǎo"
+   },
+   {
+    "zh": "很冷",
+    "py": "Hěn lěng"
+   },
+   {
+    "zh": "下雨",
+    "py": "Xià yǔ"
+   }
+  ],
+  "bn": "গতকাল বৃষ্টি ছিল, ঠান্ডা ছিল। আজ আবহাওয়া ভালো, চলো বাইরে যাই।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T1-08",
+  "level": 1,
+  "kind": "text",
+  "set": null,
+  "zh": "这是我的朋友，她不是中国人。她是大学生，现在在中国学习汉语。",
+  "py": "Zhè shì wǒ de péngyou, tā bù shì Zhōngguórén. Tā shì dàxuéshēng, xiànzài zài Zhōngguó xuéxí Hànyǔ.",
+  "q_zh": "朋友在中国做什么？",
+  "q_py": "Péngyou zài Zhōngguó zuò shénme?",
+  "options": [
+   {
+    "zh": "学习",
+    "py": "Xuéxí"
+   },
+   {
+    "zh": "工作",
+    "py": "Gōngzuò"
+   },
+   {
+    "zh": "看医生",
+    "py": "Kàn yīshēng"
+   }
+  ],
+  "bn": "এ আমার বন্ধু, সে চীনা নয়। সে বিশ্ববিদ্যালয়ের শিক্ষার্থী, এখন চীনে চীনা ভাষা শিখছে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T1-09",
+  "level": 1,
+  "kind": "text",
+  "set": null,
+  "zh": "我有两个姐姐，没有哥哥。大姐在北京工作，二姐是大学生。",
+  "py": "Wǒ yǒu liǎng gè jiějie, méiyǒu gēge. Dà jiě zài Běijīng gōngzuò, èr jiě shì dàxuéshēng.",
+  "q_zh": "他有几个姐姐？",
+  "q_py": "Tā yǒu jǐ gè jiějie?",
+  "options": [
+   {
+    "zh": "两个",
+    "py": "Liǎng gè"
+   },
+   {
+    "zh": "一个",
+    "py": "Yī gè"
+   },
+   {
+    "zh": "三个",
+    "py": "Sān gè"
+   }
+  ],
+  "bn": "আমার দুই বড় বোন, বড় ভাই নেই। বড়জন বেইজিংয়ে কাজ করে, মেজজন বিশ্ববিদ্যালয়ে পড়ে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T1-10",
+  "level": 1,
+  "kind": "text",
+  "set": null,
+  "zh": "我喜欢吃米饭，爸爸喜欢吃面条儿。今天中午我们吃面条儿。",
+  "py": "Wǒ xǐhuan chī mǐfàn, bàba xǐhuan chī miàntiáor. Jīntiān zhōngwǔ wǒmen chī miàntiáor.",
+  "q_zh": "他们中午吃什么？",
+  "q_py": "Tāmen zhōngwǔ chī shénme?",
+  "options": [
+   {
+    "zh": "面条儿",
+    "py": "Miàntiáor"
+   },
+   {
+    "zh": "米饭",
+    "py": "Mǐfàn"
+   },
+   {
+    "zh": "面包",
+    "py": "Miànbāo"
+   }
+  ],
+  "bn": "আমি ভাত পছন্দ করি, বাবা নুডলস। আজ দুপুরে আমরা নুডলস খাব।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T1-11",
+  "level": 1,
+  "kind": "text",
+  "set": null,
+  "zh": "明天我和爸爸去中国，我们坐飞机去。妈妈工作很忙，不去。",
+  "py": "Míngtiān wǒ hé bàba qù Zhōngguó, wǒmen zuò fēijī qù. Māma gōngzuò hěn máng, bù qù.",
+  "q_zh": "谁不去中国？",
+  "q_py": "Shéi bù qù Zhōngguó?",
+  "options": [
+   {
+    "zh": "妈妈",
+    "py": "Māma"
+   },
+   {
+    "zh": "爸爸",
+    "py": "Bàba"
+   },
+   {
+    "zh": "我",
+    "py": "Wǒ"
+   }
+  ],
+  "bn": "কাল আমি ও বাবা বিমানে চীনে যাচ্ছি। মা কাজে ব্যস্ত, যাবেন না।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T1-12",
+  "level": 1,
+  "kind": "text",
+  "set": null,
+  "zh": "这个手机很好，也很漂亮，八百块钱。我想买，你觉得呢？",
+  "py": "Zhège shǒujī hěn hǎo, yě hěn piàoliang, bā bǎi kuài qián. Wǒ xiǎng mǎi, nǐ juéde ne?",
+  "q_zh": "手机多少钱？",
+  "q_py": "Shǒujī duōshao qián?",
+  "options": [
+   {
+    "zh": "八百块",
+    "py": "Bā bǎi kuài"
+   },
+   {
+    "zh": "八十块",
+    "py": "Bāshí kuài"
+   },
+   {
+    "zh": "一百块",
+    "py": "Yī bǎi kuài"
+   }
+  ],
+  "bn": "মোবাইলটি ভালো, সুন্দরও, দাম আটশ ইউয়ান। আমি কিনতে চাই।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T1-13",
+  "level": 1,
+  "kind": "text",
+  "set": null,
+  "zh": "我十点上课，现在九点半了，我要去学校了。再见！",
+  "py": "Wǒ shí diǎn shàngkè, xiànzài jiǔ diǎn bàn le, wǒ yào qù xuéxiào le. Zàijiàn!",
+  "q_zh": "他要去做什么？",
+  "q_py": "Tā yào qù zuò shénme?",
+  "options": [
+   {
+    "zh": "上课",
+    "py": "Shàngkè"
+   },
+   {
+    "zh": "吃饭",
+    "py": "Chī fàn"
+   },
+   {
+    "zh": "睡觉",
+    "py": "Shuìjiào"
+   }
+  ],
+  "bn": "আমার দশটায় ক্লাস, এখন সাড়ে নয়টা, স্কুলে যেতে হবে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T1-14",
+  "level": 1,
+  "kind": "text",
+  "set": null,
+  "zh": "书在桌子上，水在椅子上。你的手机在我这儿。",
+  "py": "Shū zài zhuōzi shàng, shuǐ zài yǐzi shàng. Nǐ de shǒujī zài wǒ zhèr.",
+  "q_zh": "书在哪儿？",
+  "q_py": "Shū zài nǎr?",
+  "options": [
+   {
+    "zh": "桌子上",
+    "py": "Zhuōzi shàng"
+   },
+   {
+    "zh": "椅子上",
+    "py": "Yǐzi shàng"
+   },
+   {
+    "zh": "他那儿",
+    "py": "Tā nàr"
+   }
+  ],
+  "bn": "বই টেবিলের ওপর, পানি চেয়ারের ওপর। তোমার মোবাইল আমার কাছে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D1-01",
+  "level": 1,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你要喝茶吗？",
+    "pinyin": "Nǐ yào hē chá ma?"
+   },
+   {
+    "zh": "不，我想喝水。",
+    "pinyin": "Bù, wǒ xiǎng hē shuǐ."
+   }
+  ],
+  "q_zh": "女的想喝什么？",
+  "q_py": "Nǚ de xiǎng hē shénme?",
+  "options": [
+   {
+    "zh": "水",
+    "py": "Shuǐ"
+   },
+   {
+    "zh": "茶",
+    "py": "Chá"
+   },
+   {
+    "zh": "牛奶",
+    "py": "Niúnǎi"
+   }
+  ],
+  "bn": "একজন চা না খেয়ে পানি খেতে চায়",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D1-02",
+  "level": 1,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你怎么了？",
+    "pinyin": "Nǐ zěnme le?"
+   },
+   {
+    "zh": "我生病了，要去医院。",
+    "pinyin": "Wǒ shēngbìng le, yào qù yīyuàn."
+   }
+  ],
+  "q_zh": "女的要去哪儿？",
+  "q_py": "Nǚ de yào qù nǎr?",
+  "options": [
+   {
+    "zh": "医院",
+    "py": "Yīyuàn"
+   },
+   {
+    "zh": "学校",
+    "py": "Xuéxiào"
+   },
+   {
+    "zh": "商店",
+    "py": "Shāngdiàn"
+   }
+  ],
+  "bn": "একজন অসুস্থ, হাসপাতালে যাবে",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D1-03",
+  "level": 1,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "下雨了，你有车吗？",
+    "pinyin": "Xià yǔ le, nǐ yǒu chē ma?"
+   },
+   {
+    "zh": "没有，我们在家吧。",
+    "pinyin": "Méiyǒu, wǒmen zài jiā ba."
+   }
+  ],
+  "q_zh": "外边怎么样？",
+  "q_py": "Wàibian zěnmeyàng?",
+  "options": [
+   {
+    "zh": "下雨了",
+    "py": "Xià yǔ le"
+   },
+   {
+    "zh": "很热",
+    "py": "Hěn rè"
+   },
+   {
+    "zh": "下雪了",
+    "py": "Xià xuě le"
+   }
+  ],
+  "bn": "বৃষ্টির কারণে তারা বাড়িতে থাকবে",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D1-04",
+  "level": 1,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "这是你儿子吗？",
+    "pinyin": "Zhè shì nǐ érzi ma?"
+   },
+   {
+    "zh": "是，他今年四岁。",
+    "pinyin": "Shì, tā jīnnián sì suì."
+   }
+  ],
+  "q_zh": "儿子几岁了？",
+  "q_py": "Érzi jǐ suì le?",
+  "options": [
+   {
+    "zh": "四岁",
+    "py": "Sì suì"
+   },
+   {
+    "zh": "十岁",
+    "py": "Shí suì"
+   },
+   {
+    "zh": "七岁",
+    "py": "Qī suì"
+   }
+  ],
+  "bn": "ছেলের বয়স নিয়ে কথা",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D1-05",
+  "level": 1,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "我们几点去看电影？",
+    "pinyin": "Wǒmen jǐ diǎn qù kàn diànyǐng?"
+   },
+   {
+    "zh": "晚上七点。",
+    "pinyin": "Wǎnshang qī diǎn."
+   }
+  ],
+  "q_zh": "他们要做什么？",
+  "q_py": "Tāmen yào zuò shénme?",
+  "options": [
+   {
+    "zh": "看电影",
+    "py": "Kàn diànyǐng"
+   },
+   {
+    "zh": "吃饭",
+    "py": "Chī fàn"
+   },
+   {
+    "zh": "上课",
+    "py": "Shàngkè"
+   }
+  ],
+  "bn": "সন্ধ্যায় সিনেমা দেখার কথা",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D1-06",
+  "level": 1,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "这些苹果多少钱？",
+    "pinyin": "Zhèxiē píngguǒ duōshao qián?"
+   },
+   {
+    "zh": "十二块。",
+    "pinyin": "Shí’èr kuài."
+   }
+  ],
+  "q_zh": "他们在说什么？",
+  "q_py": "Tāmen zài shuō shénme?",
+  "options": [
+   {
+    "zh": "苹果",
+    "py": "Píngguǒ"
+   },
+   {
+    "zh": "衣服",
+    "py": "Yīfu"
+   },
+   {
+    "zh": "手机",
+    "py": "Shǒujī"
+   }
+  ],
+  "bn": "আপেলের দাম জানতে চাওয়া",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D1-07",
+  "level": 1,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你在写什么？",
+    "pinyin": "Nǐ zài xiě shénme?"
+   },
+   {
+    "zh": "我在写汉字。",
+    "pinyin": "Wǒ zài xiě Hànzì."
+   }
+  ],
+  "q_zh": "女的在做什么？",
+  "q_py": "Nǚ de zài zuò shénme?",
+  "options": [
+   {
+    "zh": "写字",
+    "py": "Xiě zì"
+   },
+   {
+    "zh": "看书",
+    "py": "Kàn shū"
+   },
+   {
+    "zh": "唱歌",
+    "py": "Chàng gē"
+   }
+  ],
+  "bn": "একজন চীনা অক্ষর লিখছে",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D1-08",
+  "level": 1,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "老师在吗？",
+    "pinyin": "Lǎoshī zài ma?"
+   },
+   {
+    "zh": "老师去北京了，明天回家。",
+    "pinyin": "Lǎoshī qù Běijīng le, míngtiān huí jiā."
+   }
+  ],
+  "q_zh": "老师在哪儿？",
+  "q_py": "Lǎoshī zài nǎr?",
+  "options": [
+   {
+    "zh": "北京",
+    "py": "Běijīng"
+   },
+   {
+    "zh": "学校",
+    "py": "Xuéxiào"
+   },
+   {
+    "zh": "家",
+    "py": "Jiā"
+   }
+  ],
+  "bn": "শিক্ষক বেইজিং গেছেন",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D1-09",
+  "level": 1,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你的小猫呢？",
+    "pinyin": "Nǐ de xiǎo māo ne?"
+   },
+   {
+    "zh": "在椅子上睡觉呢。",
+    "pinyin": "Zài yǐzi shàng shuìjiào ne."
+   }
+  ],
+  "q_zh": "小猫在做什么？",
+  "q_py": "Xiǎo māo zài zuò shénme?",
+  "options": [
+   {
+    "zh": "睡觉",
+    "py": "Shuìjiào"
+   },
+   {
+    "zh": "吃饭",
+    "py": "Chī fàn"
+   },
+   {
+    "zh": "喝水",
+    "py": "Hē shuǐ"
+   }
+  ],
+  "bn": "বিড়ালছানা চেয়ারে ঘুমাচ্ছে",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D1-10",
+  "level": 1,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "喂，你现在在哪儿？",
+    "pinyin": "Wèi, nǐ xiànzài zài nǎr?"
+   },
+   {
+    "zh": "我在车上，八点到家。",
+    "pinyin": "Wǒ zài chē shàng, bā diǎn dào jiā."
+   }
+  ],
+  "q_zh": "女的在哪儿？",
+  "q_py": "Nǚ de zài nǎr?",
+  "options": [
+   {
+    "zh": "车上",
+    "py": "Chē shàng"
+   },
+   {
+    "zh": "家",
+    "py": "Jiā"
+   },
+   {
+    "zh": "饭店",
+    "py": "Fàndiàn"
+   }
+  ],
+  "bn": "একজন গাড়িতে, আটটায় বাড়ি পৌঁছাবে",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P2-01",
+  "level": 2,
+  "kind": "pair",
+  "set": "1",
+  "a_zh": "我们怎么去机场？",
+  "a_py": "Wǒmen zěnme qù jīchǎng?",
+  "b_zh": "坐出租车吧，快一点儿。",
+  "b_py": "Zuò chūzūchē ba, kuài yìdiǎnr.",
+  "a_bn": "আমরা বিমানবন্দরে কীভাবে যাব?",
+  "b_bn": "ট্যাক্সিতে চলো, তাড়াতাড়ি হবে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P2-02",
+  "level": 2,
+  "kind": "pair",
+  "set": "1",
+  "a_zh": "你为什么不吃鱼？",
+  "a_py": "Nǐ wèi shénme bù chī yú?",
+  "b_zh": "因为吃鱼太慢了。",
+  "b_py": "Yīnwèi chī yú tài màn le.",
+  "a_bn": "তুমি মাছ খাও না কেন?",
+  "b_bn": "মাছ খেতে অনেক সময় লাগে বলে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P2-03",
+  "level": 2,
+  "kind": "pair",
+  "set": "1",
+  "a_zh": "生日快乐！这是送给你的。",
+  "a_py": "Shēngrì kuàilè! Zhè shì sòng gěi nǐ de.",
+  "b_zh": "谢谢！我可以打开看看吗？",
+  "b_py": "Xièxie! Wǒ kěyǐ dǎkāi kànkan ma?",
+  "a_bn": "শুভ জন্মদিন! এটি তোমার জন্য।",
+  "b_bn": "ধন্যবাদ! খুলে দেখতে পারি?",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P2-04",
+  "level": 2,
+  "kind": "pair",
+  "set": "1",
+  "a_zh": "你的头还疼吗？",
+  "a_py": "Nǐ de tóu hái téng ma?",
+  "b_zh": "吃了药，已经不疼了。",
+  "b_py": "Chī le yào, yǐjīng bù téng le.",
+  "a_bn": "এখনও মাথাব্যথা আছে?",
+  "b_bn": "ওষুধ খেয়েছি, আর নেই।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P2-05",
+  "level": 2,
+  "kind": "pair",
+  "set": "1",
+  "a_zh": "哪个是你弟弟？",
+  "a_py": "Nǎge shì nǐ dìdi?",
+  "b_zh": "个子最高的那个。",
+  "b_py": "Gèzi zuì gāo de nàge.",
+  "a_bn": "কোনটি তোমার ছোট ভাই?",
+  "b_bn": "সবচেয়ে লম্বা যে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P2-06",
+  "level": 2,
+  "kind": "pair",
+  "set": "1",
+  "a_zh": "你去过上海吗？",
+  "a_py": "Nǐ qù guo Shànghǎi ma?",
+  "b_zh": "去过两次。",
+  "b_py": "Qù guo liǎng cì.",
+  "a_bn": "তুমি কি সাংহাই গেছ?",
+  "b_bn": "দুবার গেছি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P2-07",
+  "level": 2,
+  "kind": "pair",
+  "set": "2",
+  "a_zh": "你好，我们要两杯咖啡。",
+  "a_py": "Nǐ hǎo, wǒmen yào liǎng bēi kāfēi.",
+  "b_zh": "好的，请等一下。",
+  "b_py": "Hǎo de, qǐng děng yíxià.",
+  "a_bn": "আমরা দুই কাপ কফি নেব।",
+  "b_bn": "ঠিক আছে, একটু অপেক্ষা করুন।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P2-08",
+  "level": 2,
+  "kind": "pair",
+  "set": "2",
+  "a_zh": "这个问题你懂了吗？",
+  "a_py": "Zhège wèntí nǐ dǒng le ma?",
+  "b_zh": "还不懂，请再说一次。",
+  "b_py": "Hái bù dǒng, qǐng zài shuō yī cì.",
+  "a_bn": "এই প্রশ্নটি বুঝেছ?",
+  "b_bn": "এখনও না, আরেকবার বলুন।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P2-09",
+  "level": 2,
+  "kind": "pair",
+  "set": "2",
+  "a_zh": "你每天运动多长时间？",
+  "a_py": "Nǐ měi tiān yùndòng duō cháng shíjiān?",
+  "b_zh": "一个小时。",
+  "b_py": "Yī gè xiǎoshí.",
+  "a_bn": "প্রতিদিন কতক্ষণ ব্যায়াম করো?",
+  "b_bn": "এক ঘণ্টা।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P2-10",
+  "level": 2,
+  "kind": "pair",
+  "set": "2",
+  "a_zh": "外面冷不冷？",
+  "a_py": "Wàimiàn lěng bù lěng?",
+  "b_zh": "很冷，多穿点儿衣服。",
+  "b_py": "Hěn lěng, duō chuān diǎnr yīfu.",
+  "a_bn": "বাইরে কি ঠান্ডা?",
+  "b_bn": "খুব ঠান্ডা, বেশি কাপড় পরো।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P2-11",
+  "level": 2,
+  "kind": "pair",
+  "set": "2",
+  "a_zh": "你的房间真大！",
+  "a_py": "Nǐ de fángjiān zhēn dà!",
+  "b_zh": "是啊，但是离公司太远了。",
+  "b_py": "Shì a, dànshì lí gōngsī tài yuǎn le.",
+  "a_bn": "তোমার ঘরটি বেশ বড়!",
+  "b_bn": "হ্যাঁ, কিন্তু অফিস থেকে অনেক দূরে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P2-12",
+  "level": 2,
+  "kind": "pair",
+  "set": "2",
+  "a_zh": "妹妹在做什么呢？",
+  "a_py": "Mèimei zài zuò shénme ne?",
+  "b_zh": "她在房间里跳舞呢。",
+  "b_py": "Tā zài fángjiān lǐ tiàowǔ ne.",
+  "a_bn": "ছোট বোন কী করছে?",
+  "b_bn": "সে ঘরে নাচছে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P2-13",
+  "level": 2,
+  "kind": "pair",
+  "set": "3",
+  "a_zh": "白色的和黑色的，你喜欢哪个？",
+  "a_py": "Báisè de hé hēisè de, nǐ xǐhuan nǎge?",
+  "b_zh": "我喜欢白色的。",
+  "b_py": "Wǒ xǐhuan báisè de.",
+  "a_bn": "সাদা না কালো, কোনটি পছন্দ?",
+  "b_bn": "সাদাটি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P2-14",
+  "level": 2,
+  "kind": "pair",
+  "set": "3",
+  "a_zh": "你丈夫是做什么工作的？",
+  "a_py": "Nǐ zhàngfu shì zuò shénme gōngzuò de?",
+  "b_zh": "他是开出租车的。",
+  "b_py": "Tā shì kāi chūzūchē de.",
+  "a_bn": "তোমার স্বামী কী কাজ করেন?",
+  "b_bn": "তিনি ট্যাক্সি চালান।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P2-15",
+  "level": 2,
+  "kind": "pair",
+  "set": "3",
+  "a_zh": "你找什么呢？",
+  "a_py": "Nǐ zhǎo shénme ne?",
+  "b_zh": "我找我的手表。",
+  "b_py": "Wǒ zhǎo wǒ de shǒubiǎo.",
+  "a_bn": "কী খুঁজছ?",
+  "b_bn": "আমার হাতঘড়ি খুঁজছি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P2-16",
+  "level": 2,
+  "kind": "pair",
+  "set": "3",
+  "a_zh": "考试考得怎么样？",
+  "a_py": "Kǎoshì kǎo de zěnmeyàng?",
+  "b_zh": "我觉得考得不错。",
+  "b_py": "Wǒ juéde kǎo de búcuò.",
+  "a_bn": "পরীক্ষা কেমন হয়েছে?",
+  "b_bn": "মনে হয় ভালোই হয়েছে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P2-17",
+  "level": 2,
+  "kind": "pair",
+  "set": "3",
+  "a_zh": "从这儿到车站远吗？",
+  "a_py": "Cóng zhèr dào chēzhàn yuǎn ma?",
+  "b_zh": "不远，走路十分钟就到了。",
+  "b_py": "Bù yuǎn, zǒulù shí fēnzhōng jiù dào le.",
+  "a_bn": "এখান থেকে স্টেশন কি দূরে?",
+  "b_bn": "না, হেঁটে দশ মিনিট।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P2-18",
+  "level": 2,
+  "kind": "pair",
+  "set": "3",
+  "a_zh": "晚上一起吃饭，好吗？",
+  "a_py": "Wǎnshang yìqǐ chī fàn, hǎo ma?",
+  "b_zh": "对不起，今天晚上我有事。",
+  "b_py": "Duìbuqǐ, jīntiān wǎnshang wǒ yǒu shì.",
+  "a_bn": "রাতে একসঙ্গে খাবে?",
+  "b_bn": "দুঃখিত, আজ রাতে আমার কাজ আছে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P2-19",
+  "level": 2,
+  "kind": "pair",
+  "set": "4",
+  "a_zh": "谁教你们汉语？",
+  "a_py": "Shéi jiāo nǐmen Hànyǔ?",
+  "b_zh": "一位姓王的老师。",
+  "b_py": "Yī wèi xìng Wáng de lǎoshī.",
+  "a_bn": "কে তোমাদের চীনা শেখান?",
+  "b_bn": "ওয়াং পদবির একজন শিক্ষক।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P2-20",
+  "level": 2,
+  "kind": "pair",
+  "set": "4",
+  "a_zh": "你怎么不高兴？",
+  "a_py": "Nǐ zěnme bù gāoxìng?",
+  "b_zh": "我的手机坏了。",
+  "b_py": "Wǒ de shǒujī huài le.",
+  "a_bn": "তোমার মন খারাপ কেন?",
+  "b_bn": "আমার মোবাইল নষ্ট হয়ে গেছে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P2-21",
+  "level": 2,
+  "kind": "pair",
+  "set": "4",
+  "a_zh": "飞机几点到？",
+  "a_py": "Fēijī jǐ diǎn dào?",
+  "b_zh": "下午三点二十分。",
+  "b_py": "Xiàwǔ sān diǎn èrshí fēn.",
+  "a_bn": "বিমান কয়টায় পৌঁছাবে?",
+  "b_bn": "বিকেল তিনটা বিশে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P2-22",
+  "level": 2,
+  "kind": "pair",
+  "set": "4",
+  "a_zh": "你和姐姐谁高？",
+  "a_py": "Nǐ hé jiějie shéi gāo?",
+  "b_zh": "姐姐比我高一点儿。",
+  "b_py": "Jiějie bǐ wǒ gāo yìdiǎnr.",
+  "a_bn": "তুমি আর বড় বোন, কে লম্বা?",
+  "b_bn": "বোন আমার চেয়ে একটু লম্বা।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P2-23",
+  "level": 2,
+  "kind": "pair",
+  "set": "4",
+  "a_zh": "请问，洗手间在哪儿？",
+  "a_py": "Qǐngwèn, xǐshǒujiān zài nǎr?",
+  "b_zh": "往前走，在左边。",
+  "b_py": "Wǎng qián zǒu, zài zuǒbian.",
+  "a_bn": "শৌচাগার কোথায়?",
+  "b_bn": "সামনে যান, বাঁ দিকে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P2-24",
+  "level": 2,
+  "kind": "pair",
+  "set": "4",
+  "a_zh": "这个菜好吃吗？",
+  "a_py": "Zhège cài hǎochī ma?",
+  "b_zh": "非常好吃，你也吃一点儿。",
+  "b_py": "Fēicháng hǎochī, nǐ yě chī yìdiǎnr.",
+  "a_bn": "এই পদটি কি সুস্বাদু?",
+  "b_bn": "খুব সুস্বাদু, তুমিও একটু খাও।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G2-01",
+  "level": 2,
+  "kind": "gap",
+  "set": "1",
+  "word": "因为",
+  "word_py": "yīnwèi",
+  "zh": "因为下雨，所以我们没去踢球。",
+  "py": "Yīnwèi xià yǔ, suǒyǐ wǒmen méi qù tī qiú.",
+  "gap_zh": "＿＿下雨，所以我们没去踢球。",
+  "bn": "বৃষ্টির কারণে আমরা ফুটবল খেলতে যাইনি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G2-02",
+  "level": 2,
+  "kind": "gap",
+  "set": "1",
+  "word": "机场",
+  "word_py": "jīchǎng",
+  "zh": "飞机到了，我去机场找朋友。",
+  "py": "Fēijī dào le, wǒ qù jīchǎng zhǎo péngyou.",
+  "gap_zh": "飞机到了，我去＿＿找朋友。",
+  "bn": "বিমান এসেছে, আমি বন্ধুর কাছে বিমানবন্দরে যাচ্ছি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G2-03",
+  "level": 2,
+  "kind": "gap",
+  "set": "1",
+  "word": "比",
+  "word_py": "bǐ",
+  "zh": "弟弟比我高一点儿。",
+  "py": "Dìdi bǐ wǒ gāo yìdiǎnr.",
+  "gap_zh": "弟弟＿＿我高一点儿。",
+  "bn": "ছোট ভাই আমার চেয়ে একটু লম্বা।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G2-04",
+  "level": 2,
+  "kind": "gap",
+  "set": "1",
+  "word": "准备",
+  "word_py": "zhǔnbèi",
+  "zh": "明天要考试，我还没准备好。",
+  "py": "Míngtiān yào kǎoshì, wǒ hái méi zhǔnbèi hǎo.",
+  "gap_zh": "明天要考试，我还没＿＿好。",
+  "bn": "কাল পরীক্ষা, আমার এখনও প্রস্তুতি হয়নি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G2-05",
+  "level": 2,
+  "kind": "gap",
+  "set": "1",
+  "word": "快乐",
+  "word_py": "kuàilè",
+  "zh": "你好，生日快乐！",
+  "py": "Nǐ hǎo, shēngrì kuàilè!",
+  "gap_zh": "你好，生日＿＿！",
+  "bn": "হ্যালো, শুভ জন্মদিন!",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G2-06",
+  "level": 2,
+  "kind": "gap",
+  "set": "1",
+  "word": "次",
+  "word_py": "cì",
+  "zh": "北京我去过三次。",
+  "py": "Běijīng wǒ qù guo sān cì.",
+  "gap_zh": "北京我去过三＿＿。",
+  "bn": "আমি তিনবার বেইজিং গেছি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G2-07",
+  "level": 2,
+  "kind": "gap",
+  "set": "2",
+  "word": "离",
+  "word_py": "lí",
+  "zh": "我家离学校很近，走路五分钟。",
+  "py": "Wǒ jiā lí xuéxiào hěn jìn, zǒulù wǔ fēnzhōng.",
+  "gap_zh": "我家＿＿学校很近，走路五分钟。",
+  "bn": "আমার বাড়ি স্কুলের কাছে, হেঁটে পাঁচ মিনিট।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G2-08",
+  "level": 2,
+  "kind": "gap",
+  "set": "2",
+  "word": "但是",
+  "word_py": "dànshì",
+  "zh": "虽然很累，但是我很高兴。",
+  "py": "Suīrán hěn lèi, dànshì wǒ hěn gāoxìng.",
+  "gap_zh": "虽然很累，＿＿我很高兴。",
+  "bn": "ক্লান্ত হলেও আমি খুশি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G2-09",
+  "level": 2,
+  "kind": "gap",
+  "set": "2",
+  "word": "游泳",
+  "word_py": "yóuyǒng",
+  "zh": "天气热了，我们去游泳吧。",
+  "py": "Tiānqì rè le, wǒmen qù yóuyǒng ba.",
+  "gap_zh": "天气热了，我们去＿＿吧。",
+  "bn": "গরম পড়েছে, চলো সাঁতার কাটতে যাই।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G2-10",
+  "level": 2,
+  "kind": "gap",
+  "set": "2",
+  "word": "告诉",
+  "word_py": "gàosu",
+  "zh": "这件事你别告诉他。",
+  "py": "Zhè jiàn shì nǐ bié gàosu tā.",
+  "gap_zh": "这件事你别＿＿他。",
+  "bn": "এই কথাটি তাকে বোলো না।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G2-11",
+  "level": 2,
+  "kind": "gap",
+  "set": "2",
+  "word": "过",
+  "word_py": "guo",
+  "zh": "我没吃过这个菜。",
+  "py": "Wǒ méi chī guo zhège cài.",
+  "gap_zh": "我没吃＿＿这个菜。",
+  "bn": "আমি এই পদটি কখনও খাইনি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G2-12",
+  "level": 2,
+  "kind": "gap",
+  "set": "2",
+  "word": "颜色",
+  "word_py": "yánsè",
+  "zh": "你喜欢什么颜色的车？红色的？",
+  "py": "Nǐ xǐhuan shénme yánsè de chē? Hóngsè de?",
+  "gap_zh": "你喜欢什么＿＿的车？红色的？",
+  "bn": "তুমি কোন রঙের গাড়ি পছন্দ করো? লাল?",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G2-13",
+  "level": 2,
+  "kind": "gap",
+  "set": "3",
+  "word": "得",
+  "word_py": "de",
+  "zh": "他跑得非常快。",
+  "py": "Tā pǎo de fēicháng kuài.",
+  "gap_zh": "他跑＿＿非常快。",
+  "bn": "সে খুব জোরে দৌড়ায়।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G2-14",
+  "level": 2,
+  "kind": "gap",
+  "set": "3",
+  "word": "旁边",
+  "word_py": "pángbiān",
+  "zh": "商店旁边有一个小饭店。",
+  "py": "Shāngdiàn pángbiān yǒu yī gè xiǎo fàndiàn.",
+  "gap_zh": "商店＿＿有一个小饭店。",
+  "bn": "দোকানের পাশে একটি ছোট রেস্তোরাঁ আছে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G2-15",
+  "level": 2,
+  "kind": "gap",
+  "set": "3",
+  "word": "已经",
+  "word_py": "yǐjīng",
+  "zh": "妹妹已经睡了三个小时了。",
+  "py": "Mèimei yǐjīng shuì le sān gè xiǎoshí le.",
+  "gap_zh": "妹妹＿＿睡了三个小时了。",
+  "bn": "ছোট বোন তিন ঘণ্টা ধরে ঘুমাচ্ছে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G2-16",
+  "level": 2,
+  "kind": "gap",
+  "set": "3",
+  "word": "帮",
+  "word_py": "bāng",
+  "zh": "谢谢你帮我找手机！",
+  "py": "Xièxie nǐ bāng wǒ zhǎo shǒujī!",
+  "gap_zh": "谢谢你＿＿我找手机！",
+  "bn": "মোবাইল খুঁজতে সাহায্য করার জন্য ধন্যবাদ!",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G2-17",
+  "level": 2,
+  "kind": "gap",
+  "set": "3",
+  "word": "别",
+  "word_py": "bié",
+  "zh": "上课了，别说话了。",
+  "py": "Shàngkè le, bié shuōhuà le.",
+  "gap_zh": "上课了，＿＿说话了。",
+  "bn": "ক্লাস শুরু হয়েছে, আর কথা বোলো না।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G2-18",
+  "level": 2,
+  "kind": "gap",
+  "set": "3",
+  "word": "公司",
+  "word_py": "gōngsī",
+  "zh": "我在一家大公司上班。",
+  "py": "Wǒ zài yī jiā dà gōngsī shàngbān.",
+  "gap_zh": "我在一家大＿＿上班。",
+  "bn": "আমি একটি বড় প্রতিষ্ঠানে কাজ করি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T2-01",
+  "level": 2,
+  "kind": "text",
+  "set": null,
+  "zh": "我每天早上都跑步，跑四十分钟，再回家吃早饭。去年我经常生病，现在身体很好。",
+  "py": "Wǒ měi tiān zǎoshang dōu pǎobù, pǎo sìshí fēnzhōng, zài huí jiā chī zǎofàn. Qùnián wǒ jīngcháng shēngbìng, xiànzài shēntǐ hěn hǎo.",
+  "q_zh": "他为什么身体好了？",
+  "q_py": "Tā wèi shénme shēntǐ hǎo le?",
+  "options": [
+   {
+    "zh": "每天跑步",
+    "py": "Měi tiān pǎobù"
+   },
+   {
+    "zh": "每天吃药",
+    "py": "Měi tiān chī yào"
+   },
+   {
+    "zh": "不工作了",
+    "py": "Bù gōngzuò le"
+   }
+  ],
+  "bn": "আমি প্রতিদিন সকালে চল্লিশ মিনিট দৌড়াই। গত বছর প্রায়ই অসুস্থ হতাম, এখন শরীর ভালো।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T2-02",
+  "level": 2,
+  "kind": "text",
+  "set": null,
+  "zh": "这家饭店的菜很好吃，也不贵，所以来吃饭的人非常多。你们星期天来，要等很长时间。",
+  "py": "Zhè jiā fàndiàn de cài hěn hǎochī, yě bù guì, suǒyǐ lái chī fàn de rén fēicháng duō. Nǐmen xīngqītiān lái, yào děng hěn cháng shíjiān.",
+  "q_zh": "这家饭店怎么样？",
+  "q_py": "Zhè jiā fàndiàn zěnmeyàng?",
+  "options": [
+   {
+    "zh": "菜好吃",
+    "py": "Cài hǎochī"
+   },
+   {
+    "zh": "人很少",
+    "py": "Rén hěn shǎo"
+   },
+   {
+    "zh": "太贵了",
+    "py": "Tài guì le"
+   }
+  ],
+  "bn": "রেস্তোরাঁটির খাবার সুস্বাদু, দামও বেশি নয়, তাই খুব ভিড় হয়।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T2-03",
+  "level": 2,
+  "kind": "text",
+  "set": null,
+  "zh": "姐姐下个月去北京工作，她已经买好了机票。妈妈不想让她去，因为北京离家太远了。",
+  "py": "Jiějie xià gè yuè qù Běijīng gōngzuò, tā yǐjīng mǎi hǎo le jīpiào. Māma bù xiǎng ràng tā qù, yīnwèi Běijīng lí jiā tài yuǎn le.",
+  "q_zh": "妈妈为什么不想让姐姐去？",
+  "q_py": "Māma wèi shénme bù xiǎng ràng jiějie qù?",
+  "options": [
+   {
+    "zh": "离家太远",
+    "py": "Lí jiā tài yuǎn"
+   },
+   {
+    "zh": "机票太贵",
+    "py": "Jīpiào tài guì"
+   },
+   {
+    "zh": "北京太冷",
+    "py": "Běijīng tài lěng"
+   }
+  ],
+  "bn": "বোন আগামী মাসে বেইজিংয়ে কাজে যাবে। অনেক দূরে বলে মা যেতে দিতে চান না।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T2-04",
+  "level": 2,
+  "kind": "text",
+  "set": null,
+  "zh": "昨天是妻子的生日，我送给她一块手表。她说这块手表很漂亮，她非常喜欢。",
+  "py": "Zuótiān shì qīzi de shēngrì, wǒ sòng gěi tā yī kuài shǒubiǎo. Tā shuō zhè kuài shǒubiǎo hěn piàoliang, tā fēicháng xǐhuan.",
+  "q_zh": "他送给妻子什么？",
+  "q_py": "Tā sòng gěi qīzi shénme?",
+  "options": [
+   {
+    "zh": "手表",
+    "py": "Shǒubiǎo"
+   },
+   {
+    "zh": "手机",
+    "py": "Shǒujī"
+   },
+   {
+    "zh": "衣服",
+    "py": "Yīfu"
+   }
+  ],
+  "bn": "গতকাল স্ত্রীর জন্মদিন ছিল, আমি তাকে একটি হাতঘড়ি দিয়েছি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T2-05",
+  "level": 2,
+  "kind": "text",
+  "set": null,
+  "zh": "我来中国一年了。来的时候，我听不懂中国人说话。现在我能和中国朋友说汉语了。",
+  "py": "Wǒ lái Zhōngguó yī nián le. Lái de shíhou, wǒ tīng bù dǒng Zhōngguórén shuōhuà. Xiànzài wǒ néng hé Zhōngguó péngyou shuō Hànyǔ le.",
+  "q_zh": "他现在怎么样？",
+  "q_py": "Tā xiànzài zěnmeyàng?",
+  "options": [
+   {
+    "zh": "会说汉语了",
+    "py": "Huì shuō Hànyǔ le"
+   },
+   {
+    "zh": "听不懂汉语",
+    "py": "Tīng bù dǒng Hànyǔ"
+   },
+   {
+    "zh": "想回家",
+    "py": "Xiǎng huí jiā"
+   }
+  ],
+  "bn": "আমি এক বছর হলো চীনে এসেছি। শুরুতে কথা বুঝতাম না, এখন চীনা বন্ধুদের সঙ্গে চীনায় কথা বলতে পারি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T2-06",
+  "level": 2,
+  "kind": "text",
+  "set": null,
+  "zh": "弟弟今天考试，他昨天晚上学习到十二点，所以早上起晚了，没吃早饭就去学校了。",
+  "py": "Dìdi jīntiān kǎoshì, tā zuótiān wǎnshang xuéxí dào shí’èr diǎn, suǒyǐ zǎoshang qǐ wǎn le, méi chī zǎofàn jiù qù xuéxiào le.",
+  "q_zh": "弟弟为什么没吃早饭？",
+  "q_py": "Dìdi wèi shénme méi chī zǎofàn?",
+  "options": [
+   {
+    "zh": "起晚了",
+    "py": "Qǐ wǎn le"
+   },
+   {
+    "zh": "生病了",
+    "py": "Shēngbìng le"
+   },
+   {
+    "zh": "不喜欢吃",
+    "py": "Bù xǐhuan chī"
+   }
+  ],
+  "bn": "ভাই গতকাল রাত বারোটা পর্যন্ত পড়েছে, তাই দেরিতে উঠে না খেয়েই স্কুলে গেছে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T2-07",
+  "level": 2,
+  "kind": "text",
+  "set": null,
+  "zh": "我家旁边有一个学校。早上路上车很多，我去上班要五十分钟。晚上车少，二十分钟就到家了。",
+  "py": "Wǒ jiā pángbiān yǒu yī gè xuéxiào. Zǎoshang lùshang chē hěn duō, wǒ qù shàngbān yào wǔshí fēnzhōng. Wǎnshang chē shǎo, èrshí fēnzhōng jiù dào jiā le.",
+  "q_zh": "他晚上回家要多长时间？",
+  "q_py": "Tā wǎnshang huí jiā yào duō cháng shíjiān?",
+  "options": [
+   {
+    "zh": "二十分钟",
+    "py": "Èrshí fēnzhōng"
+   },
+   {
+    "zh": "五十分钟",
+    "py": "Wǔshí fēnzhōng"
+   },
+   {
+    "zh": "十二分钟",
+    "py": "Shí’èr fēnzhōng"
+   }
+  ],
+  "bn": "সকালে রাস্তায় অনেক গাড়ি থাকে, অফিসে যেতে পঞ্চাশ মিনিট লাগে। রাতে বিশ মিনিটে বাড়ি পৌঁছাই।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T2-08",
+  "level": 2,
+  "kind": "text",
+  "set": null,
+  "zh": "这件红色的衣服有点儿小，那件白色的不大也不小，但是太贵了。我再去旁边的商店看看吧。",
+  "py": "Zhè jiàn hóngsè de yīfu yǒudiǎnr xiǎo, nà jiàn báisè de bù dà yě bù xiǎo, dànshì tài guì le. Wǒ zài qù pángbiān de shāngdiàn kànkan ba.",
+  "q_zh": "白色的衣服怎么样？",
+  "q_py": "Báisè de yīfu zěnmeyàng?",
+  "options": [
+   {
+    "zh": "太贵了",
+    "py": "Tài guì le"
+   },
+   {
+    "zh": "有点儿小",
+    "py": "Yǒudiǎnr xiǎo"
+   },
+   {
+    "zh": "有点儿大",
+    "py": "Yǒudiǎnr dà"
+   }
+  ],
+  "bn": "লাল পোশাকটি একটু ছোট, সাদাটির মাপ ঠিক কিন্তু দাম বেশি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D2-01",
+  "level": 2,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你怎么还不睡觉？",
+    "pinyin": "Nǐ zěnme hái bù shuìjiào?"
+   },
+   {
+    "zh": "明天有考试，我再看一会儿书。",
+    "pinyin": "Míngtiān yǒu kǎoshì, wǒ zài kàn yíhuìr shū."
+   }
+  ],
+  "q_zh": "女的明天要做什么？",
+  "q_py": "Nǚ de míngtiān yào zuò shénme?",
+  "options": [
+   {
+    "zh": "考试",
+    "py": "Kǎoshì"
+   },
+   {
+    "zh": "上班",
+    "py": "Shàngbān"
+   },
+   {
+    "zh": "旅游",
+    "py": "Lǚyóu"
+   }
+  ],
+  "bn": "পরীক্ষার জন্য রাত জেগে পড়া",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D2-02",
+  "level": 2,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "外面下雪了，别开车了。",
+    "pinyin": "Wàimiàn xià xuě le, bié kāichē le."
+   },
+   {
+    "zh": "好，我坐地铁去公司。",
+    "pinyin": "Hǎo, wǒ zuò dìtiě qù gōngsī."
+   }
+  ],
+  "q_zh": "女的怎么去公司？",
+  "q_py": "Nǚ de zěnme qù gōngsī?",
+  "options": [
+   {
+    "zh": "坐地铁",
+    "py": "Zuò dìtiě"
+   },
+   {
+    "zh": "开车",
+    "py": "Kāichē"
+   },
+   {
+    "zh": "走路",
+    "py": "Zǒulù"
+   }
+  ],
+  "bn": "তুষারের কারণে মেট্রোতে অফিসে যাওয়া",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D2-03",
+  "level": 2,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "这件衣服有白色的吗？",
+    "pinyin": "Zhè jiàn yīfu yǒu báisè de ma?"
+   },
+   {
+    "zh": "没有，有黑色和红色的。",
+    "pinyin": "Méiyǒu, yǒu hēisè hé hóngsè de."
+   }
+  ],
+  "q_zh": "他们可能在哪儿？",
+  "q_py": "Tāmen kěnéng zài nǎr?",
+  "options": [
+   {
+    "zh": "商店",
+    "py": "Shāngdiàn"
+   },
+   {
+    "zh": "教室",
+    "py": "Jiàoshì"
+   },
+   {
+    "zh": "医院",
+    "py": "Yīyuàn"
+   }
+  ],
+  "bn": "দোকানে পোশাকের রং জানতে চাওয়া",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D2-04",
+  "level": 2,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你篮球打得真好！",
+    "pinyin": "Nǐ lánqiú dǎ de zhēn hǎo!"
+   },
+   {
+    "zh": "我从七岁就开始打了。",
+    "pinyin": "Wǒ cóng qī suì jiù kāishǐ dǎ le."
+   }
+  ],
+  "q_zh": "女的几岁开始打篮球？",
+  "q_py": "Nǚ de jǐ suì kāishǐ dǎ lánqiú?",
+  "options": [
+   {
+    "zh": "七岁",
+    "py": "Qī suì"
+   },
+   {
+    "zh": "十岁",
+    "py": "Shí suì"
+   },
+   {
+    "zh": "一岁",
+    "py": "Yī suì"
+   }
+  ],
+  "bn": "ছোটবেলা থেকে বাস্কেটবল খেলা",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D2-05",
+  "level": 2,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "王老师在教室吗？",
+    "pinyin": "Wáng lǎoshī zài jiàoshì ma?"
+   },
+   {
+    "zh": "不在，她去打电话了。",
+    "pinyin": "Bù zài, tā qù dǎ diànhuà le."
+   }
+  ],
+  "q_zh": "王老师去做什么了？",
+  "q_py": "Wáng lǎoshī qù zuò shénme le?",
+  "options": [
+   {
+    "zh": "打电话",
+    "py": "Dǎ diànhuà"
+   },
+   {
+    "zh": "上课",
+    "py": "Shàngkè"
+   },
+   {
+    "zh": "吃饭",
+    "py": "Chī fàn"
+   }
+  ],
+  "bn": "শিক্ষক ফোন করতে গেছেন",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D2-06",
+  "level": 2,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你想吃点儿什么？",
+    "pinyin": "Nǐ xiǎng chī diǎnr shénme?"
+   },
+   {
+    "zh": "吃面条儿吧，天气太冷了。",
+    "pinyin": "Chī miàntiáor ba, tiānqì tài lěng le."
+   }
+  ],
+  "q_zh": "女的想吃什么？",
+  "q_py": "Nǚ de xiǎng chī shénme?",
+  "options": [
+   {
+    "zh": "面条儿",
+    "py": "Miàntiáor"
+   },
+   {
+    "zh": "米饭",
+    "py": "Mǐfàn"
+   },
+   {
+    "zh": "面包",
+    "py": "Miànbāo"
+   }
+  ],
+  "bn": "ঠান্ডার দিনে নুডলস খাওয়া",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D2-07",
+  "level": 2,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你怎么买了这么多菜？",
+    "pinyin": "Nǐ zěnme mǎi le zhème duō cài?"
+   },
+   {
+    "zh": "晚上有朋友来家里吃饭。",
+    "pinyin": "Wǎnshang yǒu péngyou lái jiā lǐ chī fàn."
+   }
+  ],
+  "q_zh": "晚上谁来家里？",
+  "q_py": "Wǎnshang shéi lái jiā lǐ?",
+  "options": [
+   {
+    "zh": "朋友",
+    "py": "Péngyou"
+   },
+   {
+    "zh": "老师",
+    "py": "Lǎoshī"
+   },
+   {
+    "zh": "爷爷",
+    "py": "Yéye"
+   }
+  ],
+  "bn": "অতিথির জন্য অনেক বাজার করা",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D2-08",
+  "level": 2,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "机票买好了吗？",
+    "pinyin": "Jīpiào mǎi hǎo le ma?"
+   },
+   {
+    "zh": "买好了，星期五早上九点的。",
+    "pinyin": "Mǎi hǎo le, xīngqīwǔ zǎoshang jiǔ diǎn de."
+   }
+  ],
+  "q_zh": "他们什么时候走？",
+  "q_py": "Tāmen shénme shíhou zǒu?",
+  "options": [
+   {
+    "zh": "星期五",
+    "py": "Xīngqīwǔ"
+   },
+   {
+    "zh": "星期天",
+    "py": "Xīngqītiān"
+   },
+   {
+    "zh": "今天",
+    "py": "Jīntiān"
+   }
+  ],
+  "bn": "বিমানের টিকিট কেনা হয়েছে",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D2-09",
+  "level": 2,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你的眼睛怎么红了？",
+    "pinyin": "Nǐ de yǎnjing zěnme hóng le?"
+   },
+   {
+    "zh": "昨天晚上没睡好。",
+    "pinyin": "Zuótiān wǎnshang méi shuì hǎo."
+   }
+  ],
+  "q_zh": "女的怎么了？",
+  "q_py": "Nǚ de zěnme le?",
+  "options": [
+   {
+    "zh": "没睡好",
+    "py": "Méi shuì hǎo"
+   },
+   {
+    "zh": "生病了",
+    "py": "Shēngbìng le"
+   },
+   {
+    "zh": "不高兴",
+    "py": "Bù gāoxìng"
+   }
+  ],
+  "bn": "রাতে ঘুম না হওয়ায় চোখ লাল",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D2-10",
+  "level": 2,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "从你家到公司远不远？",
+    "pinyin": "Cóng nǐ jiā dào gōngsī yuǎn bù yuǎn?"
+   },
+   {
+    "zh": "不远，坐公交车十五分钟。",
+    "pinyin": "Bù yuǎn, zuò gōngjiāochē shíwǔ fēnzhōng."
+   }
+  ],
+  "q_zh": "到公司要多长时间？",
+  "q_py": "Dào gōngsī yào duō cháng shíjiān?",
+  "options": [
+   {
+    "zh": "十五分钟",
+    "py": "Shíwǔ fēnzhōng"
+   },
+   {
+    "zh": "五分钟",
+    "py": "Wǔ fēnzhōng"
+   },
+   {
+    "zh": "五十分钟",
+    "py": "Wǔshí fēnzhōng"
+   }
+  ],
+  "bn": "বাসে পনেরো মিনিটে অফিস",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D2-11",
+  "level": 2,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你丈夫会做饭吗？",
+    "pinyin": "Nǐ zhàngfu huì zuò fàn ma?"
+   },
+   {
+    "zh": "会，他做的鱼非常好吃。",
+    "pinyin": "Huì, tā zuò de yú fēicháng hǎochī."
+   }
+  ],
+  "q_zh": "谁会做饭？",
+  "q_py": "Shéi huì zuò fàn?",
+  "options": [
+   {
+    "zh": "丈夫",
+    "py": "Zhàngfu"
+   },
+   {
+    "zh": "妻子",
+    "py": "Qīzi"
+   },
+   {
+    "zh": "妈妈",
+    "py": "Māma"
+   }
+  ],
+  "bn": "স্বামীর রান্না করা মাছ",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D2-12",
+  "level": 2,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你看见我的手机了吗？",
+    "pinyin": "Nǐ kànjiàn wǒ de shǒujī le ma?"
+   },
+   {
+    "zh": "在你的书包里吧。",
+    "pinyin": "Zài nǐ de shūbāo lǐ ba."
+   }
+  ],
+  "q_zh": "男的在找什么？",
+  "q_py": "Nán de zài zhǎo shénme?",
+  "options": [
+   {
+    "zh": "手机",
+    "py": "Shǒujī"
+   },
+   {
+    "zh": "书包",
+    "py": "Shūbāo"
+   },
+   {
+    "zh": "手表",
+    "py": "Shǒubiǎo"
+   }
+  ],
+  "bn": "হারানো মোবাইল খোঁজা",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D2-13",
+  "level": 2,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "星期天去游泳怎么样？",
+    "pinyin": "Xīngqītiān qù yóuyǒng zěnmeyàng?"
+   },
+   {
+    "zh": "我不会游泳，去唱歌吧。",
+    "pinyin": "Wǒ bù huì yóuyǒng, qù chàng gē ba."
+   }
+  ],
+  "q_zh": "女的想做什么？",
+  "q_py": "Nǚ de xiǎng zuò shénme?",
+  "options": [
+   {
+    "zh": "唱歌",
+    "py": "Chàng gē"
+   },
+   {
+    "zh": "游泳",
+    "py": "Yóuyǒng"
+   },
+   {
+    "zh": "跳舞",
+    "py": "Tiàowǔ"
+   }
+  ],
+  "bn": "সাঁতারের বদলে গান গাইতে যাওয়া",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D2-14",
+  "level": 2,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "这个字是什么意思？",
+    "pinyin": "Zhège zì shì shénme yìsi?"
+   },
+   {
+    "zh": "我也不认识，问问老师吧。",
+    "pinyin": "Wǒ yě bù rènshi, wènwen lǎoshī ba."
+   }
+  ],
+  "q_zh": "他们要问谁？",
+  "q_py": "Tāmen yào wèn shéi?",
+  "options": [
+   {
+    "zh": "老师",
+    "py": "Lǎoshī"
+   },
+   {
+    "zh": "同学",
+    "py": "Tóngxué"
+   },
+   {
+    "zh": "爸爸",
+    "py": "Bàba"
+   }
+  ],
+  "bn": "অচেনা অক্ষর নিয়ে শিক্ষককে জিজ্ঞাসা",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D2-15",
+  "level": 2,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你为什么学习汉语？",
+    "pinyin": "Nǐ wèi shénme xuéxí Hànyǔ?"
+   },
+   {
+    "zh": "我想去中国上大学。",
+    "pinyin": "Wǒ xiǎng qù Zhōngguó shàng dàxué."
+   }
+  ],
+  "q_zh": "女的想去中国做什么？",
+  "q_py": "Nǚ de xiǎng qù Zhōngguó zuò shénme?",
+  "options": [
+   {
+    "zh": "上大学",
+    "py": "Shàng dàxué"
+   },
+   {
+    "zh": "工作",
+    "py": "Gōngzuò"
+   },
+   {
+    "zh": "旅游",
+    "py": "Lǚyóu"
+   }
+  ],
+  "bn": "চীনে পড়তে যাওয়ার ইচ্ছা",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D2-16",
+  "level": 2,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "孩子几点下课？",
+    "pinyin": "Háizi jǐ diǎn xiàkè?"
+   },
+   {
+    "zh": "四点，我去学校找他。",
+    "pinyin": "Sì diǎn, wǒ qù xuéxiào zhǎo tā."
+   }
+  ],
+  "q_zh": "女的要去哪儿？",
+  "q_py": "Nǚ de yào qù nǎr?",
+  "options": [
+   {
+    "zh": "学校",
+    "py": "Xuéxiào"
+   },
+   {
+    "zh": "公司",
+    "py": "Gōngsī"
+   },
+   {
+    "zh": "车站",
+    "py": "Chēzhàn"
+   }
+  ],
+  "bn": "স্কুল থেকে সন্তানকে আনা",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D2-17",
+  "level": 2,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你喝咖啡还是喝茶？",
+    "pinyin": "Nǐ hē kāfēi háishi hē chá?"
+   },
+   {
+    "zh": "咖啡，不要牛奶。",
+    "pinyin": "Kāfēi, búyào niúnǎi."
+   }
+  ],
+  "q_zh": "女的不要什么？",
+  "q_py": "Nǚ de búyào shénme?",
+  "options": [
+   {
+    "zh": "牛奶",
+    "py": "Niúnǎi"
+   },
+   {
+    "zh": "咖啡",
+    "py": "Kāfēi"
+   },
+   {
+    "zh": "茶",
+    "py": "Chá"
+   }
+  ],
+  "bn": "দুধ ছাড়া কফি চাওয়া",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D2-18",
+  "level": 2,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你妹妹长得真高！",
+    "pinyin": "Nǐ mèimei cháng de zhēn gāo!"
+   },
+   {
+    "zh": "是，她比我高多了。",
+    "pinyin": "Shì, tā bǐ wǒ gāo duō le."
+   }
+  ],
+  "q_zh": "谁最高？",
+  "q_py": "Shéi zuì gāo?",
+  "options": [
+   {
+    "zh": "妹妹",
+    "py": "Mèimei"
+   },
+   {
+    "zh": "女的",
+    "py": "Nǚ de"
+   },
+   {
+    "zh": "男的",
+    "py": "Nán de"
+   }
+  ],
+  "bn": "ছোট বোনের লম্বা হওয়া",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D2-19",
+  "level": 2,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "医生，我要吃几天药？",
+    "pinyin": "Yīshēng, wǒ yào chī jǐ tiān yào?"
+   },
+   {
+    "zh": "三天，要多休息。",
+    "pinyin": "Sān tiān, yào duō xiūxi."
+   }
+  ],
+  "q_zh": "男的要吃几天药？",
+  "q_py": "Nán de yào chī jǐ tiān yào?",
+  "options": [
+   {
+    "zh": "三天",
+    "py": "Sān tiān"
+   },
+   {
+    "zh": "四天",
+    "py": "Sì tiān"
+   },
+   {
+    "zh": "十天",
+    "py": "Shí tiān"
+   }
+  ],
+  "bn": "ডাক্তার ওষুধের কথা বলছেন",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D2-20",
+  "level": 2,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "电影开始了吗？",
+    "pinyin": "Diànyǐng kāishǐ le ma?"
+   },
+   {
+    "zh": "还没有，还有十分钟。",
+    "pinyin": "Hái méiyǒu, hái yǒu shí fēnzhōng."
+   }
+  ],
+  "q_zh": "电影怎么样了？",
+  "q_py": "Diànyǐng zěnmeyàng le?",
+  "options": [
+   {
+    "zh": "还没开始",
+    "py": "Hái méi kāishǐ"
+   },
+   {
+    "zh": "已经开始了",
+    "py": "Yǐjīng kāishǐ le"
+   },
+   {
+    "zh": "已经完了",
+    "py": "Yǐjīng wán le"
+   }
+  ],
+  "bn": "সিনেমা শুরু হতে দশ মিনিট বাকি",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D2-21",
+  "level": 2,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你昨天怎么没来上课？",
+    "pinyin": "Nǐ zuótiān zěnme méi lái shàngkè?"
+   },
+   {
+    "zh": "我去机场送爸爸了。",
+    "pinyin": "Wǒ qù jīchǎng sòng bàba le."
+   }
+  ],
+  "q_zh": "女的昨天做什么了？",
+  "q_py": "Nǚ de zuótiān zuò shénme le?",
+  "options": [
+   {
+    "zh": "送爸爸",
+    "py": "Sòng bàba"
+   },
+   {
+    "zh": "看医生",
+    "py": "Kàn yīshēng"
+   },
+   {
+    "zh": "买东西",
+    "py": "Mǎi dōngxi"
+   }
+  ],
+  "bn": "বাবাকে বিমানবন্দরে পৌঁছে দেওয়া",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D2-22",
+  "level": 2,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "房间里太热了。",
+    "pinyin": "Fángjiān lǐ tài rè le."
+   },
+   {
+    "zh": "我去开门。",
+    "pinyin": "Wǒ qù kāi mén."
+   }
+  ],
+  "q_zh": "女的要做什么？",
+  "q_py": "Nǚ de yào zuò shénme?",
+  "options": [
+   {
+    "zh": "开门",
+    "py": "Kāi mén"
+   },
+   {
+    "zh": "喝水",
+    "py": "Hē shuǐ"
+   },
+   {
+    "zh": "出门",
+    "py": "Chūmén"
+   }
+  ],
+  "bn": "গরম ঘরের দরজা খোলা",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D2-23",
+  "level": 2,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你们是怎么认识的？",
+    "pinyin": "Nǐmen shì zěnme rènshi de?"
+   },
+   {
+    "zh": "我们是大学同学。",
+    "pinyin": "Wǒmen shì dàxué tóngxué."
+   }
+  ],
+  "q_zh": "他们可能是什么人？",
+  "q_py": "Tāmen kěnéng shì shénme rén?",
+  "options": [
+   {
+    "zh": "同学",
+    "py": "Tóngxué"
+   },
+   {
+    "zh": "家人",
+    "py": "Jiārén"
+   },
+   {
+    "zh": "老师和学生",
+    "py": "Lǎoshī hé xuéshēng"
+   }
+  ],
+  "bn": "বিশ্ববিদ্যালয়ের সহপাঠীদের পরিচয়",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D2-24",
+  "level": 2,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "考试的题多吗？",
+    "pinyin": "Kǎoshì de tí duō ma?"
+   },
+   {
+    "zh": "很多，我没做完。",
+    "pinyin": "Hěn duō, wǒ méi zuò wán."
+   }
+  ],
+  "q_zh": "考试怎么样？",
+  "q_py": "Kǎoshì zěnmeyàng?",
+  "options": [
+   {
+    "zh": "没做完",
+    "py": "Méi zuò wán"
+   },
+   {
+    "zh": "题很少",
+    "py": "Tí hěn shǎo"
+   },
+   {
+    "zh": "做完了",
+    "py": "Zuò wán le"
+   }
+  ],
+  "bn": "পরীক্ষার সব প্রশ্ন শেষ করতে না পারা",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P3-01",
+  "level": 3,
+  "kind": "pair",
+  "set": "1",
+  "a_zh": "经理怎么没来开会？",
+  "a_py": "Jīnglǐ zěnme méi lái kāihuì?",
+  "b_zh": "他坐的飞机晚点了。",
+  "b_py": "Tā zuò de fēijī wǎndiǎn le.",
+  "a_bn": "ম্যানেজার সভায় আসেননি কেন?",
+  "b_bn": "তাঁর বিমান দেরি করেছে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P3-02",
+  "level": 3,
+  "kind": "pair",
+  "set": "1",
+  "a_zh": "你感冒好了没有？",
+  "a_py": "Nǐ gǎnmào hǎo le méiyǒu?",
+  "b_zh": "好多了，已经不发烧了。",
+  "b_py": "Hǎoduō le, yǐjīng bù fāshāo le.",
+  "a_bn": "তোমার সর্দি সেরেছে?",
+  "b_bn": "অনেকটা, আর জ্বর নেই।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P3-03",
+  "level": 3,
+  "kind": "pair",
+  "set": "1",
+  "a_zh": "这条裤子有点儿短。",
+  "a_py": "Zhè tiáo kùzi yǒudiǎnr duǎn.",
+  "b_zh": "那您试试这条长一点儿的。",
+  "b_py": "Nà nín shìshi zhè tiáo cháng yìdiǎnr de.",
+  "a_bn": "এই প্যান্টটি একটু ছোট।",
+  "b_bn": "তাহলে এই লম্বাটি পরে দেখুন।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P3-04",
+  "level": 3,
+  "kind": "pair",
+  "set": "1",
+  "a_zh": "我把护照忘在办公室了。",
+  "a_py": "Wǒ bǎ hùzhào wàng zài bàngōngshì le.",
+  "b_zh": "别着急，我给你送过去。",
+  "b_py": "Bié zháojí, wǒ gěi nǐ sòng guòqù.",
+  "a_bn": "পাসপোর্ট অফিসে ফেলে এসেছি।",
+  "b_bn": "অস্থির হয়ো না, আমি পৌঁছে দিচ্ছি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P3-05",
+  "level": 3,
+  "kind": "pair",
+  "set": "1",
+  "a_zh": "你觉得哪个季节最舒服？",
+  "a_py": "Nǐ juéde nǎge jìjié zuì shūfu?",
+  "b_zh": "秋天，不冷也不热。",
+  "b_py": "Qiūtiān, bù lěng yě bù rè.",
+  "a_bn": "কোন ঋতু সবচেয়ে আরামের?",
+  "b_bn": "শরৎ, ঠান্ডাও না গরমও না।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P3-06",
+  "level": 3,
+  "kind": "pair",
+  "set": "1",
+  "a_zh": "这个字怎么读？",
+  "a_py": "Zhège zì zěnme dú?",
+  "b_zh": "我也不认识，查一下词典吧。",
+  "b_py": "Wǒ yě bù rènshi, chá yíxià cídiǎn ba.",
+  "a_bn": "এই অক্ষরের উচ্চারণ কী?",
+  "b_bn": "আমিও চিনি না, অভিধান দেখি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P3-07",
+  "level": 3,
+  "kind": "pair",
+  "set": "2",
+  "a_zh": "你家附近有银行吗？",
+  "a_py": "Nǐ jiā fùjìn yǒu yínháng ma?",
+  "b_zh": "有，就在超市对面。",
+  "b_py": "Yǒu, jiù zài chāoshì duìmiàn.",
+  "a_bn": "তোমার বাড়ির কাছে ব্যাংক আছে?",
+  "b_bn": "আছে, সুপারমার্কেটের উল্টো দিকে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P3-08",
+  "level": 3,
+  "kind": "pair",
+  "set": "2",
+  "a_zh": "孩子为什么哭了？",
+  "a_py": "Háizi wèi shénme kū le?",
+  "b_zh": "他的球被哥哥拿走了。",
+  "b_py": "Tā de qiú bèi gēge ná zǒu le.",
+  "a_bn": "বাচ্চাটি কাঁদছে কেন?",
+  "b_bn": "বড় ভাই তার বল নিয়ে গেছে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P3-09",
+  "level": 3,
+  "kind": "pair",
+  "set": "2",
+  "a_zh": "你打算什么时候结婚？",
+  "a_py": "Nǐ dǎsuàn shénme shíhou jiéhūn?",
+  "b_zh": "明年春天。",
+  "b_py": "Míngnián chūntiān.",
+  "a_bn": "কবে বিয়ে করার ইচ্ছা?",
+  "b_bn": "আগামী বসন্তে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P3-10",
+  "level": 3,
+  "kind": "pair",
+  "set": "2",
+  "a_zh": "比赛的结果怎么样？",
+  "a_py": "Bǐsài de jiéguǒ zěnmeyàng?",
+  "b_zh": "我们班得了第一名！",
+  "b_py": "Wǒmen bān dé le dì yī míng!",
+  "a_bn": "প্রতিযোগিতার ফল কী?",
+  "b_bn": "আমাদের ক্লাস প্রথম হয়েছে!",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P3-11",
+  "level": 3,
+  "kind": "pair",
+  "set": "2",
+  "a_zh": "你要不要加点儿糖？",
+  "a_py": "Nǐ yào bú yào jiā diǎnr táng?",
+  "b_zh": "不用，我不喜欢太甜的。",
+  "b_py": "Búyòng, wǒ bù xǐhuan tài tián de.",
+  "a_bn": "একটু চিনি দেব?",
+  "b_bn": "না, বেশি মিষ্টি ভালো লাগে না।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P3-12",
+  "level": 3,
+  "kind": "pair",
+  "set": "2",
+  "a_zh": "这些照片是在哪儿照的？",
+  "a_py": "Zhèxiē zhàopiàn shì zài nǎr zhào de?",
+  "b_zh": "在我奶奶家的花园里。",
+  "b_py": "Zài wǒ nǎinai jiā de huāyuán lǐ.",
+  "a_bn": "ছবিগুলো কোথায় তোলা?",
+  "b_bn": "দাদির বাড়ির বাগানে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P3-13",
+  "level": 3,
+  "kind": "pair",
+  "set": "3",
+  "a_zh": "服务员，请给我菜单。",
+  "a_py": "Fúwùyuán, qǐng gěi wǒ càidān.",
+  "b_zh": "好的，您先喝点儿水。",
+  "b_py": "Hǎo de, nín xiān hē diǎnr shuǐ.",
+  "a_bn": "মেনুটি দিন।",
+  "b_bn": "দিচ্ছি, আগে একটু পানি খান।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P3-14",
+  "level": 3,
+  "kind": "pair",
+  "set": "3",
+  "a_zh": "你怎么瘦了这么多？",
+  "a_py": "Nǐ zěnme shòu le zhème duō?",
+  "b_zh": "我每天坚持跑步。",
+  "b_py": "Wǒ měi tiān jiānchí pǎobù.",
+  "a_bn": "এত রোগা হলে কীভাবে?",
+  "b_bn": "প্রতিদিন নিয়মিত দৌড়াই।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P3-15",
+  "level": 3,
+  "kind": "pair",
+  "set": "3",
+  "a_zh": "电梯坏了，怎么办？",
+  "a_py": "Diàntī huài le, zěnme bàn?",
+  "b_zh": "那就走上去吧，才三楼。",
+  "b_py": "Nà jiù zǒu shàngqù ba, cái sān lóu.",
+  "a_bn": "লিফট নষ্ট, কী করব?",
+  "b_bn": "হেঁটেই উঠি, মাত্র তিনতলা।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P3-16",
+  "level": 3,
+  "kind": "pair",
+  "set": "3",
+  "a_zh": "我能参加你们的活动吗？",
+  "a_py": "Wǒ néng cānjiā nǐmen de huódòng ma?",
+  "b_zh": "当然可以，非常欢迎！",
+  "b_py": "Dāngrán kěyǐ, fēicháng huānyíng!",
+  "a_bn": "তোমাদের আয়োজনে যোগ দিতে পারি?",
+  "b_bn": "অবশ্যই, স্বাগত!",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P3-17",
+  "level": 3,
+  "kind": "pair",
+  "set": "3",
+  "a_zh": "你把作业写完了吗？",
+  "a_py": "Nǐ bǎ zuòyè xiě wán le ma?",
+  "b_zh": "还差一道题。",
+  "b_py": "Hái chà yī dào tí.",
+  "a_bn": "বাড়ির কাজ শেষ?",
+  "b_bn": "আর একটি প্রশ্ন বাকি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P3-18",
+  "level": 3,
+  "kind": "pair",
+  "set": "3",
+  "a_zh": "这个包多少钱买的？",
+  "a_py": "Zhège bāo duōshao qián mǎi de?",
+  "b_zh": "才三百块，很便宜。",
+  "b_py": "Cái sān bǎi kuài, hěn piányi.",
+  "a_bn": "ব্যাগটি কত দিয়ে কিনেছ?",
+  "b_bn": "মাত্র তিনশ ইউয়ান, খুব সস্তা।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P3-19",
+  "level": 3,
+  "kind": "pair",
+  "set": "4",
+  "a_zh": "图书馆的书可以借多久？",
+  "a_py": "Túshūguǎn de shū kěyǐ jiè duō jiǔ?",
+  "b_zh": "一个月，然后要还。",
+  "b_py": "Yī gè yuè, ránhòu yào hái.",
+  "a_bn": "গ্রন্থাগারের বই কতদিন রাখা যায়?",
+  "b_bn": "এক মাস, তারপর ফেরত দিতে হয়।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P3-20",
+  "level": 3,
+  "kind": "pair",
+  "set": "4",
+  "a_zh": "你为什么要换工作？",
+  "a_py": "Nǐ wèi shénme yào huàn gōngzuò?",
+  "b_zh": "现在的公司离家太远了。",
+  "b_py": "Xiànzài de gōngsī lí jiā tài yuǎn le.",
+  "a_bn": "চাকরি বদলাতে চাও কেন?",
+  "b_bn": "এখনকার অফিস বাড়ি থেকে অনেক দূরে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P3-21",
+  "level": 3,
+  "kind": "pair",
+  "set": "4",
+  "a_zh": "外面刮大风了。",
+  "a_py": "Wàimiàn guā dà fēng le.",
+  "b_zh": "那我们别去爬山了。",
+  "b_py": "Nà wǒmen bié qù pá shān le.",
+  "a_bn": "বাইরে জোরে বাতাস বইছে।",
+  "b_bn": "তাহলে আজ পাহাড়ে না যাই।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P3-22",
+  "level": 3,
+  "kind": "pair",
+  "set": "4",
+  "a_zh": "你看见小狗了吗？",
+  "a_py": "Nǐ kànjiàn xiǎo gǒu le ma?",
+  "b_zh": "它在床下面睡觉呢。",
+  "b_py": "Tā zài chuáng xiàmiàn shuìjiào ne.",
+  "a_bn": "কুকুরছানাটিকে দেখেছ?",
+  "b_bn": "খাটের নিচে ঘুমাচ্ছে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P3-23",
+  "level": 3,
+  "kind": "pair",
+  "set": "4",
+  "a_zh": "听说你找到新工作了！",
+  "a_py": "Tīngshuō nǐ zhǎo dào xīn gōngzuò le!",
+  "b_zh": "对，晚上我请你吃饭。",
+  "b_py": "Duì, wǎnshang wǒ qǐng nǐ chī fàn.",
+  "a_bn": "শুনলাম নতুন চাকরি পেয়েছ!",
+  "b_bn": "হ্যাঁ, রাতে আমি তোমাকে খাওয়াব।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-P3-24",
+  "level": 3,
+  "kind": "pair",
+  "set": "4",
+  "a_zh": "邮件你收到了吗？",
+  "a_py": "Yóujiàn nǐ shōudào le ma?",
+  "b_zh": "收到了，我马上回。",
+  "b_py": "Shōudào le, wǒ mǎshàng huí.",
+  "a_bn": "ইমেইলটি পেয়েছ?",
+  "b_bn": "পেয়েছি, এখনই উত্তর দিচ্ছি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G3-01",
+  "level": 3,
+  "kind": "gap",
+  "set": "1",
+  "word": "健康",
+  "word_py": "jiànkāng",
+  "zh": "多运动对身体健康有好处。",
+  "py": "Duō yùndòng duì shēntǐ jiànkāng yǒu hǎochù.",
+  "gap_zh": "多运动对身体＿＿有好处。",
+  "bn": "বেশি ব্যায়াম স্বাস্থ্যের জন্য ভালো।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G3-02",
+  "level": 3,
+  "kind": "gap",
+  "set": "1",
+  "word": "越来越",
+  "word_py": "yuè lái yuè",
+  "zh": "天气越来越冷了。",
+  "py": "Tiānqì yuè lái yuè lěng le.",
+  "gap_zh": "天气＿＿冷了。",
+  "bn": "আবহাওয়া ক্রমেই ঠান্ডা হচ্ছে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G3-03",
+  "level": 3,
+  "kind": "gap",
+  "set": "1",
+  "word": "附近",
+  "word_py": "fùjìn",
+  "zh": "请问，这附近有地铁站吗？",
+  "py": "Qǐngwèn, zhè fùjìn yǒu dìtiězhàn ma?",
+  "gap_zh": "请问，这＿＿有地铁站吗？",
+  "bn": "এই এলাকায় কি মেট্রো স্টেশন আছে?",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G3-04",
+  "level": 3,
+  "kind": "gap",
+  "set": "1",
+  "word": "把",
+  "word_py": "bǎ",
+  "zh": "请把门关上。",
+  "py": "Qǐng bǎ mén guān shàng.",
+  "gap_zh": "请＿＿门关上。",
+  "bn": "দরজাটি বন্ধ করুন।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G3-05",
+  "level": 3,
+  "kind": "gap",
+  "set": "1",
+  "word": "如果",
+  "word_py": "rúguǒ",
+  "zh": "如果明天下雨，我们就不去了。",
+  "py": "Rúguǒ míngtiān xià yǔ, wǒmen jiù bù qù le.",
+  "gap_zh": "＿＿明天下雨，我们就不去了。",
+  "bn": "কাল বৃষ্টি হলে আমরা যাব না।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G3-06",
+  "level": 3,
+  "kind": "gap",
+  "set": "1",
+  "word": "锻炼",
+  "word_py": "duànliàn",
+  "zh": "爷爷每天早上去公园锻炼。",
+  "py": "Yéye měi tiān zǎoshang qù gōngyuán duànliàn.",
+  "gap_zh": "爷爷每天早上去公园＿＿。",
+  "bn": "দাদা প্রতিদিন সকালে পার্কে শরীরচর্চা করেন।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G3-07",
+  "level": 3,
+  "kind": "gap",
+  "set": "2",
+  "word": "感冒",
+  "word_py": "gǎnmào",
+  "zh": "他感冒了，今天请假。",
+  "py": "Tā gǎnmào le, jīntiān qǐngjià.",
+  "gap_zh": "他＿＿了，今天请假。",
+  "bn": "তার সর্দি হয়েছে, আজ ছুটি নিয়েছে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G3-08",
+  "level": 3,
+  "kind": "gap",
+  "set": "2",
+  "word": "被",
+  "word_py": "bèi",
+  "zh": "蛋糕被弟弟吃完了。",
+  "py": "Dàngāo bèi dìdi chī wán le.",
+  "gap_zh": "蛋糕＿＿弟弟吃完了。",
+  "bn": "কেকটি ছোট ভাই খেয়ে শেষ করেছে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G3-09",
+  "level": 3,
+  "kind": "gap",
+  "set": "2",
+  "word": "终于",
+  "word_py": "zhōngyú",
+  "zh": "等了两个小时，他终于来了。",
+  "py": "Děng le liǎng gè xiǎoshí, tā zhōngyú lái le.",
+  "gap_zh": "等了两个小时，他＿＿来了。",
+  "bn": "দুই ঘণ্টা অপেক্ষার পর সে অবশেষে এল।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G3-10",
+  "level": 3,
+  "kind": "gap",
+  "set": "2",
+  "word": "习惯",
+  "word_py": "xíguàn",
+  "zh": "睡觉前看书是个好习惯。",
+  "py": "Shuìjiào qián kàn shū shì gè hǎo xíguàn.",
+  "gap_zh": "睡觉前看书是个好＿＿。",
+  "bn": "ঘুমের আগে বই পড়া ভালো অভ্যাস।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G3-11",
+  "level": 3,
+  "kind": "gap",
+  "set": "2",
+  "word": "或者",
+  "word_py": "huòzhě",
+  "zh": "周六或者周日都可以。",
+  "py": "Zhōuliù huòzhě zhōurì dōu kěyǐ.",
+  "gap_zh": "周六＿＿周日都可以。",
+  "bn": "শনি বা রবিবার, যেকোনো দিন চলবে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G3-12",
+  "level": 3,
+  "kind": "gap",
+  "set": "2",
+  "word": "简单",
+  "word_py": "jiǎndān",
+  "zh": "这道题很简单，我一分钟就做完了。",
+  "py": "Zhè dào tí hěn jiǎndān, wǒ yī fēnzhōng jiù zuò wán le.",
+  "gap_zh": "这道题很＿＿，我一分钟就做完了。",
+  "bn": "প্রশ্নটি সহজ, এক মিনিটেই করে ফেলেছি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G3-13",
+  "level": 3,
+  "kind": "gap",
+  "set": "3",
+  "word": "一边",
+  "word_py": "yìbiān",
+  "zh": "他喜欢一边听音乐一边做饭。",
+  "py": "Tā xǐhuan yìbiān tīng yīnyuè yìbiān zuò fàn.",
+  "gap_zh": "他喜欢＿＿听音乐＿＿做饭。",
+  "bn": "সে গান শুনতে শুনতে রান্না করতে পছন্দ করে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G3-14",
+  "level": 3,
+  "kind": "gap",
+  "set": "3",
+  "word": "参加",
+  "word_py": "cānjiā",
+  "zh": "这次会议有多少人参加？",
+  "py": "Zhè cì huìyì yǒu duōshao rén cānjiā?",
+  "gap_zh": "这次会议有多少人＿＿？",
+  "bn": "এই সভায় কতজন অংশ নিচ্ছেন?",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G3-15",
+  "level": 3,
+  "kind": "gap",
+  "set": "3",
+  "word": "为了",
+  "word_py": "wèile",
+  "zh": "为了学好汉语，他去了中国。",
+  "py": "Wèile xué hǎo Hànyǔ, tā qù le Zhōngguó.",
+  "gap_zh": "＿＿学好汉语，他去了中国。",
+  "bn": "চীনা ভালো করে শিখতে সে চীনে গেছে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G3-16",
+  "level": 3,
+  "kind": "gap",
+  "set": "3",
+  "word": "新鲜",
+  "word_py": "xīnxiān",
+  "zh": "这些水果真新鲜，是今天早上买的吧？",
+  "py": "Zhèxiē shuǐguǒ zhēn xīnxiān, shì jīntiān zǎoshang mǎi de ba?",
+  "gap_zh": "这些水果真＿＿，是今天早上买的吧？",
+  "bn": "ফলগুলো বেশ তাজা, আজ সকালে কেনা?",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G3-17",
+  "level": 3,
+  "kind": "gap",
+  "set": "3",
+  "word": "城市",
+  "word_py": "chéngshì",
+  "zh": "北京是一个很大的城市。",
+  "py": "Běijīng shì yī gè hěn dà de chéngshì.",
+  "gap_zh": "北京是一个很大的＿＿。",
+  "bn": "বেইজিং একটি অনেক বড় শহর।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G3-18",
+  "level": 3,
+  "kind": "gap",
+  "set": "3",
+  "word": "着急",
+  "word_py": "zháojí",
+  "zh": "别着急，还有时间。",
+  "py": "Bié zháojí, hái yǒu shíjiān.",
+  "gap_zh": "别＿＿，还有时间。",
+  "bn": "অস্থির হয়ো না, এখনও সময় আছে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G3-19",
+  "level": 3,
+  "kind": "gap",
+  "set": "4",
+  "word": "几乎",
+  "word_py": "jīhū",
+  "zh": "这个班几乎每个人都去过中国。",
+  "py": "Zhège bān jīhū měi gè rén dōu qù guo Zhōngguó.",
+  "gap_zh": "这个班＿＿每个人都去过中国。",
+  "bn": "এই ক্লাসের প্রায় সবাই চীনে গেছে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G3-20",
+  "level": 3,
+  "kind": "gap",
+  "set": "4",
+  "word": "决定",
+  "word_py": "juédìng",
+  "zh": "我决定明年去中国留学。",
+  "py": "Wǒ juédìng míngnián qù Zhōngguó liúxué.",
+  "gap_zh": "我＿＿明年去中国留学。",
+  "bn": "আমি আগামী বছর চীনে পড়তে যাওয়ার সিদ্ধান্ত নিয়েছি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G3-21",
+  "level": 3,
+  "kind": "gap",
+  "set": "4",
+  "word": "水平",
+  "word_py": "shuǐpíng",
+  "zh": "他的汉语水平提高得很快。",
+  "py": "Tā de Hànyǔ shuǐpíng tígāo de hěn kuài.",
+  "gap_zh": "他的汉语＿＿提高得很快。",
+  "bn": "তার চীনার মান দ্রুত বাড়ছে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G3-22",
+  "level": 3,
+  "kind": "gap",
+  "set": "4",
+  "word": "只要",
+  "word_py": "zhǐyào",
+  "zh": "只要努力，就能学好。",
+  "py": "Zhǐyào nǔlì, jiù néng xué hǎo.",
+  "gap_zh": "＿＿努力，就能学好。",
+  "bn": "চেষ্টা করলেই ভালো শেখা যায়।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G3-23",
+  "level": 3,
+  "kind": "gap",
+  "set": "4",
+  "word": "干净",
+  "word_py": "gānjìng",
+  "zh": "房间打扫得很干净。",
+  "py": "Fángjiān dǎsǎo de hěn gānjìng.",
+  "gap_zh": "房间打扫得很＿＿。",
+  "bn": "ঘরটি খুব পরিষ্কার করা হয়েছে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-G3-24",
+  "level": 3,
+  "kind": "gap",
+  "set": "4",
+  "word": "双",
+  "word_py": "shuāng",
+  "zh": "我想买一双运动鞋。",
+  "py": "Wǒ xiǎng mǎi yī shuāng yùndòngxié.",
+  "gap_zh": "我想买一＿＿运动鞋。",
+  "bn": "আমি এক জোড়া খেলার জুতা কিনতে চাই।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T3-01",
+  "level": 3,
+  "kind": "text",
+  "set": null,
+  "zh": "很多人喜欢晚上喝咖啡，但是喝了以后常常睡不着觉。如果想睡得好，晚上最好喝一杯热牛奶。",
+  "py": "Hěn duō rén xǐhuan wǎnshang hē kāfēi, dànshì hē le yǐhòu chángcháng shuì bù zháo jiào. Rúguǒ xiǎng shuì de hǎo, wǎnshang zuìhǎo hē yī bēi rè niúnǎi.",
+  "q_zh": "晚上最好喝什么？",
+  "q_py": "Wǎnshang zuìhǎo hē shénme?",
+  "options": [
+   {
+    "zh": "热牛奶",
+    "py": "Rè niúnǎi"
+   },
+   {
+    "zh": "咖啡",
+    "py": "Kāfēi"
+   },
+   {
+    "zh": "茶",
+    "py": "Chá"
+   }
+  ],
+  "bn": "রাতে কফি খেলে অনেকের ঘুম আসে না। ভালো ঘুমের জন্য গরম দুধ খাওয়া ভালো।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T3-02",
+  "level": 3,
+  "kind": "text",
+  "set": null,
+  "zh": "我和丈夫是在图书馆认识的。那天我找不到想要的书，他帮我找到了。后来我们就常常一起学习了。",
+  "py": "Wǒ hé zhàngfu shì zài túshūguǎn rènshi de. Nà tiān wǒ zhǎo bù dào xiǎng yào de shū, tā bāng wǒ zhǎo dào le. Hòulái wǒmen jiù chángcháng yìqǐ xuéxí le.",
+  "q_zh": "他们是在哪儿认识的？",
+  "q_py": "Tāmen shì zài nǎr rènshi de?",
+  "options": [
+   {
+    "zh": "图书馆",
+    "py": "Túshūguǎn"
+   },
+   {
+    "zh": "公司",
+    "py": "Gōngsī"
+   },
+   {
+    "zh": "车站",
+    "py": "Chēzhàn"
+   }
+  ],
+  "bn": "আমি ও আমার স্বামী গ্রন্থাগারে পরিচিত হই। সেদিন তিনি আমার বইটি খুঁজে দেন।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T3-03",
+  "level": 3,
+  "kind": "text",
+  "set": null,
+  "zh": "这个小区环境很好，也很安静，离地铁站只有五分钟。就是房子有点儿旧，而且没有电梯。",
+  "py": "Zhège xiǎoqū huánjìng hěn hǎo, yě hěn ānjìng, lí dìtiězhàn zhǐyǒu wǔ fēnzhōng. Jiù shì fángzi yǒudiǎnr jiù, érqiě méiyǒu diàntī.",
+  "q_zh": "这个小区有什么问题？",
+  "q_py": "Zhège xiǎoqū yǒu shénme wèntí?",
+  "options": [
+   {
+    "zh": "没有电梯",
+    "py": "Méiyǒu diàntī"
+   },
+   {
+    "zh": "不安静",
+    "py": "Bù ānjìng"
+   },
+   {
+    "zh": "离地铁站远",
+    "py": "Lí dìtiězhàn yuǎn"
+   }
+  ],
+  "bn": "এলাকাটি শান্ত, মেট্রোর কাছে। তবে বাড়িটি একটু পুরোনো, লিফট নেই।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T3-04",
+  "level": 3,
+  "kind": "text",
+  "set": null,
+  "zh": "我儿子特别喜欢动物，每个周末都要我带他去动物园。他说他以后要当一个给动物看病的医生。",
+  "py": "Wǒ érzi tèbié xǐhuan dòngwù, měi gè zhōumò dōu yào wǒ dài tā qù dòngwùyuán. Tā shuō tā yǐhòu yào dāng yī gè gěi dòngwù kànbìng de yīshēng.",
+  "q_zh": "儿子以后想做什么？",
+  "q_py": "Érzi yǐhòu xiǎng zuò shénme?",
+  "options": [
+   {
+    "zh": "医生",
+    "py": "Yīshēng"
+   },
+   {
+    "zh": "老师",
+    "py": "Lǎoshī"
+   },
+   {
+    "zh": "司机",
+    "py": "Sījī"
+   }
+  ],
+  "bn": "আমার ছেলে প্রাণী ভালোবাসে, বড় হয়ে পশুর চিকিৎসক হতে চায়।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T3-05",
+  "level": 3,
+  "kind": "text",
+  "set": null,
+  "zh": "下个星期公司要开一个重要的会议，经理让我准备会议室和水果。我怕忘了，就把这些都写在本子上了。",
+  "py": "Xià gè xīngqī gōngsī yào kāi yī gè zhòngyào de huìyì, jīnglǐ ràng wǒ zhǔnbèi huìyìshì hé shuǐguǒ. Wǒ pà wàng le, jiù bǎ zhèxiē dōu xiě zài běnzi shàng le.",
+  "q_zh": "他为什么写在本子上？",
+  "q_py": "Tā wèi shénme xiě zài běnzi shàng?",
+  "options": [
+   {
+    "zh": "怕忘了",
+    "py": "Pà wàng le"
+   },
+   {
+    "zh": "经理要看",
+    "py": "Jīnglǐ yào kàn"
+   },
+   {
+    "zh": "要给同事",
+    "py": "Yào gěi tóngshì"
+   }
+  ],
+  "bn": "আগামী সপ্তাহে জরুরি সভা। ভুলে যাওয়ার ভয়ে সব খাতায় লিখে রেখেছি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T3-06",
+  "level": 3,
+  "kind": "text",
+  "set": null,
+  "zh": "以前我去哪儿都开车，现在我更愿意骑自行车。骑车不用花钱，还能锻炼身体，对环境也好。",
+  "py": "Yǐqián wǒ qù nǎr dōu kāichē, xiànzài wǒ gèng yuànyì qí zìxíngchē. Qí chē búyòng huā qián, hái néng duànliàn shēntǐ, duì huánjìng yě hǎo.",
+  "q_zh": "他现在喜欢怎么出门？",
+  "q_py": "Tā xiànzài xǐhuan zěnme chūmén?",
+  "options": [
+   {
+    "zh": "骑自行车",
+    "py": "Qí zìxíngchē"
+   },
+   {
+    "zh": "开车",
+    "py": "Kāichē"
+   },
+   {
+    "zh": "坐地铁",
+    "py": "Zuò dìtiě"
+   }
+  ],
+  "bn": "আগে সব জায়গায় গাড়িতে যেতাম, এখন সাইকেল বেশি পছন্দ। খরচ নেই, ব্যায়ামও হয়।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T3-07",
+  "level": 3,
+  "kind": "text",
+  "set": null,
+  "zh": "奶奶不会用手机，我教了她很多次。昨天她终于学会了，还给我发了一张照片，我非常高兴。",
+  "py": "Nǎinai bù huì yòng shǒujī, wǒ jiāo le tā hěn duō cì. Zuótiān tā zhōngyú xué huì le, hái gěi wǒ fā le yī zhāng zhàopiàn, wǒ fēicháng gāoxìng.",
+  "q_zh": "他为什么高兴？",
+  "q_py": "Tā wèi shénme gāoxìng?",
+  "options": [
+   {
+    "zh": "奶奶会用手机了",
+    "py": "Nǎinai huì yòng shǒujī le"
+   },
+   {
+    "zh": "奶奶来看他了",
+    "py": "Nǎinai lái kàn tā le"
+   },
+   {
+    "zh": "他买了新手机",
+    "py": "Tā mǎi le xīn shǒujī"
+   }
+  ],
+  "bn": "দাদি মোবাইল চালাতে পারতেন না। গতকাল শিখেছেন, আমাকে ছবিও পাঠিয়েছেন।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T3-08",
+  "level": 3,
+  "kind": "text",
+  "set": null,
+  "zh": "这双鞋是上个月买的，才穿了两次就坏了。我打算今天下午去商店换一双新的。",
+  "py": "Zhè shuāng xié shì shàng gè yuè mǎi de, cái chuān le liǎng cì jiù huài le. Wǒ dǎsuàn jīntiān xiàwǔ qù shāngdiàn huàn yī shuāng xīn de.",
+  "q_zh": "他下午要做什么？",
+  "q_py": "Tā xiàwǔ yào zuò shénme?",
+  "options": [
+   {
+    "zh": "换鞋",
+    "py": "Huàn xié"
+   },
+   {
+    "zh": "买衣服",
+    "py": "Mǎi yīfu"
+   },
+   {
+    "zh": "卖鞋",
+    "py": "Mài xié"
+   }
+  ],
+  "bn": "জুতাজোড়া গত মাসে কেনা, দুবার পরতেই নষ্ট। আজ বিকেলে বদলাতে যাব।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T3-09",
+  "level": 3,
+  "kind": "text",
+  "set": null,
+  "zh": "老师说，学习汉语最重要的是多听多说，不要怕说错。说错了没关系，再说一次就行了。",
+  "py": "Lǎoshī shuō, xuéxí Hànyǔ zuì zhòngyào de shì duō tīng duō shuō, búyào pà shuō cuò. Shuō cuò le méi guānxi, zài shuō yī cì jiù xíng le.",
+  "q_zh": "老师觉得什么最重要？",
+  "q_py": "Lǎoshī juéde shénme zuì zhòngyào?",
+  "options": [
+   {
+    "zh": "多听多说",
+    "py": "Duō tīng duō shuō"
+   },
+   {
+    "zh": "多写汉字",
+    "py": "Duō xiě Hànzì"
+   },
+   {
+    "zh": "不能说错",
+    "py": "Bù néng shuō cuò"
+   }
+  ],
+  "bn": "শিক্ষক বলেন, চীনা শেখায় বেশি শোনা ও বলা সবচেয়ে জরুরি, ভুলের ভয় করা যাবে না।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T3-10",
+  "level": 3,
+  "kind": "text",
+  "set": null,
+  "zh": "我家的小猫很有意思。我工作的时候，它总是坐在电脑旁边看着我；我一休息，它就过来和我玩儿。",
+  "py": "Wǒ jiā de xiǎo māo hěn yǒu yìsi. Wǒ gōngzuò de shíhou, tā zǒngshì zuò zài diànnǎo pángbiān kàn zhe wǒ; wǒ yī xiūxi, tā jiù guòlái hé wǒ wánr.",
+  "q_zh": "他休息的时候，小猫做什么？",
+  "q_py": "Tā xiūxi de shíhou, xiǎo māo zuò shénme?",
+  "options": [
+   {
+    "zh": "和他玩儿",
+    "py": "Hé tā wánr"
+   },
+   {
+    "zh": "睡觉",
+    "py": "Shuìjiào"
+   },
+   {
+    "zh": "看电脑",
+    "py": "Kàn diànnǎo"
+   }
+  ],
+  "bn": "আমার বিড়ালছানা কাজের সময় কম্পিউটারের পাশে বসে থাকে, বিশ্রাম নিলেই খেলতে আসে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T3-11",
+  "level": 3,
+  "kind": "text",
+  "set": null,
+  "zh": "今天的飞机晚上八点才能起飞，因为那边在下大雨。我们先去吃点儿东西，然后找个地方休息一下吧。",
+  "py": "Jīntiān de fēijī wǎnshang bā diǎn cái néng qǐfēi, yīnwèi nàbiān zài xià dà yǔ. Wǒmen xiān qù chī diǎnr dōngxi, ránhòu zhǎo gè dìfang xiūxi yíxià ba.",
+  "q_zh": "飞机为什么晚了？",
+  "q_py": "Fēijī wèi shénme wǎn le?",
+  "options": [
+   {
+    "zh": "下大雨",
+    "py": "Xià dà yǔ"
+   },
+   {
+    "zh": "刮风",
+    "py": "Guā fēng"
+   },
+   {
+    "zh": "人太多",
+    "py": "Rén tài duō"
+   }
+  ],
+  "bn": "ওদিকে ভারী বৃষ্টি, তাই বিমান রাত আটটার আগে ছাড়বে না।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T3-12",
+  "level": 3,
+  "kind": "text",
+  "set": null,
+  "zh": "弟弟要参加学校的唱歌比赛，他每天都练习两个小时。虽然很累，但是他从来没说过不想练。",
+  "py": "Dìdi yào cānjiā xuéxiào de chàng gē bǐsài, tā měi tiān dōu liànxí liǎng gè xiǎoshí. Suīrán hěn lèi, dànshì tā cónglái méi shuō guo bù xiǎng liàn.",
+  "q_zh": "弟弟怎么样？",
+  "q_py": "Dìdi zěnmeyàng?",
+  "options": [
+   {
+    "zh": "很努力",
+    "py": "Hěn nǔlì"
+   },
+   {
+    "zh": "不想练",
+    "py": "Bù xiǎng liàn"
+   },
+   {
+    "zh": "不会唱歌",
+    "py": "Bù huì chàng gē"
+   }
+  ],
+  "bn": "ভাই গানের প্রতিযোগিতার জন্য প্রতিদিন দুই ঘণ্টা অনুশীলন করে, কখনও না বলেনি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T3-13",
+  "level": 3,
+  "kind": "text",
+  "set": null,
+  "zh": "来中国以前，我不会用筷子，每次吃饭都很慢。现在我不但会用筷子，还会做几个中国菜了。",
+  "py": "Lái Zhōngguó yǐqián, wǒ bù huì yòng kuàizi, měi cì chī fàn dōu hěn màn. Xiànzài wǒ búdàn huì yòng kuàizi, hái huì zuò jǐ gè Zhōngguó cài le.",
+  "q_zh": "来中国以前他怎么样？",
+  "q_py": "Lái Zhōngguó yǐqián tā zěnmeyàng?",
+  "options": [
+   {
+    "zh": "不会用筷子",
+    "py": "Bù huì yòng kuàizi"
+   },
+   {
+    "zh": "会做中国菜",
+    "py": "Huì zuò Zhōngguó cài"
+   },
+   {
+    "zh": "不喜欢吃饭",
+    "py": "Bù xǐhuan chī fàn"
+   }
+  ],
+  "bn": "চীনে আসার আগে চপস্টিক চালাতে পারতাম না, এখন কয়েকটি চীনা পদও রাঁধতে পারি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T3-14",
+  "level": 3,
+  "kind": "text",
+  "set": null,
+  "zh": "小李，我现在有点儿忙，不能去接你了。你从机场坐地铁到公园，我在公园门口等你。",
+  "py": "Xiǎo Lǐ, wǒ xiànzài yǒudiǎnr máng, bù néng qù jiē nǐ le. Nǐ cóng jīchǎng zuò dìtiě dào gōngyuán, wǒ zài gōngyuán ménkǒu děng nǐ.",
+  "q_zh": "他们在哪儿见面？",
+  "q_py": "Tāmen zài nǎr jiànmiàn?",
+  "options": [
+   {
+    "zh": "公园门口",
+    "py": "Gōngyuán ménkǒu"
+   },
+   {
+    "zh": "机场",
+    "py": "Jīchǎng"
+   },
+   {
+    "zh": "公司",
+    "py": "Gōngsī"
+   }
+  ],
+  "bn": "আমি ব্যস্ত, আনতে যেতে পারছি না। মেট্রোতে পার্কে এসো, আমি ফটকের সামনে থাকব।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T3-15",
+  "level": 3,
+  "kind": "text",
+  "set": null,
+  "zh": "商店里的水果又新鲜又便宜，下午六点以后更便宜。所以我总是下班以后才去买。",
+  "py": "Shāngdiàn lǐ de shuǐguǒ yòu xīnxiān yòu piányi, xiàwǔ liù diǎn yǐhòu gèng piányi. Suǒyǐ wǒ zǒngshì xiàbān yǐhòu cái qù mǎi.",
+  "q_zh": "他为什么下班以后去买水果？",
+  "q_py": "Tā wèi shénme xiàbān yǐhòu qù mǎi shuǐguǒ?",
+  "options": [
+   {
+    "zh": "更便宜",
+    "py": "Gèng piányi"
+   },
+   {
+    "zh": "更新鲜",
+    "py": "Gèng xīnxiān"
+   },
+   {
+    "zh": "人更少",
+    "py": "Rén gèng shǎo"
+   }
+  ],
+  "bn": "দোকানের ফল তাজা ও সস্তা, সন্ধ্যা ছয়টার পর আরও সস্তা, তাই অফিসের পর কিনি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T3-16",
+  "level": 3,
+  "kind": "text",
+  "set": null,
+  "zh": "我爸爸以前是中学老师，去年开始不工作了。现在他每天画画儿、照顾花，比上班的时候还忙。",
+  "py": "Wǒ bàba yǐqián shì zhōngxué lǎoshī, qùnián kāishǐ bù gōngzuò le. Xiànzài tā měi tiān huàhuàr, zhàogù huā, bǐ shàngbān de shíhou hái máng.",
+  "q_zh": "爸爸以前做什么工作？",
+  "q_py": "Bàba yǐqián zuò shénme gōngzuò?",
+  "options": [
+   {
+    "zh": "老师",
+    "py": "Lǎoshī"
+   },
+   {
+    "zh": "医生",
+    "py": "Yīshēng"
+   },
+   {
+    "zh": "经理",
+    "py": "Jīnglǐ"
+   }
+  ],
+  "bn": "বাবা স্কুলশিক্ষক ছিলেন, গত বছর অবসর নিয়েছেন। এখন ছবি আঁকেন, ফুল লাগান।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T3-17",
+  "level": 3,
+  "kind": "text",
+  "set": null,
+  "zh": "这个星期天是我朋友的生日。我不知道送什么礼物好，姐姐说他爱看书，送一本书最合适。",
+  "py": "Zhège xīngqītiān shì wǒ péngyou de shēngrì. Wǒ bù zhīdào sòng shénme lǐwù hǎo, jiějie shuō tā ài kàn shū, sòng yī běn shū zuì héshì.",
+  "q_zh": "姐姐觉得送什么最好？",
+  "q_py": "Jiějie juéde sòng shénme zuìhǎo?",
+  "options": [
+   {
+    "zh": "一本书",
+    "py": "Yī běn shū"
+   },
+   {
+    "zh": "一块蛋糕",
+    "py": "Yī kuài dàngāo"
+   },
+   {
+    "zh": "一束花",
+    "py": "Yī shù huā"
+   }
+  ],
+  "bn": "রবিবার বন্ধুর জন্মদিন। বোন বলেছে সে বই পড়তে ভালোবাসে, তাই বই দেওয়াই ভালো।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T3-18",
+  "level": 3,
+  "kind": "text",
+  "set": null,
+  "zh": "房间的灯坏了，我想自己换一个，可是灯太高了，我换不了。邻居很热情，马上过来帮我换好了。",
+  "py": "Fángjiān de dēng huài le, wǒ xiǎng zìjǐ huàn yī gè, kěshì dēng tài gāo le, wǒ huàn bù le. Línjū hěn rèqíng, mǎshàng guòlái bāng wǒ huàn hǎo le.",
+  "q_zh": "灯是谁换的？",
+  "q_py": "Dēng shì shéi huàn de?",
+  "options": [
+   {
+    "zh": "邻居",
+    "py": "Línjū"
+   },
+   {
+    "zh": "他自己",
+    "py": "Tā zìjǐ"
+   },
+   {
+    "zh": "司机",
+    "py": "Sījī"
+   }
+  ],
+  "bn": "ঘরের বাতি নষ্ট ছিল, অনেক উঁচুতে। প্রতিবেশী এসে বদলে দিয়েছেন।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T3-19",
+  "level": 3,
+  "kind": "text",
+  "set": null,
+  "zh": "很多孩子放学以后先玩儿手机，然后才写作业，所以睡得很晚。我认为应该先把作业写完，再玩儿。",
+  "py": "Hěn duō háizi fàngxué yǐhòu xiān wánr shǒujī, ránhòu cái xiě zuòyè, suǒyǐ shuì de hěn wǎn. Wǒ rènwéi yīnggāi xiān bǎ zuòyè xiě wán, zài wánr.",
+  "q_zh": "他认为应该先做什么？",
+  "q_py": "Tā rènwéi yīnggāi xiān zuò shénme?",
+  "options": [
+   {
+    "zh": "写作业",
+    "py": "Xiě zuòyè"
+   },
+   {
+    "zh": "玩儿手机",
+    "py": "Wánr shǒujī"
+   },
+   {
+    "zh": "睡觉",
+    "py": "Shuìjiào"
+   }
+  ],
+  "bn": "অনেক বাচ্চা আগে মোবাইল নিয়ে খেলে, পরে পড়া করে। আমার মতে আগে পড়া শেষ করা উচিত।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T3-20",
+  "level": 3,
+  "kind": "text",
+  "set": null,
+  "zh": "上个月我去上海出差，住的酒店就在河边，晚上特别漂亮。可是工作太忙了，我没有时间出去玩儿。",
+  "py": "Shàng gè yuè wǒ qù Shànghǎi chūchāi, zhù de jiǔdiàn jiù zài hébiān, wǎnshang tèbié piàoliang. Kěshì gōngzuò tài máng le, wǒ méiyǒu shíjiān chūqù wánr.",
+  "q_zh": "他去上海做什么？",
+  "q_py": "Tā qù Shànghǎi zuò shénme?",
+  "options": [
+   {
+    "zh": "工作",
+    "py": "Gōngzuò"
+   },
+   {
+    "zh": "旅游",
+    "py": "Lǚyóu"
+   },
+   {
+    "zh": "看朋友",
+    "py": "Kàn péngyou"
+   }
+  ],
+  "bn": "গত মাসে কাজে সাংহাই গিয়েছিলাম। হোটেলটি নদীর ধারে, কিন্তু ঘোরার সময় পাইনি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T3-21",
+  "level": 3,
+  "kind": "text",
+  "set": null,
+  "zh": "我姐姐和我长得很像，别人常常分不清。其实很简单：她的头发长，我的头发短。",
+  "py": "Wǒ jiějie hé wǒ zhǎng de hěn xiàng, biérén chángcháng fēn bù qīng. Qíshí hěn jiǎndān: Tā de tóufa cháng, wǒ de tóufa duǎn.",
+  "q_zh": "她和姐姐哪儿不一样？",
+  "q_py": "Tā hé jiějie nǎr bù yíyàng?",
+  "options": [
+   {
+    "zh": "头发",
+    "py": "Tóufa"
+   },
+   {
+    "zh": "眼睛",
+    "py": "Yǎnjing"
+   },
+   {
+    "zh": "个子",
+    "py": "Gèzi"
+   }
+  ],
+  "bn": "আমি আর বোন দেখতে একরকম। আসলে সহজ: তার চুল লম্বা, আমারটা ছোট।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T3-22",
+  "level": 3,
+  "kind": "text",
+  "set": null,
+  "zh": "今天超市的人特别多，我等了半个小时才买完东西。回到家才发现，我忘了买鸡蛋。",
+  "py": "Jīntiān chāoshì de rén tèbié duō, wǒ děng le bàn gè xiǎoshí cái mǎi wán dōngxi. Huí dào jiā cái fāxiàn, wǒ wàng le mǎi jīdàn.",
+  "q_zh": "他忘了买什么？",
+  "q_py": "Tā wàng le mǎi shénme?",
+  "options": [
+   {
+    "zh": "鸡蛋",
+    "py": "Jīdàn"
+   },
+   {
+    "zh": "牛奶",
+    "py": "Niúnǎi"
+   },
+   {
+    "zh": "面包",
+    "py": "Miànbāo"
+   }
+  ],
+  "bn": "সুপারমার্কেটে ভিড় ছিল, আধা ঘণ্টা অপেক্ষা করেছি। বাড়ি ফিরে দেখি ডিম কিনতে ভুলে গেছি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T3-23",
+  "level": 3,
+  "kind": "text",
+  "set": null,
+  "zh": "我的办公室在九楼，每天上班我都不坐电梯，走上去。开始的时候很累，现在已经习惯了。",
+  "py": "Wǒ de bàngōngshì zài jiǔ lóu, měi tiān shàngbān wǒ dōu bù zuò diàntī, zǒu shàngqù. Kāishǐ de shíhou hěn lèi, xiànzài yǐjīng xíguàn le.",
+  "q_zh": "他每天怎么去办公室？",
+  "q_py": "Tā měi tiān zěnme qù bàngōngshì?",
+  "options": [
+   {
+    "zh": "走上去",
+    "py": "Zǒu shàngqù"
+   },
+   {
+    "zh": "坐电梯",
+    "py": "Zuò diàntī"
+   },
+   {
+    "zh": "跑步",
+    "py": "Pǎobù"
+   }
+  ],
+  "bn": "অফিস নবম তলায়, লিফটে না চড়ে হেঁটে উঠি। শুরুতে কষ্ট হতো, এখন অভ্যাস হয়েছে।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-T3-24",
+  "level": 3,
+  "kind": "text",
+  "set": null,
+  "zh": "妹妹数学很好，但是不喜欢历史。她说历史要记的东西太多了，数学只要懂了就会做。",
+  "py": "Mèimei shùxué hěn hǎo, dànshì bù xǐhuan lìshǐ. Tā shuō lìshǐ yào jì de dōngxi tài duō le, shùxué zhǐyào dǒng le jiù huì zuò.",
+  "q_zh": "妹妹为什么不喜欢历史？",
+  "q_py": "Mèimei wèi shénme bù xǐhuan lìshǐ?",
+  "options": [
+   {
+    "zh": "要记的太多",
+    "py": "Yào jì de tài duō"
+   },
+   {
+    "zh": "太简单",
+    "py": "Tài jiǎndān"
+   },
+   {
+    "zh": "老师不好",
+    "py": "Lǎoshī bù hǎo"
+   }
+  ],
+  "bn": "বোন গণিতে ভালো, কিন্তু ইতিহাস পছন্দ করে না, কারণ মনে রাখার জিনিস বেশি।",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D3-01",
+  "level": 3,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你怎么还没下班？",
+    "pinyin": "Nǐ zěnme hái méi xiàbān?"
+   },
+   {
+    "zh": "经理让我把这个写完再走。",
+    "pinyin": "Jīnglǐ ràng wǒ bǎ zhège xiě wán zài zǒu."
+   }
+  ],
+  "q_zh": "女的为什么没下班？",
+  "q_py": "Nǚ de wèi shénme méi xiàbān?",
+  "options": [
+   {
+    "zh": "工作没做完",
+    "py": "Gōngzuò méi zuò wán"
+   },
+   {
+    "zh": "在等人",
+    "py": "Zài děng rén"
+   },
+   {
+    "zh": "车坏了",
+    "py": "Chē huài le"
+   }
+  ],
+  "bn": "কাজ শেষ করতে অফিসে থেকে যাওয়া",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D3-02",
+  "level": 3,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "请问，您要点菜吗？",
+    "pinyin": "Qǐngwèn, nín yào diǎn cài ma?"
+   },
+   {
+    "zh": "再等一会儿，我朋友还没到。",
+    "pinyin": "Zài děng yíhuìr, wǒ péngyou hái méi dào."
+   }
+  ],
+  "q_zh": "女的在等谁？",
+  "q_py": "Nǚ de zài děng shéi?",
+  "options": [
+   {
+    "zh": "朋友",
+    "py": "Péngyou"
+   },
+   {
+    "zh": "经理",
+    "py": "Jīnglǐ"
+   },
+   {
+    "zh": "服务员",
+    "py": "Fúwùyuán"
+   }
+  ],
+  "bn": "রেস্তোরাঁয় বন্ধুর জন্য অপেক্ষা",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D3-03",
+  "level": 3,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你的自行车呢？",
+    "pinyin": "Nǐ de zìxíngchē ne?"
+   },
+   {
+    "zh": "被我弟弟骑走了。",
+    "pinyin": "Bèi wǒ dìdi qí zǒu le."
+   }
+  ],
+  "q_zh": "自行车在谁那儿？",
+  "q_py": "Zìxíngchē zài shéi nàr?",
+  "options": [
+   {
+    "zh": "弟弟",
+    "py": "Dìdi"
+   },
+   {
+    "zh": "同学",
+    "py": "Tóngxué"
+   },
+   {
+    "zh": "邻居",
+    "py": "Línjū"
+   }
+  ],
+  "bn": "ছোট ভাই সাইকেল নিয়ে গেছে",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D3-04",
+  "level": 3,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "医生，我的腿没事吧？",
+    "pinyin": "Yīshēng, wǒ de tuǐ méishì ba?"
+   },
+   {
+    "zh": "没事，但是这几天别跑步。",
+    "pinyin": "Méishì, dànshì zhè jǐ tiān bié pǎobù."
+   }
+  ],
+  "q_zh": "女的让他别做什么？",
+  "q_py": "Nǚ de ràng tā bié zuò shénme?",
+  "options": [
+   {
+    "zh": "跑步",
+    "py": "Pǎobù"
+   },
+   {
+    "zh": "吃甜的",
+    "py": "Chī tián de"
+   },
+   {
+    "zh": "上班",
+    "py": "Shàngbān"
+   }
+  ],
+  "bn": "পায়ের জন্য কদিন দৌড় বন্ধ",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D3-05",
+  "level": 3,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "周末去爬山怎么样？",
+    "pinyin": "Zhōumò qù pá shān zěnmeyàng?"
+   },
+   {
+    "zh": "听说周末有雨，下次吧。",
+    "pinyin": "Tīngshuō zhōumò yǒu yǔ, xià cì ba."
+   }
+  ],
+  "q_zh": "他们周末为什么不爬山？",
+  "q_py": "Tāmen zhōumò wèi shénme bù pá shān?",
+  "options": [
+   {
+    "zh": "会下雨",
+    "py": "Huì xià yǔ"
+   },
+   {
+    "zh": "太累了",
+    "py": "Tài lèi le"
+   },
+   {
+    "zh": "要上班",
+    "py": "Yào shàngbān"
+   }
+  ],
+  "bn": "বৃষ্টির কারণে পাহাড়ে যাওয়া পিছিয়ে দেওয়া",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D3-06",
+  "level": 3,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你看这条裙子怎么样？",
+    "pinyin": "Nǐ kàn zhè tiáo qúnzi zěnmeyàng?"
+   },
+   {
+    "zh": "颜色很好看，就是有点儿长。",
+    "pinyin": "Yánsè hěn hǎokàn, jiù shì yǒudiǎnr cháng."
+   }
+  ],
+  "q_zh": "裙子怎么样？",
+  "q_py": "Qúnzi zěnmeyàng?",
+  "options": [
+   {
+    "zh": "有点儿长",
+    "py": "Yǒudiǎnr cháng"
+   },
+   {
+    "zh": "有点儿短",
+    "py": "Yǒudiǎnr duǎn"
+   },
+   {
+    "zh": "颜色不好看",
+    "py": "Yánsè bù hǎokàn"
+   }
+  ],
+  "bn": "স্কার্টের রং ভালো, একটু লম্বা",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D3-07",
+  "level": 3,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "房间真干净啊！",
+    "pinyin": "Fángjiān zhēn gānjìng a!"
+   },
+   {
+    "zh": "我打扫了一个上午。",
+    "pinyin": "Wǒ dǎsǎo le yī gè shàngwǔ."
+   }
+  ],
+  "q_zh": "女的上午做什么了？",
+  "q_py": "Nǚ de shàngwǔ zuò shénme le?",
+  "options": [
+   {
+    "zh": "打扫房间",
+    "py": "Dǎsǎo fángjiān"
+   },
+   {
+    "zh": "洗衣服",
+    "py": "Xǐ yīfu"
+   },
+   {
+    "zh": "做饭",
+    "py": "Zuò fàn"
+   }
+  ],
+  "bn": "সকালজুড়ে ঘর পরিষ্কার করা",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D3-08",
+  "level": 3,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "我的护照找不到了。",
+    "pinyin": "Wǒ de hùzhào zhǎo bù dào le."
+   },
+   {
+    "zh": "别着急，再看看包里。",
+    "pinyin": "Bié zháojí, zài kànkan bāo lǐ."
+   }
+  ],
+  "q_zh": "男的在找什么？",
+  "q_py": "Nán de zài zhǎo shénme?",
+  "options": [
+   {
+    "zh": "护照",
+    "py": "Hùzhào"
+   },
+   {
+    "zh": "照片",
+    "py": "Zhàopiàn"
+   },
+   {
+    "zh": "手机",
+    "py": "Shǒujī"
+   }
+  ],
+  "bn": "পাসপোর্ট খুঁজে না পাওয়া",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D3-09",
+  "level": 3,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你怎么学会做中国菜的？",
+    "pinyin": "Nǐ zěnme xué huì zuò Zhōngguó cài de?"
+   },
+   {
+    "zh": "是我的邻居教我的。",
+    "pinyin": "Shì wǒ de línjū jiāo wǒ de."
+   }
+  ],
+  "q_zh": "谁教女的做菜？",
+  "q_py": "Shéi jiāo nǚ de zuò cài?",
+  "options": [
+   {
+    "zh": "邻居",
+    "py": "Línjū"
+   },
+   {
+    "zh": "妈妈",
+    "py": "Māma"
+   },
+   {
+    "zh": "老师",
+    "py": "Lǎoshī"
+   }
+  ],
+  "bn": "প্রতিবেশীর কাছে রান্না শেখা",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D3-10",
+  "level": 3,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "请问，去图书馆怎么走？",
+    "pinyin": "Qǐngwèn, qù túshūguǎn zěnme zǒu?"
+   },
+   {
+    "zh": "一直往前走，到路口往左。",
+    "pinyin": "Yìzhí wǎng qián zǒu, dào lùkǒu wǎng zuǒ."
+   }
+  ],
+  "q_zh": "男的要去哪儿？",
+  "q_py": "Nán de yào qù nǎr?",
+  "options": [
+   {
+    "zh": "图书馆",
+    "py": "Túshūguǎn"
+   },
+   {
+    "zh": "银行",
+    "py": "Yínháng"
+   },
+   {
+    "zh": "公园",
+    "py": "Gōngyuán"
+   }
+  ],
+  "bn": "গ্রন্থাগারের পথ জানতে চাওয়া",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D3-11",
+  "level": 3,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你和你姐姐谁大？",
+    "pinyin": "Nǐ hé nǐ jiějie shéi dà?"
+   },
+   {
+    "zh": "当然是姐姐，她比我大两岁。",
+    "pinyin": "Dāngrán shì jiějie, tā bǐ wǒ dà liǎng suì."
+   }
+  ],
+  "q_zh": "姐姐比她大几岁？",
+  "q_py": "Jiějie bǐ tā dà jǐ suì?",
+  "options": [
+   {
+    "zh": "两岁",
+    "py": "Liǎng suì"
+   },
+   {
+    "zh": "三岁",
+    "py": "Sān suì"
+   },
+   {
+    "zh": "十岁",
+    "py": "Shí suì"
+   }
+  ],
+  "bn": "দুই বোনের বয়সের তফাত",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D3-12",
+  "level": 3,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "空调开着，你冷不冷？",
+    "pinyin": "Kōngtiáo kāi zhe, nǐ lěng bù lěng?"
+   },
+   {
+    "zh": "有点儿冷，把它关了吧。",
+    "pinyin": "Yǒudiǎnr lěng, bǎ tā guān le ba."
+   }
+  ],
+  "q_zh": "女的想做什么？",
+  "q_py": "Nǚ de xiǎng zuò shénme?",
+  "options": [
+   {
+    "zh": "关空调",
+    "py": "Guān kōngtiáo"
+   },
+   {
+    "zh": "开空调",
+    "py": "Kāi kōngtiáo"
+   },
+   {
+    "zh": "开门",
+    "py": "Kāi mén"
+   }
+  ],
+  "bn": "ঠান্ডা লাগায় এসি বন্ধ করা",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D3-13",
+  "level": 3,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你上完大学以后有什么打算？",
+    "pinyin": "Nǐ shàng wán dàxué yǐhòu yǒu shénme dǎsuàn?"
+   },
+   {
+    "zh": "我想先工作两年，再去留学。",
+    "pinyin": "Wǒ xiǎng xiān gōngzuò liǎng nián, zài qù liúxué."
+   }
+  ],
+  "q_zh": "女的上完大学先做什么？",
+  "q_py": "Nǚ de shàng wán dàxué xiān zuò shénme?",
+  "options": [
+   {
+    "zh": "工作",
+    "py": "Gōngzuò"
+   },
+   {
+    "zh": "留学",
+    "py": "Liúxué"
+   },
+   {
+    "zh": "结婚",
+    "py": "Jiéhūn"
+   }
+  ],
+  "bn": "পড়া শেষে আগে চাকরি করার পরিকল্পনা",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D3-14",
+  "level": 3,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "这个蛋糕是你做的？",
+    "pinyin": "Zhège dàngāo shì nǐ zuò de?"
+   },
+   {
+    "zh": "对，第一次做，你尝尝。",
+    "pinyin": "Duì, dì yī cì zuò, nǐ chángchang."
+   }
+  ],
+  "q_zh": "蛋糕是谁做的？",
+  "q_py": "Dàngāo shì shéi zuò de?",
+  "options": [
+   {
+    "zh": "女的",
+    "py": "Nǚ de"
+   },
+   {
+    "zh": "男的",
+    "py": "Nán de"
+   },
+   {
+    "zh": "店里的人",
+    "py": "Diàn lǐ de rén"
+   }
+  ],
+  "bn": "প্রথমবার নিজে কেক বানানো",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D3-15",
+  "level": 3,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "您好，这儿不能照相。",
+    "pinyin": "Nín hǎo, zhèr bù néng zhàoxiàng."
+   },
+   {
+    "zh": "对不起，我不知道。",
+    "pinyin": "Duìbuqǐ, wǒ bù zhīdào."
+   }
+  ],
+  "q_zh": "女的可能在做什么？",
+  "q_py": "Nǚ de kěnéng zài zuò shénme?",
+  "options": [
+   {
+    "zh": "照相",
+    "py": "Zhàoxiàng"
+   },
+   {
+    "zh": "画画儿",
+    "py": "Huàhuàr"
+   },
+   {
+    "zh": "喝酒",
+    "py": "Hē jiǔ"
+   }
+  ],
+  "bn": "ছবি তোলা নিষেধ জানানো",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D3-16",
+  "level": 3,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你的手机怎么总是没人接？",
+    "pinyin": "Nǐ de shǒujī zěnme zǒngshì méi rén jiē?"
+   },
+   {
+    "zh": "开会的时候我把声音关了。",
+    "pinyin": "Kāihuì de shíhou wǒ bǎ shēngyīn guān le."
+   }
+  ],
+  "q_zh": "女的为什么没接电话？",
+  "q_py": "Nǚ de wèi shénme méi jiē diànhuà?",
+  "options": [
+   {
+    "zh": "在开会",
+    "py": "Zài kāihuì"
+   },
+   {
+    "zh": "在睡觉",
+    "py": "Zài shuìjiào"
+   },
+   {
+    "zh": "手机坏了",
+    "py": "Shǒujī huài le"
+   }
+  ],
+  "bn": "সভার সময় ফোনের শব্দ বন্ধ থাকা",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D3-17",
+  "level": 3,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "这次考试难不难？",
+    "pinyin": "Zhè cì kǎoshì nán bù nán?"
+   },
+   {
+    "zh": "前面的简单，最后一道特别难。",
+    "pinyin": "Qiánmiàn de jiǎndān, zuìhòu yī dào tèbié nán."
+   }
+  ],
+  "q_zh": "最后一道题怎么样？",
+  "q_py": "Zuìhòu yī dào tí zěnmeyàng?",
+  "options": [
+   {
+    "zh": "很难",
+    "py": "Hěn nán"
+   },
+   {
+    "zh": "很简单",
+    "py": "Hěn jiǎndān"
+   },
+   {
+    "zh": "很有意思",
+    "py": "Hěn yǒu yìsi"
+   }
+  ],
+  "bn": "পরীক্ষার শেষ প্রশ্নটি কঠিন",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D3-18",
+  "level": 3,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你换新工作了？",
+    "pinyin": "Nǐ huàn xīn gōngzuò le?"
+   },
+   {
+    "zh": "是啊，新公司离家近多了。",
+    "pinyin": "Shì a, xīn gōngsī lí jiā jìn duō le."
+   }
+  ],
+  "q_zh": "新公司怎么样？",
+  "q_py": "Xīn gōngsī zěnmeyàng?",
+  "options": [
+   {
+    "zh": "离家近",
+    "py": "Lí jiā jìn"
+   },
+   {
+    "zh": "离家远",
+    "py": "Lí jiā yuǎn"
+   },
+   {
+    "zh": "很小",
+    "py": "Hěn xiǎo"
+   }
+  ],
+  "bn": "বাড়ির কাছে নতুন চাকরি",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D3-19",
+  "level": 3,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "怎么这么多人？",
+    "pinyin": "Zěnme zhème duō rén?"
+   },
+   {
+    "zh": "今天这儿的东西特别便宜。",
+    "pinyin": "Jīntiān zhèr de dōngxi tèbié piányi."
+   }
+  ],
+  "q_zh": "这儿为什么人多？",
+  "q_py": "Zhèr wèi shénme rén duō?",
+  "options": [
+   {
+    "zh": "东西便宜",
+    "py": "Dōngxi piányi"
+   },
+   {
+    "zh": "放假了",
+    "py": "Fàngjià le"
+   },
+   {
+    "zh": "下雨了",
+    "py": "Xià yǔ le"
+   }
+  ],
+  "bn": "সস্তায় কেনার জন্য দোকানে ভিড়",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D3-20",
+  "level": 3,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "小猫怎么不吃东西？",
+    "pinyin": "Xiǎo māo zěnme bù chī dōngxi?"
+   },
+   {
+    "zh": "可能病了，带它去看医生吧。",
+    "pinyin": "Kěnéng bìng le, dài tā qù kàn yīshēng ba."
+   }
+  ],
+  "q_zh": "小猫怎么了？",
+  "q_py": "Xiǎo māo zěnme le?",
+  "options": [
+   {
+    "zh": "可能病了",
+    "py": "Kěnéng bìng le"
+   },
+   {
+    "zh": "吃饱了",
+    "py": "Chī bǎo le"
+   },
+   {
+    "zh": "睡着了",
+    "py": "Shuìzháo le"
+   }
+  ],
+  "bn": "বিড়ালছানা না খাওয়ায় ডাক্তার দেখানো",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D3-21",
+  "level": 3,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你带雨伞了吗？",
+    "pinyin": "Nǐ dài yǔsǎn le ma?"
+   },
+   {
+    "zh": "没有，早上还是晴天呢。",
+    "pinyin": "Méiyǒu, zǎoshang háishi qíngtiān ne."
+   }
+  ],
+  "q_zh": "早上天气怎么样？",
+  "q_py": "Zǎoshang tiānqì zěnmeyàng?",
+  "options": [
+   {
+    "zh": "晴天",
+    "py": "Qíngtiān"
+   },
+   {
+    "zh": "下雨",
+    "py": "Xià yǔ"
+   },
+   {
+    "zh": "刮风",
+    "py": "Guā fēng"
+   }
+  ],
+  "bn": "ছাতা না এনে বিপদে পড়া",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D3-22",
+  "level": 3,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "你会骑自行车吗？",
+    "pinyin": "Nǐ huì qí zìxíngchē ma?"
+   },
+   {
+    "zh": "会，是爸爸教我的，那年我才五岁。",
+    "pinyin": "Huì, shì bàba jiāo wǒ de, nà nián wǒ cái wǔ suì."
+   }
+  ],
+  "q_zh": "女的几岁学会骑车的？",
+  "q_py": "Nǚ de jǐ suì xué huì qí chē de?",
+  "options": [
+   {
+    "zh": "五岁",
+    "py": "Wǔ suì"
+   },
+   {
+    "zh": "九岁",
+    "py": "Jiǔ suì"
+   },
+   {
+    "zh": "十五岁",
+    "py": "Shíwǔ suì"
+   }
+  ],
+  "bn": "পাঁচ বছর বয়সে সাইকেল শেখা",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D3-23",
+  "level": 3,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "这本书我可以借几天吗？",
+    "pinyin": "Zhè běn shū wǒ kěyǐ jiè jǐ tiān ma?"
+   },
+   {
+    "zh": "可以，下周还给我就行。",
+    "pinyin": "Kěyǐ, xià zhōu huán gěi wǒ jiù xíng."
+   }
+  ],
+  "q_zh": "男的什么时候还书？",
+  "q_py": "Nán de shénme shíhou huán shū?",
+  "options": [
+   {
+    "zh": "下周",
+    "py": "Xià zhōu"
+   },
+   {
+    "zh": "明天",
+    "py": "Míngtiān"
+   },
+   {
+    "zh": "下个月",
+    "py": "Xià gè yuè"
+   }
+  ],
+  "bn": "বন্ধুর কাছ থেকে বই ধার নেওয়া",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ },
+ {
+  "id": "XB-D3-24",
+  "level": 3,
+  "kind": "dialogue",
+  "set": null,
+  "lines": [
+   {
+    "zh": "飞机马上要起飞了。",
+    "pinyin": "Fēijī mǎshàng yào qǐfēi le."
+   },
+   {
+    "zh": "好，我现在就关手机。",
+    "pinyin": "Hǎo, wǒ xiànzài jiù guān shǒujī."
+   }
+  ],
+  "q_zh": "他们可能在哪儿？",
+  "q_py": "Tāmen kěnéng zài nǎr?",
+  "options": [
+   {
+    "zh": "飞机上",
+    "py": "Fēijī shàng"
+   },
+   {
+    "zh": "火车站",
+    "py": "Huǒchēzhàn"
+   },
+   {
+    "zh": "办公室",
+    "py": "Bàngōngshì"
+   }
+  ],
+  "bn": "বিমান ছাড়ার আগে মোবাইল বন্ধ করা",
+  "source": "Chinese Mastery project draft",
+  "verification_status": "ai_draft"
+ }
+]

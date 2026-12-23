@@ -1,0 +1,181 @@
+[
+ {
+  "id": "HSK1",
+  "level": 1,
+  "name_bn": "HSK 1",
+  "new": {
+   "vocabulary": 300,
+   "characters": 246,
+   "writing_characters": 0,
+   "grammar": 70,
+   "tasks": 59,
+   "topics": 30
+  },
+  "cumulative": {
+   "vocabulary": 300,
+   "characters": 246,
+   "writing_characters": 0,
+   "grammar": 70,
+   "tasks": 59,
+   "topics": 30
+  },
+  "exam": {
+   "sections": [
+    {
+     "section": "listening",
+     "parts": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "questions": 20,
+     "minutes": 12
+    },
+    {
+     "section": "reading",
+     "parts": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "questions": 20,
+     "minutes": 20
+    }
+   ],
+   "questions": 40,
+   "total_minutes": 40,
+   "speaking": null,
+   "source": "新版HSK（1-6级）考试结构与样题示例, 汉考国际, 2025-12"
+  },
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official"
+ },
+ {
+  "id": "HSK2",
+  "level": 2,
+  "name_bn": "HSK 2",
+  "new": {
+   "vocabulary": 200,
+   "characters": 125,
+   "writing_characters": 100,
+   "grammar": 78,
+   "tasks": 76,
+   "topics": 34
+  },
+  "cumulative": {
+   "vocabulary": 500,
+   "characters": 371,
+   "writing_characters": 100,
+   "grammar": 148,
+   "tasks": 135,
+   "topics": 64
+  },
+  "exam": {
+   "sections": [
+    {
+     "section": "listening",
+     "parts": [
+      5,
+      10,
+      10
+     ],
+     "questions": 25,
+     "minutes": 17
+    },
+    {
+     "section": "reading",
+     "parts": [
+      5,
+      5,
+      10,
+      5
+     ],
+     "questions": 25,
+     "minutes": 25
+    },
+    {
+     "section": "writing",
+     "parts": [
+      5,
+      5
+     ],
+     "questions": 10,
+     "minutes": 10
+    }
+   ],
+   "questions": 60,
+   "total_minutes": 60,
+   "speaking": null,
+   "source": "新版HSK（1-6级）考试结构与样题示例, 汉考国际, 2025-12"
+  },
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official"
+ },
+ {
+  "id": "HSK3",
+  "level": 3,
+  "name_bn": "HSK 3",
+  "new": {
+   "vocabulary": 500,
+   "characters": 284,
+   "writing_characters": 150,
+   "grammar": 96,
+   "tasks": 109,
+   "topics": 54
+  },
+  "cumulative": {
+   "vocabulary": 1000,
+   "characters": 655,
+   "writing_characters": 250,
+   "grammar": 244,
+   "tasks": 244,
+   "topics": 118
+  },
+  "exam": {
+   "sections": [
+    {
+     "section": "listening",
+     "parts": [
+      10,
+      10,
+      10
+     ],
+     "questions": 30,
+     "minutes": 23
+    },
+    {
+     "section": "reading",
+     "parts": [
+      10,
+      10,
+      10
+     ],
+     "questions": 30,
+     "minutes": 30
+    },
+    {
+     "section": "writing",
+     "parts": [
+      5,
+      5
+     ],
+     "questions": 10,
+     "minutes": 20
+    }
+   ],
+   "questions": 70,
+   "total_minutes": 83,
+   "speaking": {
+    "items": 15,
+    "minutes": 15,
+    "source": "Wikipedia; saymei.app exam guide (secondary)",
+    "verification_status": "needs_official_check"
+   },
+   "source": "新版HSK（1-6级）考试结构与样题示例, 汉考国际, 2025-12"
+  },
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official"
+ }
+]

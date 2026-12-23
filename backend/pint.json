@@ -1,0 +1,1 @@
+{ "preset": "laravel", "rules": { "php_unit_method_casing": false } }

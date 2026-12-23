@@ -1,0 +1,3418 @@
+[
+ {
+  "id": "TASK-001",
+  "level": 1,
+  "type_zh": "问答个人基本信息",
+  "type_bn": "ব্যক্তিগত মৌলিক তথ্য জিজ্ঞাসা ও উত্তর",
+  "description_zh": "能听懂在聚会、新生报到、参加活动等场景中关于个人基本信息的简单问题，或关于个人基本信息的简单介绍，如：姓名、国籍、年龄、性别、喜好、习惯、身份、家庭成员、朋友、技能等。",
+  "description_bn": "আড্ডা, নতুন শিক্ষার্থীর ভর্তি বা কোনো আয়োজনে নিজের মৌলিক তথ্য নিয়ে সহজ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: নাম, দেশ, বয়স, লিঙ্গ, পছন্দ, অভ্যাস, পরিচয়, পরিবারের সদস্য, বন্ধু, দক্ষতা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-002",
+  "level": 1,
+  "type_zh": "问答个人基本信息",
+  "type_bn": "ব্যক্তিগত মৌলিক তথ্য জিজ্ঞাসা ও উত্তর",
+  "description_zh": "能在上述场景中询问个人的基本信息；能回答上述场景中关于个人基本信息的简单问题。",
+  "description_bn": "ওপরের পরিস্থিতিতে কারও মৌলিক তথ্য জিজ্ঞাসা করা এবং সে বিষয়ে সহজ প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-003",
+  "level": 1,
+  "type_zh": "问答个人基本信息",
+  "type_bn": "ব্যক্তিগত মৌলিক তথ্য জিজ্ঞাসা ও উত্তর",
+  "description_zh": "能简单介绍上述个人基本信息。",
+  "description_bn": "ওপরের ব্যক্তিগত মৌলিক তথ্য সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-004",
+  "level": 1,
+  "type_zh": "问答个人基本信息",
+  "type_bn": "ব্যক্তিগত মৌলিক তথ্য জিজ্ঞাসা ও উত্তর",
+  "description_zh": "能识别名片、身份证、学生卡、短小读物等材料上的上述个人基本信息。",
+  "description_bn": "নামকার্ড, পরিচয়পত্র, শিক্ষার্থী কার্ড ও ছোট লেখায় ওপরের ব্যক্তিগত তথ্য চিনতে পারা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-005",
+  "level": 1,
+  "type_zh": "问答事件信息",
+  "type_bn": "ঘটনার তথ্য জিজ্ঞাসা ও উত্তর",
+  "description_zh": "能听懂日常生活中关于事件信息的简单问题，或关于事件基本信息的简单介绍。如：日期、时间、地点、方位、活动参加者、电话号码等。",
+  "description_bn": "দৈনন্দিন জীবনের কোনো ঘটনা নিয়ে সহজ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: তারিখ, সময়, স্থান, দিক, অংশগ্রহণকারী, ফোন নম্বর।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-006",
+  "level": 1,
+  "type_zh": "问答事件信息",
+  "type_bn": "ঘটনার তথ্য জিজ্ঞাসা ও উত্তর",
+  "description_zh": "能向家人、朋友、同学等询问上述简单事件信息；能在日常交流中回答关于上述简单事件信息的询问。",
+  "description_bn": "পরিবার, বন্ধু ও সহপাঠীকে ঘটনার ওই সহজ তথ্য জিজ্ঞাসা করা এবং এমন প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-007",
+  "level": 1,
+  "type_zh": "问答事件信息",
+  "type_bn": "ঘটনার তথ্য জিজ্ঞাসা ও উত্তর",
+  "description_zh": "能向他人简单介绍上述事件信息。",
+  "description_bn": "ঘটনার ওই তথ্য অন্যকে সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-008",
+  "level": 1,
+  "type_zh": "问答事件信息",
+  "type_bn": "ঘটনার তথ্য জিজ্ঞাসা ও উত্তর",
+  "description_zh": "能看懂医院、电影院、图书馆等公共场所出现的简单事件信息。",
+  "description_bn": "হাসপাতাল, সিনেমা হল, গ্রন্থাগারের মতো জায়গায় ঘটনার সহজ তথ্য পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-009",
+  "level": 1,
+  "type_zh": "问答物品信息",
+  "type_bn": "জিনিসের তথ্য জিজ্ঞাসা ও উত্তর",
+  "description_zh": "能听懂家中、宿舍、商场、学校等场景中关于物品信息的简单问题，或关于常用物品信息的简单介绍。如：日常生活物品、学习用品名称，物品大小、数量、好坏、新旧等方面的特征。",
+  "description_bn": "বাড়ি, হোস্টেল, দোকান বা স্কুলে জিনিসপত্র নিয়ে সহজ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: নিত্যব্যবহার্য জিনিস ও পড়ার সরঞ্জামের নাম, আকার, সংখ্যা, ভালো-মন্দ, নতুন-পুরোনো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-010",
+  "level": 1,
+  "type_zh": "问答物品信息",
+  "type_bn": "জিনিসের তথ্য জিজ্ঞাসা ও উত্তর",
+  "description_zh": "能询问家人、朋友、同学等日常物品的简单信息；能在日常交流中回答关于物品信息的简单询问。",
+  "description_bn": "পরিবার, বন্ধু ও সহপাঠীকে নিত্যব্যবহার্য জিনিসের সহজ তথ্য জিজ্ঞাসা করা এবং এমন প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-011",
+  "level": 1,
+  "type_zh": "问答物品信息",
+  "type_bn": "জিনিসের তথ্য জিজ্ঞাসা ও উত্তর",
+  "description_zh": "能简单介绍物品信息，如：说出物品名称，并对物品特征进行简单描述。",
+  "description_bn": "জিনিসের তথ্য সহজভাবে জানানো। যেমন: নাম বলা ও বৈশিষ্ট্যের সহজ বর্ণনা দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-012",
+  "level": 1,
+  "type_zh": "问答物品信息",
+  "type_bn": "জিনিসের তথ্য জিজ্ঞাসা ও উত্তর",
+  "description_zh": "能在常见的生活场景中看懂某些简单的物品名称，以及关于物品大小、数量、领属等特征的简单描述。",
+  "description_bn": "পরিচিত পরিস্থিতিতে জিনিসের সহজ নাম এবং আকার, সংখ্যা ও মালিকানার সহজ বর্ণনা পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-013",
+  "level": 1,
+  "type_zh": "问答天气",
+  "type_bn": "আবহাওয়া নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能听懂日常交流中关于天气好坏、冷热等的简单问题，或关于某地上述天气信息的简单介绍。",
+  "description_bn": "আবহাওয়া ভালো না খারাপ, ঠান্ডা না গরম, এমন সহজ প্রশ্ন বা কোনো জায়গার আবহাওয়ার সহজ পরিচিতি শুনে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-014",
+  "level": 1,
+  "type_zh": "问答天气",
+  "type_bn": "আবহাওয়া নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能询问关于某地天气的好坏、冷热等简单信息；能回答关于上述天气简单信息的询问。",
+  "description_bn": "কোনো জায়গার আবহাওয়ার সহজ তথ্য জিজ্ঞাসা করা এবং এমন প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-015",
+  "level": 1,
+  "type_zh": "问答天气",
+  "type_bn": "আবহাওয়া নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能简单介绍某地的天气情况，如冷热、好坏、雨雪等，能简单表达对天气的喜好。",
+  "description_bn": "কোনো জায়গার আবহাওয়া (ঠান্ডা-গরম, ভালো-মন্দ, বৃষ্টি-তুষার) সহজভাবে জানানো এবং কেমন আবহাওয়া পছন্দ তা বলা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-016",
+  "level": 1,
+  "type_zh": "问答天气",
+  "type_bn": "আবহাওয়া নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能看懂关于某地天气情况的简单介绍，如：冷热、雨雪等。",
+  "description_bn": "কোনো জায়গার আবহাওয়ার সহজ বিবরণ পড়ে বোঝা। যেমন: ঠান্ডা-গরম, বৃষ্টি-তুষার।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-017",
+  "level": 1,
+  "type_zh": "问答环境信息",
+  "type_bn": "আশপাশের পরিবেশ নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能听懂日常交流中关于某个地方怎么样的简单问题，或关于某个常见环境或场所的简单介绍，如：学校、电影院、超市等。",
+  "description_bn": "কোনো জায়গা কেমন, এমন সহজ প্রশ্ন বা পরিচিত জায়গার সহজ পরিচিতি শুনে বোঝা। যেমন: স্কুল, সিনেমা হল, সুপারমার্কেট।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-018",
+  "level": 1,
+  "type_zh": "问答环境信息",
+  "type_bn": "আশপাশের পরিবেশ নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能询问关于某个常见环境或场所的简单信息；能回答关于某个地方环境信息的简单问题，如：大小、好坏、方位等；能询问或表达对该环境信息的好恶。",
+  "description_bn": "পরিচিত কোনো জায়গার সহজ তথ্য জিজ্ঞাসা করা, আকার, ভালো-মন্দ ও অবস্থান নিয়ে সহজ প্রশ্নের উত্তর দেওয়া এবং জায়গাটি পছন্দ কি না জিজ্ঞাসা করা বা জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-019",
+  "level": 1,
+  "type_zh": "问答环境信息",
+  "type_bn": "আশপাশের পরিবেশ নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能简单介绍某个环境或场所的信息，如大小、方位、自己的喜好等。",
+  "description_bn": "কোনো জায়গার আকার, অবস্থান ও নিজের পছন্দ সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-020",
+  "level": 1,
+  "type_zh": "问答环境信息",
+  "type_bn": "আশপাশের পরিবেশ নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能在日常标识中识别场所的名称、方位等简单信息。",
+  "description_bn": "সাধারণ সাইনবোর্ডে জায়গার নাম ও দিকের মতো সহজ তথ্য চিনতে পারা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-021",
+  "level": 1,
+  "type_zh": "日常言语交往",
+  "type_bn": "দৈনন্দিন কথাবার্তা",
+  "description_zh": "能听懂在聚会、告别、结识新朋友等场景中对方的简单礼貌用语，并与对方互致简单礼貌用语。如：你好、谢谢、对不起、再见等。",
+  "description_bn": "আড্ডা, বিদায় বা নতুন বন্ধুর সঙ্গে পরিচয়ের সময় সহজ সৌজন্যমূলক কথা বোঝা ও বলা। যেমন: হ্যালো, ধন্যবাদ, দুঃখিত, আবার দেখা হবে।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-022",
+  "level": 1,
+  "type_zh": "日常言语交往",
+  "type_bn": "দৈনন্দিন কথাবার্তা",
+  "description_zh": "能听懂日常言语交往中对方的简单询问或请求；能在日常言语交往中向他人发出简单的询问或请求。如：互相介绍、请求帮助、做出选择、接打电话等。",
+  "description_bn": "দৈনন্দিন আলাপে সহজ প্রশ্ন বা অনুরোধ বোঝা এবং নিজে করা। যেমন: পরিচয় দেওয়া, সাহায্য চাওয়া, বেছে নেওয়া, ফোনে কথা বলা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-023",
+  "level": 1,
+  "type_zh": "日常言语交往",
+  "type_bn": "দৈনন্দিন কথাবার্তা",
+  "description_zh": "能听懂他人关于自己需求或心情的简单表达；能简单表达自己的需求或心情。如：要什么、是否高兴等。",
+  "description_bn": "অন্যের প্রয়োজন বা মনের অবস্থার সহজ কথা বোঝা এবং নিজেরটা জানানো। যেমন: কী চাই, খুশি কি না।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-024",
+  "level": 1,
+  "type_zh": "日常言语交往",
+  "type_bn": "দৈনন্দিন কথাবার্তা",
+  "description_zh": "能看懂社交平台、短信、邮件中对方的简单礼貌用语和意愿表达。",
+  "description_bn": "সামাজিক মাধ্যম, মেসেজ ও ইমেইলে সহজ সৌজন্যমূলক কথা ও ইচ্ছার প্রকাশ পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-025",
+  "level": 1,
+  "type_zh": "问答饮食喜好",
+  "type_bn": "খাবারের পছন্দ নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能听懂对方关于就餐的简单表达，如：就餐意愿、就餐人员、喜欢的食物、三餐食物、饮食好坏、就餐时间和地点等。",
+  "description_bn": "খাওয়া নিয়ে সহজ কথা শুনে বোঝা। যেমন: খেতে চায় কি না, কে কে খাবে, পছন্দের খাবার, তিন বেলার খাবার, খাবার কেমন, সময় ও স্থান।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-026",
+  "level": 1,
+  "type_zh": "问答饮食喜好",
+  "type_bn": "খাবারের পছন্দ নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能询问他人关于日常饮食、就餐、做饭的上述简单信息；能回答他人关于上述信息的简单询问。",
+  "description_bn": "অন্যের দৈনন্দিন খাবার, খাওয়া ও রান্না নিয়ে সহজ তথ্য জিজ্ঞাসা করা এবং এমন প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-027",
+  "level": 1,
+  "type_zh": "问答饮食喜好",
+  "type_bn": "খাবারের পছন্দ নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能简单介绍自己的饮食喜好、做饭情况等。如：喜欢的食物、一日三餐等。",
+  "description_bn": "নিজের খাবারের পছন্দ ও রান্নার কথা সহজভাবে জানানো। যেমন: পছন্দের খাবার, তিন বেলা কী খান।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-028",
+  "level": 1,
+  "type_zh": "问答饮食喜好",
+  "type_bn": "খাবারের পছন্দ নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能在饭店、超市等场所看懂某些常见食物的名称。如：水、牛奶、苹果、包子、饺子等。",
+  "description_bn": "রেস্তোরাঁ বা সুপারমার্কেটে পরিচিত খাবারের নাম পড়ে বোঝা। যেমন: পানি, দুধ, আপেল, বাওজি, জিয়াওজি।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-029",
+  "level": 1,
+  "type_zh": "问答出行信息",
+  "type_bn": "যাতায়াতের তথ্য জিজ্ঞাসা ও উত্তর",
+  "description_zh": "能听懂他人关于出行方式、出行安排的简单问题，或关于日常出行信息的简单介绍。如：上班、上学、外出的方式、时间、目的地等。",
+  "description_bn": "যাতায়াতের উপায় ও পরিকল্পনা নিয়ে সহজ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: অফিস, স্কুল বা বাইরে যাওয়ার উপায়, সময় ও গন্তব্য।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-030",
+  "level": 1,
+  "type_zh": "问答出行信息",
+  "type_bn": "যাতায়াতের তথ্য জিজ্ঞাসা ও উত্তর",
+  "description_zh": "能询问关于日常出行的简单信息；能回答关于日常出行方式和出行安排的简单问题。",
+  "description_bn": "দৈনন্দিন যাতায়াতের সহজ তথ্য জিজ্ঞাসা করা এবং উপায় ও পরিকল্পনা নিয়ে সহজ প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-031",
+  "level": 1,
+  "type_zh": "问答出行信息",
+  "type_bn": "যাতায়াতের তথ্য জিজ্ঞাসা ও উত্তর",
+  "description_zh": "能简单介绍自己、家人或朋友的出行信息。",
+  "description_bn": "নিজের, পরিবারের বা বন্ধুর যাতায়াতের তথ্য সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-032",
+  "level": 1,
+  "type_zh": "问答出行信息",
+  "type_bn": "যাতায়াতের তথ্য জিজ্ঞাসা ও উত্তর",
+  "description_zh": "能在问路时进行简单交流。如：向对方询问或跟对方确认某处的地点、位置。",
+  "description_bn": "পথ জানতে চেয়ে সহজ আলাপ করা। যেমন: কোনো জায়গা কোথায় তা জিজ্ঞাসা করা বা নিশ্চিত হওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-033",
+  "level": 1,
+  "type_zh": "问答出行信息",
+  "type_bn": "যাতায়াতের তথ্য জিজ্ঞাসা ও উত্তর",
+  "description_zh": "能看懂火车、飞机等常见出行方式的地点、时间信息。",
+  "description_bn": "ট্রেন, বিমানের মতো যানবাহনের স্থান ও সময়ের তথ্য পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-034",
+  "level": 1,
+  "type_zh": "问答商品信息",
+  "type_bn": "পণ্যের তথ্য জিজ্ঞাসা ও উত্তর",
+  "description_zh": "能听懂超市、商店售货员，或同学、朋友等人关于商品简单信息的介绍，如：日常商品名称、价格；能听懂他人提出的关于选购意愿的简单提问。",
+  "description_bn": "দোকানদার, সহপাঠী বা বন্ধুর কাছ থেকে পণ্যের নাম ও দামের সহজ পরিচিতি এবং কী কিনতে চান এমন সহজ প্রশ্ন শুনে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-035",
+  "level": 1,
+  "type_zh": "问答商品信息",
+  "type_bn": "পণ্যের তথ্য জিজ্ঞাসা ও উত্তর",
+  "description_zh": "能向他人询问商品的简单信息，如：商品价格、是否有货；能回答他人关于上述信息的简单询问。",
+  "description_bn": "পণ্যের সহজ তথ্য (দাম, আছে কি না) জিজ্ঞাসা করা এবং এমন প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-036",
+  "level": 1,
+  "type_zh": "问答商品信息",
+  "type_bn": "পণ্যের তথ্য জিজ্ঞাসা ও উত্তর",
+  "description_zh": "能向他人简单表达选购意愿；能向他人简单介绍所购商品的信息，如：名称、价格等。",
+  "description_bn": "কী কিনতে চান তা সহজভাবে বলা এবং কেনা পণ্যের নাম ও দাম জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-037",
+  "level": 1,
+  "type_zh": "问答商品信息",
+  "type_bn": "পণ্যের তথ্য জিজ্ঞাসা ও উত্তর",
+  "description_zh": "能看懂一些日常商品的简单标签信息。如：名称、价格、日期等。",
+  "description_bn": "নিত্যপণ্যের লেবেলের সহজ তথ্য পড়ে বোঝা। যেমন: নাম, দাম, তারিখ।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-038",
+  "level": 1,
+  "type_zh": "告知生病、探病",
+  "type_bn": "অসুস্থতার কথা জানানো ও রোগী দেখতে যাওয়া",
+  "description_zh": "能听懂别人生病、想要就医的简单表述；能听懂关于吃饭、睡觉等的简单医嘱；能听懂家人、朋友的简单安慰，如：多休息等。",
+  "description_bn": "কেউ অসুস্থ বা ডাক্তার দেখাতে চায়, এমন সহজ কথা, খাওয়া-ঘুম নিয়ে ডাক্তারের সহজ পরামর্শ এবং আপনজনের সান্ত্বনা (যেমন: বেশি বিশ্রাম নাও) শুনে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-039",
+  "level": 1,
+  "type_zh": "告知生病、探病",
+  "type_bn": "অসুস্থতার কথা জানানো ও রোগী দেখতে যাওয়া",
+  "description_zh": "能在自己生病时告知别人，简单表达就医意愿。",
+  "description_bn": "নিজে অসুস্থ হলে অন্যকে জানানো এবং ডাক্তার দেখানোর ইচ্ছা সহজভাবে বলা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-040",
+  "level": 1,
+  "type_zh": "告知生病、探病",
+  "type_bn": "অসুস্থতার কথা জানানো ও রোগী দেখতে যাওয়া",
+  "description_zh": "能在亲友生病时简单表达想去看望的意愿，表达简单的安慰。",
+  "description_bn": "আত্মীয় বা বন্ধু অসুস্থ হলে দেখতে যাওয়ার ইচ্ছা ও সহজ সান্ত্বনা জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-041",
+  "level": 1,
+  "type_zh": "交流休闲活动",
+  "type_bn": "অবসর কার্যক্রম নিয়ে আলাপ",
+  "description_zh": "能听懂他人关于日常休闲活动的简单问题，或关于某人喜好的日常休闲活动的简单信息介绍。如：看书、唱歌、看电视等。",
+  "description_bn": "অবসরের কাজ নিয়ে সহজ প্রশ্ন বা কারও পছন্দের কাজের সহজ পরিচিতি শুনে বোঝা। যেমন: বই পড়া, গান গাওয়া, টিভি দেখা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-042",
+  "level": 1,
+  "type_zh": "交流休闲活动",
+  "type_bn": "অবসর কার্যক্রম নিয়ে আলাপ",
+  "description_zh": "能询问家人、朋友、同学等喜好的日常休闲活动；能回答关于自己、家人或朋友日常休闲活动的喜好、安排等简单问题。",
+  "description_bn": "পরিবার, বন্ধু ও সহপাঠীর পছন্দের অবসরের কাজ জিজ্ঞাসা করা এবং নিজের বা আপনজনের পছন্দ ও পরিকল্পনা নিয়ে সহজ প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-043",
+  "level": 1,
+  "type_zh": "交流休闲活动",
+  "type_bn": "অবসর কার্যক্রম নিয়ে আলাপ",
+  "description_zh": "能简单介绍自己对日常休闲活动的喜好、安排等。",
+  "description_bn": "অবসরে নিজের কী ভালো লাগে ও কী পরিকল্পনা, তা সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-044",
+  "level": 1,
+  "type_zh": "交流休闲活动",
+  "type_bn": "অবসর কার্যক্রম নিয়ে আলাপ",
+  "description_zh": "能看懂关于日常休闲活动的简单信息，如：活动的时间和地点等。",
+  "description_bn": "অবসরের আয়োজনের সহজ তথ্য পড়ে বোঝা। যেমন: সময় ও স্থান।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-045",
+  "level": 1,
+  "type_zh": "介绍学习情况",
+  "type_bn": "পড়াশোনার অবস্থা বর্ণনা",
+  "description_zh": "能听懂同学、老师、家人询问学习情况的简单问题，或同学、朋友关于学习情况的简单介绍。如：所在学校、科目、上课时间等。",
+  "description_bn": "পড়াশোনা নিয়ে সহপাঠী, শিক্ষক বা পরিবারের সহজ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: স্কুল, বিষয়, ক্লাসের সময়।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-046",
+  "level": 1,
+  "type_zh": "介绍学习情况",
+  "type_bn": "পড়াশোনার অবস্থা বর্ণনা",
+  "description_zh": "能询问同学或朋友关于学习情况的简单信息；能回答关于学习情况信息的简单问题。",
+  "description_bn": "সহপাঠী বা বন্ধুর পড়াশোনার সহজ তথ্য জিজ্ঞাসা করা এবং এমন প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-047",
+  "level": 1,
+  "type_zh": "介绍学习情况",
+  "type_bn": "পড়াশোনার অবস্থা বর্ণনা",
+  "description_zh": "能向老师、同学、家人简单介绍自己的上述学习情况。",
+  "description_bn": "শিক্ষক, সহপাঠী ও পরিবারকে নিজের পড়াশোনার ওই তথ্য সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-048",
+  "level": 1,
+  "type_zh": "介绍学习情况",
+  "type_bn": "পড়াশোনার অবস্থা বর্ণনা",
+  "description_zh": "能看懂课表中关于课程的简单信息，如：科目、时间等。",
+  "description_bn": "ক্লাস রুটিনের সহজ তথ্য পড়ে বোঝা। যেমন: বিষয়, সময়।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-049",
+  "level": 1,
+  "type_zh": "交流学校情况、课后活动",
+  "type_bn": "স্কুল ও ক্লাসের পরের কার্যক্রম নিয়ে আলাপ",
+  "description_zh": "能听懂家人、同学、朋友等询问学校情况、课后活动的简单问题，或关于学校学习和课后活动信息的简单介绍。如：学校、老师、同学的基本信息，课后安排等。",
+  "description_bn": "স্কুল ও ক্লাসের পরের কাজ নিয়ে সহজ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: স্কুল, শিক্ষক ও সহপাঠীর মৌলিক তথ্য, ক্লাসের পরের পরিকল্পনা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-050",
+  "level": 1,
+  "type_zh": "交流学校情况、课后活动",
+  "type_bn": "স্কুল ও ক্লাসের পরের কার্যক্রম নিয়ে আলাপ",
+  "description_zh": "能询问同学、朋友关于学校情况和课后活动的简单信息；能回答家人、朋友等关于学校和课后活动信息的简单问题。",
+  "description_bn": "সহপাঠী ও বন্ধুকে স্কুল ও ক্লাসের পরের কাজের সহজ তথ্য জিজ্ঞাসা করা এবং পরিবার ও বন্ধুর এমন প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-051",
+  "level": 1,
+  "type_zh": "交流学校情况、课后活动",
+  "type_bn": "স্কুল ও ক্লাসের পরের কার্যক্রম নিয়ে আলাপ",
+  "description_zh": "能简单介绍自己的学校情况和课后活动信息。如：老师、同学、学校、课后安排等。",
+  "description_bn": "নিজের স্কুল ও ক্লাসের পরের কাজের তথ্য সহজভাবে জানানো। যেমন: শিক্ষক, সহপাঠী, স্কুল, পরিকল্পনা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-052",
+  "level": 1,
+  "type_zh": "交流学校情况、课后活动",
+  "type_bn": "স্কুল ও ক্লাসের পরের কার্যক্রম নিয়ে আলাপ",
+  "description_zh": "能看懂课表、学生信息表等材料中有关上述学习或课后活动的简单信息。",
+  "description_bn": "রুটিন, শিক্ষার্থীর তথ্যপত্র ইত্যাদিতে পড়াশোনা বা ক্লাসের পরের কাজের সহজ তথ্য পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-053",
+  "level": 1,
+  "type_zh": "交流工作信息",
+  "type_bn": "কাজের তথ্য নিয়ে আলাপ",
+  "description_zh": "能听懂家人、同事、朋友等询问工作信息的简单问题，或他人关于工作信息的简单介绍。如：做什么工作、工作时间、工作地点、喜欢与否等。",
+  "description_bn": "কাজ নিয়ে পরিবার, সহকর্মী বা বন্ধুর সহজ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: কী কাজ, কখন, কোথায়, ভালো লাগে কি না।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-054",
+  "level": 1,
+  "type_zh": "交流工作信息",
+  "type_bn": "কাজের তথ্য নিয়ে আলাপ",
+  "description_zh": "能询问他人关于上述工作信息或职业的简单情况；能回答他人关于工作信息或职业的简单问题。",
+  "description_bn": "অন্যের কাজ বা পেশা নিয়ে সহজ তথ্য জিজ্ঞাসা করা এবং এমন প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-055",
+  "level": 1,
+  "type_zh": "交流工作信息",
+  "type_bn": "কাজের তথ্য নিয়ে আলাপ",
+  "description_zh": "能简单介绍自己、家人、朋友的职业或工作内容。",
+  "description_bn": "নিজের, পরিবারের বা বন্ধুর পেশা বা কাজের ধরন সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-056",
+  "level": 1,
+  "type_zh": "交流工作信息",
+  "type_bn": "কাজের তথ্য নিয়ে আলাপ",
+  "description_zh": "能看懂关于某人或某种工作信息的简单介绍。如：职业名称、工作时间、地点等。",
+  "description_bn": "কারও কাজ বা কোনো পেশার সহজ বিবরণ পড়ে বোঝা। যেমন: পেশার নাম, কাজের সময়, স্থান।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-057",
+  "level": 1,
+  "type_zh": "问答中国传统饮食",
+  "type_bn": "চীনের ঐতিহ্যবাহী খাবার নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能听懂他人询问关于中国传统饮食的简单问题，或关于中国传统饮食习惯的简单介绍。如：中国人喜欢吃什么、喝什么等。",
+  "description_bn": "চীনের ঐতিহ্যবাহী খাবার নিয়ে সহজ প্রশ্ন বা খাদ্যাভ্যাসের সহজ পরিচিতি শুনে বোঝা। যেমন: চীনারা কী খেতে ও পান করতে পছন্দ করে।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-058",
+  "level": 1,
+  "type_zh": "问答中国传统饮食",
+  "type_bn": "চীনের ঐতিহ্যবাহী খাবার নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能询问关于中国传统饮食的简单情况，或简单介绍中国人的传统饮食习惯、表达自己或家人对中国传统饮食的喜好等。如：中国人喜欢吃包子、饺子、面条、喝茶，自己或家人是否喜欢等。",
+  "description_bn": "চীনের ঐতিহ্যবাহী খাবার নিয়ে জিজ্ঞাসা করা, চীনাদের খাদ্যাভ্যাস সহজভাবে জানানো এবং নিজের বা পরিবারের পছন্দ বলা। যেমন: বাওজি, জিয়াওজি, নুডলস, চা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-059",
+  "level": 1,
+  "type_zh": "问答中国传统饮食",
+  "type_bn": "চীনের ঐতিহ্যবাহী খাবার নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能看懂菜单上关于中国传统饮食的简单信息，如：包子、饺子、面条、茶等。",
+  "description_bn": "মেনুতে চীনের ঐতিহ্যবাহী খাবারের সহজ তথ্য পড়ে বোঝা। যেমন: বাওজি, জিয়াওজি, নুডলস, চা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-060",
+  "level": 2,
+  "type_zh": "问答个人基本情况",
+  "type_bn": "ব্যক্তিগত মৌলিক অবস্থা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能听懂在聚会、参加游戏等场景中关于个人基本情况的简单问题，或关于个人基本情况的简单介绍，如：外貌、穿着、生日、身份、习惯、爱好、来处等。",
+  "description_bn": "আড্ডা বা খেলার আসরে কারও সম্পর্কে সহজ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: চেহারা, পোশাক, জন্মদিন, পরিচয়, অভ্যাস, শখ, কোথা থেকে এসেছে।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-061",
+  "level": 2,
+  "type_zh": "问答个人基本情况",
+  "type_bn": "ব্যক্তিগত মৌলিক অবস্থা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能在上述场景中询问个人基本情况；能回答上述场景中关于个人基本情况的简单问题。",
+  "description_bn": "ওপরের পরিস্থিতিতে কারও সম্পর্কে জিজ্ঞাসা করা এবং এমন সহজ প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-062",
+  "level": 2,
+  "type_zh": "问答个人基本情况",
+  "type_bn": "ব্যক্তিগত মৌলিক অবস্থা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能简单介绍上述个人基本情况。",
+  "description_bn": "কারও ওপরের মৌলিক তথ্য সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-063",
+  "level": 2,
+  "type_zh": "问答个人基本情况",
+  "type_bn": "ব্যক্তিগত মৌলিক অবস্থা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能看懂报名表、调查表、简历等处出现的上述个人基本情况。",
+  "description_bn": "নিবন্ধন ফরম, জরিপপত্র, জীবনবৃত্তান্ত ইত্যাদিতে ওপরের ব্যক্তিগত তথ্য পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-064",
+  "level": 2,
+  "type_zh": "问答个人基本情况",
+  "type_bn": "ব্যক্তিগত মৌলিক অবস্থা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能在上述表格上填写自己或家人的姓名、年龄、生日等个人基本信息。",
+  "description_bn": "ওপরের ফরমে নিজের বা পরিবারের কারও নাম, বয়স, জন্মদিনের মতো তথ্য লেখা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-065",
+  "level": 2,
+  "type_zh": "问答事件情况",
+  "type_bn": "ঘটনার অবস্থা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能听懂日常生活中关于事件情况的简单问题，或关于事件基本情况的简单介绍。如：事件相关的人物、时间、方式、地址、原因、变化、状态等情况。",
+  "description_bn": "দৈনন্দিন ঘটনা নিয়ে সহজ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: কে, কখন, কীভাবে, কোথায়, কেন, কী বদলাল, কী অবস্থা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-066",
+  "level": 2,
+  "type_zh": "问答事件情况",
+  "type_bn": "ঘটনার অবস্থা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能向家人、朋友、同学等询问事件的简单情况；能在日常交流中回答关于上述简单事件情况的询问。",
+  "description_bn": "পরিবার, বন্ধু ও সহপাঠীকে ঘটনার কথা সহজভাবে জিজ্ঞাসা করা এবং এমন প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-067",
+  "level": 2,
+  "type_zh": "问答事件情况",
+  "type_bn": "ঘটনার অবস্থা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能向他人简单介绍上述事件基本情况。",
+  "description_bn": "ঘটনার ওপরের তথ্য অন্যকে সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-068",
+  "level": 2,
+  "type_zh": "问答事件情况",
+  "type_bn": "ঘটনার অবস্থা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能看懂关于事件信息、事件原因、变化的句子或结构简单的小短文。",
+  "description_bn": "ঘটনার তথ্য, কারণ ও পরিবর্তন নিয়ে বাক্য বা সহজ গঠনের ছোট লেখা পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-069",
+  "level": 2,
+  "type_zh": "问答事件情况",
+  "type_bn": "ঘটনার অবস্থা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能在活动表、绘本等材料上书写时间、方位等简单信息。",
+  "description_bn": "কর্মসূচির তালিকা বা ছবির বইয়ে সময় ও দিকের মতো সহজ তথ্য লেখা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-070",
+  "level": 2,
+  "type_zh": "问答物品情况",
+  "type_bn": "জিনিসের অবস্থা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能听懂家庭、超市、学校、书店等场景中关于物品情况的简单问题，或关于常用物品情况的简单介绍。如：物品名称、颜色、数量、位置特点、跟其他物品的差别等。",
+  "description_bn": "বাড়ি, সুপারমার্কেট, স্কুল বা বইয়ের দোকানে জিনিস নিয়ে সহজ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: নাম, রং, সংখ্যা, অবস্থান, অন্য জিনিসের সঙ্গে পার্থক্য।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-071",
+  "level": 2,
+  "type_zh": "问答物品情况",
+  "type_bn": "জিনিসের অবস্থা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能询问家人、朋友、同学等日常物品的简单情况；能在日常交流中回答关于物品情况的简单询问。",
+  "description_bn": "পরিবার, বন্ধু ও সহপাঠীকে নিত্যব্যবহার্য জিনিসের কথা জিজ্ঞাসা করা এবং এমন সহজ প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-072",
+  "level": 2,
+  "type_zh": "问答物品情况",
+  "type_bn": "জিনিসের অবস্থা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能简单介绍物品情况，如：对物品特征进行简单描述、比较。",
+  "description_bn": "জিনিসের কথা সহজভাবে জানানো। যেমন: বৈশিষ্ট্যের সহজ বর্ণনা ও তুলনা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-073",
+  "level": 2,
+  "type_zh": "问答物品情况",
+  "type_bn": "জিনিসের অবস্থা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能在常见的生活场景中看懂某些简单的物品名称，以及关于物品颜色、数量、差别等情况的简单描述。",
+  "description_bn": "পরিচিত পরিস্থিতিতে জিনিসের সহজ নাম এবং রং, সংখ্যা ও পার্থক্যের সহজ বর্ণনা পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-074",
+  "level": 2,
+  "type_zh": "问答物品情况",
+  "type_bn": "জিনিসের অবস্থা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能在活动表、物品标签等材料上书写某些常见物品的名称、数量等简单信息。",
+  "description_bn": "কর্মসূচির তালিকা বা লেবেলে পরিচিত জিনিসের নাম ও সংখ্যা লেখা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-075",
+  "level": 2,
+  "type_zh": "介绍天气基本情况",
+  "type_bn": "আবহাওয়ার সাধারণ অবস্থা বর্ণনা",
+  "description_zh": "能听懂日常交流中关于天气好坏、阴晴、体感是否舒服等的简单问题，或关于某地天气信息的简单介绍。",
+  "description_bn": "আবহাওয়া ভালো না খারাপ, রোদ না মেঘ, আরামদায়ক কি না, এমন সহজ প্রশ্ন বা কোনো জায়গার আবহাওয়ার পরিচিতি শুনে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-076",
+  "level": 2,
+  "type_zh": "介绍天气基本情况",
+  "type_bn": "আবহাওয়ার সাধারণ অবস্থা বর্ণনা",
+  "description_zh": "能询问关于某地天气的好坏、阴晴、体感是否舒服等的简单信息；能回答关于上述天气信息的简单询问。",
+  "description_bn": "কোনো জায়গার ওপরের আবহাওয়ার তথ্য জিজ্ঞাসা করা এবং এমন সহজ প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-077",
+  "level": 2,
+  "type_zh": "介绍天气基本情况",
+  "type_bn": "আবহাওয়ার সাধারণ অবস্থা বর্ণনা",
+  "description_zh": "能简单介绍某地的上述天气情况，能简单表达对天气的喜好。",
+  "description_bn": "কোনো জায়গার আবহাওয়া সহজভাবে জানানো এবং কেমন আবহাওয়া পছন্দ তা বলা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-078",
+  "level": 2,
+  "type_zh": "介绍天气基本情况",
+  "type_bn": "আবহাওয়ার সাধারণ অবস্থা বর্ণনা",
+  "description_zh": "能看懂关于某地天气情况的简单介绍，如：冷热比较、阴晴等。",
+  "description_bn": "কোনো জায়গার আবহাওয়ার সহজ বিবরণ পড়ে বোঝা। যেমন: ঠান্ডা-গরমের তুলনা, রোদ-মেঘ।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-079",
+  "level": 2,
+  "type_zh": "介绍某个地方",
+  "type_bn": "কোনো জায়গার পরিচয় দেওয়া",
+  "description_zh": "能听懂家人、朋友、同学等询问学校、新家、车站等某个环境或场所情况的简单问题，或对方关于某个环境或场所的简单介绍。如：距离远近、所在位置等。",
+  "description_bn": "স্কুল, নতুন বাসা, স্টেশনের মতো জায়গা নিয়ে সহজ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: কত দূর, কোথায়।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-080",
+  "level": 2,
+  "type_zh": "介绍某个地方",
+  "type_bn": "কোনো জায়গার পরিচয় দেওয়া",
+  "description_zh": "能询问关于某个环境或场所的简单情况；能回答关于上述环境情况的简单问题。",
+  "description_bn": "কোনো জায়গার কথা সহজভাবে জিজ্ঞাসা করা এবং এমন সহজ প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-081",
+  "level": 2,
+  "type_zh": "介绍某个地方",
+  "type_bn": "কোনো জায়গার পরিচয় দেওয়া",
+  "description_zh": "能简单介绍某个环境或场所的情况。",
+  "description_bn": "কোনো জায়গার কথা সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-082",
+  "level": 2,
+  "type_zh": "介绍某个地方",
+  "type_bn": "কোনো জায়গার পরিচয় দেওয়া",
+  "description_zh": "能看懂关于某个环境或场所上述情况的简单文字介绍。",
+  "description_bn": "কোনো জায়গার ওপরের তথ্য নিয়ে সহজ লেখা পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-083",
+  "level": 2,
+  "type_zh": "日常言语交往",
+  "type_bn": "দৈনন্দিন কথাবার্তা",
+  "description_zh": "能在互相问候之后、节日到来、接受他人帮助、给别人添了麻烦、为朋友送行等场景中，听懂对方的礼貌用语，并与对方互致礼貌用语，如：简单的寒暄、祝福、感谢、道歉、送别等。",
+  "description_bn": "কুশল বিনিময়, উৎসব, সাহায্য পাওয়া, কাউকে ঝামেলায় ফেলা বা বিদায়ের সময় সৌজন্যমূলক কথা বোঝা ও বলা। যেমন: সহজ আলাপ, শুভেচ্ছা, ধন্যবাদ, ক্ষমা চাওয়া, বিদায় জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-084",
+  "level": 2,
+  "type_zh": "日常言语交往",
+  "type_bn": "দৈনন্দিন কথাবার্তা",
+  "description_zh": "能听懂在外出、聚会、上学、工作等场景中对方的简单询问或请求，能向他人发出简单询问或请求。如：表达求助、进行劝阻、做出选择、提出建议、送人礼物等。",
+  "description_bn": "বাইরে, আড্ডায়, স্কুলে বা কাজে সহজ প্রশ্ন বা অনুরোধ বোঝা এবং নিজে করা। যেমন: সাহায্য চাওয়া, বারণ করা, বেছে নেওয়া, পরামর্শ দেওয়া, উপহার দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-085",
+  "level": 2,
+  "type_zh": "日常言语交往",
+  "type_bn": "দৈনন্দিন কথাবার্তা",
+  "description_zh": "能听懂他人表达对事物的评价、感受或心情的简单表述；能简单表达自己对事物的评价、感受或心情。如：觉得不错、是否舒服、是否高兴等。",
+  "description_bn": "কোনো কিছু নিয়ে অন্যের সহজ মতামত, অনুভূতি বা মনের অবস্থা বোঝা এবং নিজেরটা জানানো। যেমন: ভালো লেগেছে, আরাম লাগছে কি না, খুশি কি না।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-086",
+  "level": 2,
+  "type_zh": "日常言语交往",
+  "type_bn": "দৈনন্দিন কথাবার্তা",
+  "description_zh": "能读懂贺卡、短信等材料上的简单祝福语、感谢语，如：“新年快乐”“快乐每一天”“谢谢您”等。",
+  "description_bn": "শুভেচ্ছা কার্ড ও মেসেজে সহজ শুভকামনা ও ধন্যবাদের কথা পড়ে বোঝা। যেমন: \"শুভ নববর্ষ\", \"প্রতিদিন আনন্দে থাকো\", \"আপনাকে ধন্যবাদ\"।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-087",
+  "level": 2,
+  "type_zh": "问答日常饮食",
+  "type_bn": "দৈনন্দিন খাবার নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能听懂日常交流中对方关于饮食习惯、就餐情况的简单问题，或对上述情况的简单介绍，如：饮食喜好、日常用餐规律、餐厅喜好、饮食评价、做饭水平等。",
+  "description_bn": "খাদ্যাভ্যাস ও খাওয়া নিয়ে সহজ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: পছন্দের খাবার, খাওয়ার নিয়ম, পছন্দের রেস্তোরাঁ, খাবার কেমন, রান্নার হাত কেমন।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-088",
+  "level": 2,
+  "type_zh": "问答日常饮食",
+  "type_bn": "দৈনন্দিন খাবার নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能询问他人关于日常饮食习惯、就餐的简单情况；能回答他人关于上述信息的简单问题。",
+  "description_bn": "অন্যের খাদ্যাভ্যাস ও খাওয়া নিয়ে সহজভাবে জিজ্ঞাসা করা এবং এমন প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-089",
+  "level": 2,
+  "type_zh": "问答日常饮食",
+  "type_bn": "দৈনন্দিন খাবার নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能简单介绍自己的饮食习惯、就餐情况、做饭水平等。",
+  "description_bn": "নিজের খাদ্যাভ্যাস, খাওয়া ও রান্নার দক্ষতা সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-090",
+  "level": 2,
+  "type_zh": "问答日常饮食",
+  "type_bn": "দৈনন্দিন খাবার নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能借助图片看懂一些菜单上的简单信息以及关于饮食喜好、就餐情况的简单信息。",
+  "description_bn": "ছবির সাহায্যে মেনুর সহজ তথ্য এবং খাবারের পছন্দ ও খাওয়া নিয়ে সহজ তথ্য পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-091",
+  "level": 2,
+  "type_zh": "问答出行情况",
+  "type_bn": "যাতায়াতের অবস্থা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能听懂他人问路时的简单问题，并为对方指路；能向别人问路，听懂对方指路的简单信息。如：行进方向、位置、路线、时长、乘车信息等。",
+  "description_bn": "পথ জানতে চাওয়ার সহজ প্রশ্ন বুঝে পথ দেখানো এবং নিজে পথ জিজ্ঞাসা করে সহজ নির্দেশনা বোঝা। যেমন: দিক, অবস্থান, পথ, কত সময়, কোন গাড়ি।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-092",
+  "level": 2,
+  "type_zh": "问答出行情况",
+  "type_bn": "যাতায়াতের অবস্থা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能听懂他人关于出行安排、出行感受的简单问题，或关于上述情况的简单介绍。如：日程、目的、购票、交通工具、感受等。",
+  "description_bn": "ভ্রমণের পরিকল্পনা ও অনুভূতি নিয়ে সহজ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: সূচি, উদ্দেশ্য, টিকিট কেনা, যানবাহন, অনুভূতি।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-093",
+  "level": 2,
+  "type_zh": "问答出行情况",
+  "type_bn": "যাতায়াতের অবস্থা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能简单介绍自己或家人的上述出行安排和感受。",
+  "description_bn": "নিজের বা পরিবারের ভ্রমণের পরিকল্পনা ও অনুভূতি সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-094",
+  "level": 2,
+  "type_zh": "问答出行情况",
+  "type_bn": "যাতায়াতের অবস্থা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能在路标、站牌、地图上辨认出有关目的地的基本信息，如：方向、位置、乘车信息等。",
+  "description_bn": "পথের সাইন, স্টপের বোর্ড ও মানচিত্রে গন্তব্যের মৌলিক তথ্য চিনতে পারা। যেমন: দিক, অবস্থান, কোন গাড়ি।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-095",
+  "level": 2,
+  "type_zh": "问答出行情况",
+  "type_bn": "যাতায়াতের অবস্থা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能看懂关于出行情况介绍的简单文字。",
+  "description_bn": "ভ্রমণ নিয়ে সহজ লেখা পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-096",
+  "level": 2,
+  "type_zh": "问答商品情况",
+  "type_bn": "পণ্যের অবস্থা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能听懂售货员、家人、朋友等关于商品信息的简单描述，如：商品名称、颜色、数量、价格，与其他商品的差别，对商品好坏的评价等；能听懂家人、朋友等表达对商品的选择情况和购买情况。",
+  "description_bn": "বিক্রেতা, পরিবার বা বন্ধুর মুখে পণ্যের সহজ বর্ণনা (নাম, রং, সংখ্যা, দাম, অন্য পণ্যের সঙ্গে পার্থক্য, ভালো-মন্দ) এবং তাদের বাছাই ও কেনাকাটার কথা শুনে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-097",
+  "level": 2,
+  "type_zh": "问答商品情况",
+  "type_bn": "পণ্যের অবস্থা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能向售货员、家人、朋友等简单描述商品的上述信息。",
+  "description_bn": "বিক্রেতা, পরিবার বা বন্ধুকে পণ্যের ওপরের তথ্য সহজভাবে বলা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-098",
+  "level": 2,
+  "type_zh": "问答商品情况",
+  "type_bn": "পণ্যের অবস্থা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能根据商品进行简单的价格、特点等信息的沟通。",
+  "description_bn": "পণ্যের দাম, বৈশিষ্ট্য ইত্যাদি নিয়ে সহজ আলাপ করা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-099",
+  "level": 2,
+  "type_zh": "问答商品情况",
+  "type_bn": "পণ্যের অবস্থা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能看懂有关商品描述的简单文字。如：名称、价格、特点、评价等。",
+  "description_bn": "পণ্যের বর্ণনার সহজ লেখা পড়ে বোঝা। যেমন: নাম, দাম, বৈশিষ্ট্য, মতামত।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-100",
+  "level": 2,
+  "type_zh": "问答商品情况",
+  "type_bn": "পণ্যের অবস্থা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能写出希望选购的商品的上述基本信息。",
+  "description_bn": "যে পণ্য কিনতে চান তার ওপরের মৌলিক তথ্য লেখা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-101",
+  "level": 2,
+  "type_zh": "问答生病、探病",
+  "type_bn": "অসুস্থতা ও রোগী দেখা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能听懂家人、朋友、同学、医生等关于生病、就医用药等情况的简单询问，或对上述情况的简单介绍，如：身体情况、个人感觉、生病原因、服药情况、医嘱情况等。",
+  "description_bn": "অসুস্থতা, ডাক্তার দেখানো ও ওষুধ নিয়ে সহজ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: শরীরের অবস্থা, কেমন লাগছে, কারণ, ওষুধ খাওয়া, ডাক্তারের পরামর্শ।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-102",
+  "level": 2,
+  "type_zh": "问答生病、探病",
+  "type_bn": "অসুস্থতা ও রোগী দেখা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能询问家人、朋友、同学等关于上述生病、就医用药的简单情况；能回答上述生病、就医用药等情况的简单问题。",
+  "description_bn": "পরিবার, বন্ধু ও সহপাঠীকে অসুস্থতা, ডাক্তার ও ওষুধের কথা সহজভাবে জিজ্ঞাসা করা এবং এমন প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-103",
+  "level": 2,
+  "type_zh": "问答生病、探病",
+  "type_bn": "অসুস্থতা ও রোগী দেখা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能简单介绍自己生病、就医用药的情况。",
+  "description_bn": "নিজের অসুস্থতা, ডাক্তার দেখানো ও ওষুধের কথা সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-104",
+  "level": 2,
+  "type_zh": "问答生病、探病",
+  "type_bn": "অসুস্থতা ও রোগী দেখা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能在亲友生病时告知对方自己的探病安排，简单表达安慰与建议。",
+  "description_bn": "আত্মীয় বা বন্ধু অসুস্থ হলে কখন দেখতে যাবেন তা জানানো এবং সহজ সান্ত্বনা ও পরামর্শ দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-105",
+  "level": 2,
+  "type_zh": "问答生病、探病",
+  "type_bn": "অসুস্থতা ও রোগী দেখা নিয়ে প্রশ্নোত্তর",
+  "description_zh": "能读懂医生处方上的用药频次等基本信息。",
+  "description_bn": "ডাক্তারের ব্যবস্থাপত্রে দিনে কতবার ওষুধ খেতে হবে, এমন মৌলিক তথ্য পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-106",
+  "level": 2,
+  "type_zh": "交流休闲活动",
+  "type_bn": "অবসর কার্যক্রম নিয়ে আলাপ",
+  "description_zh": "能听懂他人关于日常休闲活动的简单问题，或关于日常休闲活动的简单介绍。如：旅游、上网、跳舞、跑步、球类运动等。",
+  "description_bn": "অবসরের কাজ নিয়ে সহজ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: ভ্রমণ, ইন্টারনেট, নাচ, দৌড়, বল খেলা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-107",
+  "level": 2,
+  "type_zh": "交流休闲活动",
+  "type_bn": "অবসর কার্যক্রম নিয়ে আলাপ",
+  "description_zh": "能询问家人、朋友、同学等关于日常休闲活动及活动安排的简单情况；能回答关于自己、家人或朋友日常休闲活动、活动安排的简单问题。",
+  "description_bn": "পরিবার, বন্ধু ও সহপাঠীর অবসরের কাজ ও পরিকল্পনা জিজ্ঞাসা করা এবং নিজের বা আপনজনের বিষয়ে এমন সহজ প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-108",
+  "level": 2,
+  "type_zh": "交流休闲活动",
+  "type_bn": "অবসর কার্যক্রম নিয়ে আলাপ",
+  "description_zh": "能简单介绍自己的日常休闲活动、活动安排等。",
+  "description_bn": "নিজের অবসরের কাজ ও পরিকল্পনা সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-109",
+  "level": 2,
+  "type_zh": "交流休闲活动",
+  "type_bn": "অবসর কার্যক্রম নিয়ে আলাপ",
+  "description_zh": "能看懂他人日常休闲活动的简单介绍，如：活动的名称、活动的安排等。",
+  "description_bn": "অন্যের অবসরের কাজের সহজ বিবরণ পড়ে বোঝা। যেমন: কাজের নাম, পরিকল্পনা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-110",
+  "level": 2,
+  "type_zh": "交流休闲活动",
+  "type_bn": "অবসর কার্যক্রম নিয়ে আলাপ",
+  "description_zh": "能写出自己或家人休闲活动的时间等基本信息。",
+  "description_bn": "নিজের বা পরিবারের অবসরের কাজের সময়ের মতো মৌলিক তথ্য লেখা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-111",
+  "level": 2,
+  "type_zh": "介绍家庭日常生活",
+  "type_bn": "পরিবারের দৈনন্দিন জীবন বর্ণনা",
+  "description_zh": "能听懂家人、朋友等关于家人关系、家庭活动情况的简单介绍。如：家庭成员、家人生日、家人生活习惯、家里谁做什么家务等。",
+  "description_bn": "পারিবারিক সম্পর্ক ও ঘরের কাজ নিয়ে সহজ পরিচিতি শুনে বোঝা। যেমন: সদস্য, জন্মদিন, অভ্যাস, কে কোন কাজ করে।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-112",
+  "level": 2,
+  "type_zh": "介绍家庭日常生活",
+  "type_bn": "পরিবারের দৈনন্দিন জীবন বর্ণনা",
+  "description_zh": "能简单介绍自己家庭中关于家人关系、家庭活动的上述情况。",
+  "description_bn": "নিজের পরিবারের সম্পর্ক ও কাজকর্মের কথা সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-113",
+  "level": 2,
+  "type_zh": "介绍家庭日常生活",
+  "type_bn": "পরিবারের দৈনন্দিন জীবন বর্ণনা",
+  "description_zh": "能看懂有关家人关系、家庭活动情况的简单介绍，如：家庭成员，家人生日的日期，家庭成员的生活习惯，家务分工等。",
+  "description_bn": "পারিবারিক সম্পর্ক ও কাজকর্মের সহজ বিবরণ পড়ে বোঝা। যেমন: সদস্য, জন্মদিনের তারিখ, অভ্যাস, কাজের ভাগ।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-114",
+  "level": 2,
+  "type_zh": "介绍家庭日常生活",
+  "type_bn": "পরিবারের দৈনন্দিন জীবন বর্ণনা",
+  "description_zh": "能填写家庭日常生活活动表中的主要信息。如：谁、什么时间等。",
+  "description_bn": "পরিবারের দৈনিক কাজের তালিকায় মূল তথ্য লেখা। যেমন: কে, কখন।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-115",
+  "level": 2,
+  "type_zh": "介绍学习情况、学习经历",
+  "type_bn": "পড়াশোনার অবস্থা ও অভিজ্ঞতা বর্ণনা",
+  "description_zh": "能听懂同学、老师或家人等询问学习基本情况、学习经历的简单问题，或同学、朋友等关于上述情况的简单介绍。如：学习时间安排、学得怎么样、常用学习用品，课上做什么、怎么考试、学习方法，就读的学校、就读时间、所处学段等。",
+  "description_bn": "পড়াশোনা ও শিক্ষাজীবন নিয়ে সহজ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: পড়ার সময়সূচি, পড়া কেমন হচ্ছে, সরঞ্জাম, ক্লাসে কী হয়, পরীক্ষা, শেখার পদ্ধতি, স্কুল, কত বছর, কোন স্তর।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-116",
+  "level": 2,
+  "type_zh": "介绍学习情况、学习经历",
+  "type_bn": "পড়াশোনার অবস্থা ও অভিজ্ঞতা বর্ণনা",
+  "description_zh": "能询问同学或朋友等关于平时学习、学习经历的简单情况；能回答关于上述学习相关情况的简单问题。",
+  "description_bn": "সহপাঠী বা বন্ধুর পড়াশোনা ও শিক্ষাজীবন নিয়ে সহজভাবে জিজ্ঞাসা করা এবং এমন প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-117",
+  "level": 2,
+  "type_zh": "介绍学习情况、学习经历",
+  "type_bn": "পড়াশোনার অবস্থা ও অভিজ্ঞতা বর্ণনা",
+  "description_zh": "能向老师、同学、家人等简单介绍自己的上述学习相关情况。",
+  "description_bn": "শিক্ষক, সহপাঠী ও পরিবারকে নিজের পড়াশোনার ওপরের কথা সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-118",
+  "level": 2,
+  "type_zh": "介绍学习情况、学习经历",
+  "type_bn": "পড়াশোনার অবস্থা ও অভিজ্ঞতা বর্ণনা",
+  "description_zh": "能看懂学习计划中上述相关情况的基本信息。",
+  "description_bn": "পড়ার পরিকল্পনায় ওপরের মৌলিক তথ্য পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-119",
+  "level": 2,
+  "type_zh": "交流学校情况、课后活动",
+  "type_bn": "স্কুল ও ক্লাসের পরের কার্যক্রম নিয়ে আলাপ",
+  "description_zh": "能听懂同学、老师、朋友、家人等关于学校情况、课后活动的简单问题；能听懂关于学校情况和课后活动的简单介绍。如：学校环境、教室情况、学生情况、课后活动安排和过程等。",
+  "description_bn": "স্কুল ও ক্লাসের পরের কাজ নিয়ে সহজ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: স্কুলের পরিবেশ, শ্রেণিকক্ষ, শিক্ষার্থী, ক্লাসের পরের কাজের পরিকল্পনা ও বিবরণ।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-120",
+  "level": 2,
+  "type_zh": "交流学校情况、课后活动",
+  "type_bn": "স্কুল ও ক্লাসের পরের কার্যক্রম নিয়ে আলাপ",
+  "description_zh": "能询问同学、老师、朋友等关于学校情况和课后活动的简单信息；能回答朋友、家人等关于学校情况和课后活动安排的简单问题。",
+  "description_bn": "সহপাঠী, শিক্ষক ও বন্ধুকে স্কুল ও ক্লাসের পরের কাজের কথা জিজ্ঞাসা করা এবং বন্ধু ও পরিবারের এমন প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-121",
+  "level": 2,
+  "type_zh": "交流学校情况、课后活动",
+  "type_bn": "স্কুল ও ক্লাসের পরের কার্যক্রম নিয়ে আলাপ",
+  "description_zh": "能简单介绍自己的学校和课后活动的相关情况。",
+  "description_bn": "নিজের স্কুল ও ক্লাসের পরের কাজের কথা সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-122",
+  "level": 2,
+  "type_zh": "交流学校情况、课后活动",
+  "type_bn": "স্কুল ও ক্লাসের পরের কার্যক্রম নিয়ে আলাপ",
+  "description_zh": "能看懂关于上述情况的简单介绍。",
+  "description_bn": "ওপরের বিষয়ের সহজ বিবরণ পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-123",
+  "level": 2,
+  "type_zh": "交流工作情况",
+  "type_bn": "কাজের অবস্থা নিয়ে আলাপ",
+  "description_zh": "能听懂家人、同事、朋友等询问工作和职业状况的简单问题，或他人关于工作和职业状况的简单介绍，如：在哪儿工作，工作环境、工作时间，工作感受、职业评价等。",
+  "description_bn": "কাজ ও পেশা নিয়ে সহজ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: কোথায় কাজ, পরিবেশ, সময়, অনুভূতি, পেশা নিয়ে মতামত।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-124",
+  "level": 2,
+  "type_zh": "交流工作情况",
+  "type_bn": "কাজের অবস্থা নিয়ে আলাপ",
+  "description_zh": "能询问他人关于工作和职业的简单情况；能简单回答他人关于工作和职业状况的日常问题。",
+  "description_bn": "অন্যের কাজ ও পেশা নিয়ে সহজভাবে জিজ্ঞাসা করা এবং এমন দৈনন্দিন প্রশ্নের সহজ উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-125",
+  "level": 2,
+  "type_zh": "交流工作情况",
+  "type_bn": "কাজের অবস্থা নিয়ে আলাপ",
+  "description_zh": "能简单介绍自己、家人、朋友等的工作和职业状况。如：何时在何地工作、目前工作情况等。",
+  "description_bn": "নিজের, পরিবারের বা বন্ধুর কাজ ও পেশার কথা সহজভাবে জানানো। যেমন: কখন কোথায় কাজ করেছেন, এখন কাজ কেমন চলছে।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-126",
+  "level": 2,
+  "type_zh": "交流工作情况",
+  "type_bn": "কাজের অবস্থা নিয়ে আলাপ",
+  "description_zh": "能看懂工作日志、人物介绍等材料上关于工作和职业状况的上述简单内容。",
+  "description_bn": "কাজের ডায়েরি বা ব্যক্তি-পরিচিতিতে কাজ ও পেশার সহজ তথ্য পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-127",
+  "level": 2,
+  "type_zh": "交流工作情况",
+  "type_bn": "কাজের অবস্থা নিয়ে আলাপ",
+  "description_zh": "能书写关于工作和职业状况的简单信息，如时间、地点等。",
+  "description_bn": "কাজ ও পেশার সহজ তথ্য লেখা। যেমন: সময়, স্থান।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-128",
+  "level": 2,
+  "type_zh": "介绍过年及传统饮食",
+  "type_bn": "চীনা নববর্ষ ও ঐতিহ্যবাহী খাবারের পরিচয়",
+  "description_zh": "能听懂家人、同学、朋友等关于过年的简单问题，或对过年的简单介绍，如：何时过年、过年吃什么、过年是否好玩、过年说什么等。",
+  "description_bn": "চীনা নববর্ষ নিয়ে সহজ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: কবে, কী খাওয়া হয়, মজা হয় কি না, কী বলা হয়।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-129",
+  "level": 2,
+  "type_zh": "介绍过年及传统饮食",
+  "type_bn": "চীনা নববর্ষ ও ঐতিহ্যবাহী খাবারের পরিচয়",
+  "description_zh": "能询问家人、同学、朋友等关于过年的简单情况；能回答他人关于过年信息的简单问题。",
+  "description_bn": "পরিবার, সহপাঠী ও বন্ধুকে চীনা নববর্ষের কথা সহজভাবে জিজ্ঞাসা করা এবং এমন প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-130",
+  "level": 2,
+  "type_zh": "介绍过年及传统饮食",
+  "type_bn": "চীনা নববর্ষ ও ঐতিহ্যবাহী খাবারের পরিচয়",
+  "description_zh": "能简单介绍上述关于过年的基本信息。如：今年哪天过年，过年是否好玩，过年说“过年好”，过年吃饺子等。",
+  "description_bn": "চীনা নববর্ষের মৌলিক তথ্য সহজভাবে জানানো। যেমন: এ বছর কোন দিন, মজা হয় কি না, \"过年好\" বলা, জিয়াওজি খাওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-131",
+  "level": 2,
+  "type_zh": "介绍过年及传统饮食",
+  "type_bn": "চীনা নববর্ষ ও ঐতিহ্যবাহী খাবারের পরিচয়",
+  "description_zh": "能看懂介绍过年的上述简单内容。",
+  "description_bn": "চীনা নববর্ষের ওপরের সহজ পরিচিতি পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-132",
+  "level": 2,
+  "type_zh": "介绍过年及传统饮食",
+  "type_bn": "চীনা নববর্ষ ও ঐতিহ্যবাহী খাবারের পরিচয়",
+  "description_zh": "能写出关于过年的简单祝福语。如：过年好。",
+  "description_bn": "চীনা নববর্ষের সহজ শুভেচ্ছা লেখা। যেমন: 过年好।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-133",
+  "level": 2,
+  "type_zh": "使用中文称谓语",
+  "type_bn": "চীনা সম্বোধন ব্যবহার",
+  "description_zh": "能在日常交谈中听懂他人话语中的中文称谓语，如：王先生等。",
+  "description_bn": "দৈনন্দিন আলাপে চীনা সম্বোধন শুনে বোঝা। যেমন: 王先生 (জনাব ওয়াং)।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-134",
+  "level": 2,
+  "type_zh": "使用中文称谓语",
+  "type_bn": "চীনা সম্বোধন ব্যবহার",
+  "description_zh": "能在日常交谈中恰当地使用中文称谓语。如：姓氏+职业（张老师）、姓氏+亲属称谓（张爷爷）。",
+  "description_bn": "দৈনন্দিন আলাপে ঠিকভাবে চীনা সম্বোধন ব্যবহার করা। যেমন: পদবি + পেশা (张老师), পদবি + আত্মীয় সম্বোধন (张爷爷)।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-135",
+  "level": 2,
+  "type_zh": "使用中文称谓语",
+  "type_bn": "চীনা সম্বোধন ব্যবহার",
+  "description_zh": "能看懂便条、贺卡、信件开头的中文称谓语。",
+  "description_bn": "চিরকুট, শুভেচ্ছা কার্ড ও চিঠির শুরুর চীনা সম্বোধন পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-136",
+  "level": 3,
+  "type_zh": "介绍个人情况",
+  "type_bn": "ব্যক্তিগত অবস্থা বর্ণনা",
+  "description_zh": "能听懂接机、寻人、看照片、谈论朋友等场景中关于个人信息、个人特征的一般性问题，或关于这些个人情况的一般性描述或介绍，如：外貌、性格、穿着、联系方式、职业、婚姻情况等。",
+  "description_bn": "বিমানবন্দরে আনতে যাওয়া, কাউকে খোঁজা, ছবি দেখা বা বন্ধুর কথা বলার সময় কারও তথ্য ও বৈশিষ্ট্য নিয়ে সাধারণ প্রশ্ন বা বর্ণনা শুনে বোঝা। যেমন: চেহারা, স্বভাব, পোশাক, যোগাযোগের উপায়, পেশা, বিবাহ।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-137",
+  "level": 3,
+  "type_zh": "介绍个人情况",
+  "type_bn": "ব্যক্তিগত অবস্থা বর্ণনা",
+  "description_zh": "能在上述情境中询问关于个人信息、个人特征的一般性问题；能回答上述场景中关于个人情况的一般性问题。",
+  "description_bn": "ওপরের পরিস্থিতিতে কারও তথ্য ও বৈশিষ্ট্য নিয়ে সাধারণ প্রশ্ন করা এবং উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-138",
+  "level": 3,
+  "type_zh": "介绍个人情况",
+  "type_bn": "ব্যক্তিগত অবস্থা বর্ণনা",
+  "description_zh": "能向他人简单介绍某人的个人信息、个人特征等个人情况。",
+  "description_bn": "কারও ব্যক্তিগত তথ্য ও বৈশিষ্ট্য অন্যকে সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-139",
+  "level": 3,
+  "type_zh": "介绍个人情况",
+  "type_bn": "ব্যক্তিগত অবস্থা বর্ণনা",
+  "description_zh": "能看懂寻人启事、人物介绍等材料中描述上述人个人情况的简单文字。",
+  "description_bn": "নিখোঁজ বিজ্ঞপ্তি বা ব্যক্তি-পরিচিতিতে ওপরের তথ্যের সহজ লেখা পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-140",
+  "level": 3,
+  "type_zh": "介绍个人情况",
+  "type_bn": "ব্যক্তিগত অবস্থা বর্ণনা",
+  "description_zh": "能写出一两句话，简单描述或介绍某人的个人情况。",
+  "description_bn": "এক-দুই বাক্যে কারও সহজ বর্ণনা বা পরিচিতি লেখা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-141",
+  "level": 3,
+  "type_zh": "交流、处理日常事务",
+  "type_bn": "দৈনন্দিন কাজ নিয়ে আলাপ ও সমাধান",
+  "description_zh": "能听懂日常生活中有关事务处理、业务办理的一般性表述。如：当对方遇到物品丢失时告知情况，或需要请假、帮忙、借还物品时提出请求；进行银行卡、电话卡、护照办理时工作人员一般性询问等。",
+  "description_bn": "দৈনন্দিন কাজ ও দাপ্তরিক কাজ নিয়ে সাধারণ কথা শুনে বোঝা। যেমন: জিনিস হারানোর খবর; ছুটি, সাহায্য বা ধারের অনুরোধ; ব্যাংক কার্ড, ফোন কার্ড বা পাসপোর্ট করার সময় কর্মীর প্রশ্ন।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-142",
+  "level": 3,
+  "type_zh": "交流、处理日常事务",
+  "type_bn": "দৈনন্দিন কাজ নিয়ে আলাপ ও সমাধান",
+  "description_zh": "能在上述日常事务场景中，简单说明自己的情况，进行问询，表达沟通、求助、办事的意愿。",
+  "description_bn": "ওপরের পরিস্থিতিতে নিজের অবস্থা সহজভাবে বলা, জিজ্ঞাসা করা এবং যোগাযোগ, সাহায্য বা কাজ করানোর ইচ্ছা জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-143",
+  "level": 3,
+  "type_zh": "交流、处理日常事务",
+  "type_bn": "দৈনন্দিন কাজ নিয়ে আলাপ ও সমাধান",
+  "description_zh": "能简单讲述上述日常生活中的事情。如：事情的起因、经过、结果。",
+  "description_bn": "দৈনন্দিন ওপরের ঘটনা সহজভাবে বলা। যেমন: কারণ, কী ঘটল, ফল।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-144",
+  "level": 3,
+  "type_zh": "交流、处理日常事务",
+  "type_bn": "দৈনন্দিন কাজ নিয়ে আলাপ ও সমাধান",
+  "description_zh": "能看懂有关上述内容的寻物启事、请假条、办事要求、小短文等。",
+  "description_bn": "হারানো বিজ্ঞপ্তি, ছুটির আবেদন, কাজের নিয়ম ও ছোট লেখায় ওপরের বিষয় পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-145",
+  "level": 3,
+  "type_zh": "交流、处理日常事务",
+  "type_bn": "দৈনন্দিন কাজ নিয়ে আলাপ ও সমাধান",
+  "description_zh": "能写出一两句话进行事务的简单介绍。",
+  "description_bn": "এক-দুই বাক্যে কোনো কাজের সহজ বিবরণ লেখা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-146",
+  "level": 3,
+  "type_zh": "日常交往",
+  "type_bn": "দৈনন্দিন মেলামেশা",
+  "description_zh": "能听懂朋友见面、参会、单位聚会等情境中对方的一般性礼貌用语，并与对方互致礼貌用语。如：感谢、道歉、祝福、夸赞等。",
+  "description_bn": "বন্ধুর সঙ্গে দেখা, সভা বা অফিসের আয়োজনে সাধারণ সৌজন্যমূলক কথা বোঝা ও বলা। যেমন: ধন্যবাদ, ক্ষমা চাওয়া, শুভেচ্ছা, প্রশংসা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-147",
+  "level": 3,
+  "type_zh": "日常交往",
+  "type_bn": "দৈনন্দিন মেলামেশা",
+  "description_zh": "能听懂日常言语交往中对方的一般性意愿表达。如：建议、决定、选择、感受、态度等。",
+  "description_bn": "দৈনন্দিন আলাপে অন্যের ইচ্ছার সাধারণ প্রকাশ শুনে বোঝা। যেমন: পরামর্শ, সিদ্ধান্ত, বাছাই, অনুভূতি, মনোভাব।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-148",
+  "level": 3,
+  "type_zh": "日常交往",
+  "type_bn": "দৈনন্দিন মেলামেশা",
+  "description_zh": "能在日常言语交往中表达自己的上述意愿。",
+  "description_bn": "দৈনন্দিন আলাপে নিজের ওপরের ইচ্ছা জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-149",
+  "level": 3,
+  "type_zh": "日常交往",
+  "type_bn": "দৈনন্দিন মেলামেশা",
+  "description_zh": "能看懂社交平台、短信、邮件中对方的一般性礼貌用语和意愿表达。",
+  "description_bn": "সামাজিক মাধ্যম, মেসেজ ও ইমেইলে সাধারণ সৌজন্যমূলক কথা ও ইচ্ছার প্রকাশ পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-150",
+  "level": 3,
+  "type_zh": "日常交往",
+  "type_bn": "দৈনন্দিন মেলামেশা",
+  "description_zh": "能在社交平台、短信、邮件中互致上述一般性礼貌用语，表达上述意愿。",
+  "description_bn": "সামাজিক মাধ্যম, মেসেজ ও ইমেইলে সৌজন্যমূলক কথা বিনিময় ও নিজের ইচ্ছা জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-151",
+  "level": 3,
+  "type_zh": "日常交往",
+  "type_bn": "দৈনন্দিন মেলামেশা",
+  "description_zh": "能写出一两句话，简单介绍自己的感受、决定等。",
+  "description_bn": "এক-দুই বাক্যে নিজের অনুভূতি, সিদ্ধান্ত ইত্যাদি লেখা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-152",
+  "level": 3,
+  "type_zh": "交流饮食情况",
+  "type_bn": "খাবারদাবার নিয়ে আলাপ",
+  "description_zh": "能听懂日常交流中对方关于饮食习惯、就餐情况的一般性问题或介绍，如：喜欢的食物、惯常的吃法，如何订餐、点外卖、餐馆点菜，服务情况如何，菜品信息等。",
+  "description_bn": "খাদ্যাভ্যাস ও খাওয়া নিয়ে সাধারণ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: পছন্দের খাবার, খাওয়ার ধরন, টেবিল বুকিং, খাবার আনানো, রেস্তোরাঁয় অর্ডার, সেবা কেমন, পদের তথ্য।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-153",
+  "level": 3,
+  "type_zh": "交流饮食情况",
+  "type_bn": "খাবারদাবার নিয়ে আলাপ",
+  "description_zh": "能询问他人关于食物饮品、饮食习惯、就餐情况的一般性问题；能回答他人关于上述内容的一般性问题。",
+  "description_bn": "খাবার-পানীয়, খাদ্যাভ্যাস ও খাওয়া নিয়ে সাধারণ প্রশ্ন করা এবং উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-154",
+  "level": 3,
+  "type_zh": "交流饮食情况",
+  "type_bn": "খাবারদাবার নিয়ে আলাপ",
+  "description_zh": "能跟朋友简单介绍食物饮品以及自己的饮食习惯、就餐情况，讲述订餐、点外卖、饭店就餐的经历。",
+  "description_bn": "বন্ধুকে খাবার-পানীয় ও নিজের খাদ্যাভ্যাসের কথা জানানো এবং বুকিং, খাবার আনানো বা রেস্তোরাঁয় খাওয়ার অভিজ্ঞতা বলা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-155",
+  "level": 3,
+  "type_zh": "交流饮食情况",
+  "type_bn": "খাবারদাবার নিয়ে আলাপ",
+  "description_zh": "能看懂社交媒体、读物中关于饮食习惯、就餐情况的小短文。",
+  "description_bn": "সামাজিক মাধ্যম ও বইয়ে খাদ্যাভ্যাস ও খাওয়া নিয়ে ছোট লেখা পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-156",
+  "level": 3,
+  "type_zh": "交流饮食情况",
+  "type_bn": "খাবারদাবার নিয়ে আলাপ",
+  "description_zh": "能写出一两句话，简单介绍自己饮食习惯、就餐等方面的情况。",
+  "description_bn": "এক-দুই বাক্যে নিজের খাদ্যাভ্যাস ও খাওয়ার কথা লেখা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-157",
+  "level": 3,
+  "type_zh": "谈论交通出行",
+  "type_bn": "যাতায়াত নিয়ে আলোচনা",
+  "description_zh": "能在周末、节日、寒暑假来临等场景中听懂家人、朋友、同学等关于交通出行的一般性问题或介绍。如：出行方式、出行安排、出行经历、交通规则等。",
+  "description_bn": "সপ্তাহান্ত, উৎসব বা লম্বা ছুটির আগে যাতায়াত নিয়ে সাধারণ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: উপায়, পরিকল্পনা, অভিজ্ঞতা, ট্রাফিক নিয়ম।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-158",
+  "level": 3,
+  "type_zh": "谈论交通出行",
+  "type_bn": "যাতায়াত নিয়ে আলোচনা",
+  "description_zh": "能向朋友、家人、同学询问上述交通出行的一般性情况；能回答朋友、家人、同学提出的上述关于交通出行的一般性问题。",
+  "description_bn": "বন্ধু, পরিবার ও সহপাঠীকে যাতায়াতের কথা জিজ্ঞাসা করা এবং তাদের এমন সাধারণ প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-159",
+  "level": 3,
+  "type_zh": "谈论交通出行",
+  "type_bn": "যাতায়াত নিয়ে আলোচনা",
+  "description_zh": "能简单介绍自己的出行情况。如：交通方式选择高铁或骑行；目的地选择、行程安排、注意事项；出行过程、感受；需要了解的道路交通规则，等等。",
+  "description_bn": "নিজের যাতায়াতের কথা সহজভাবে জানানো। যেমন: দ্রুতগতির ট্রেন বা সাইকেল, গন্তব্য, সূচি, খেয়াল রাখার বিষয়, যাত্রা ও অনুভূতি, দরকারি ট্রাফিক নিয়ম।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-160",
+  "level": 3,
+  "type_zh": "谈论交通出行",
+  "type_bn": "যাতায়াত নিয়ে আলোচনা",
+  "description_zh": "能看懂朋友、家人、同学等关于上述交通出行情况的简单介绍。",
+  "description_bn": "বন্ধু, পরিবার ও সহপাঠীর যাতায়াতের সহজ বিবরণ পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-161",
+  "level": 3,
+  "type_zh": "谈论交通出行",
+  "type_bn": "যাতায়াত নিয়ে আলোচনা",
+  "description_zh": "能写出一两句话，简单介绍自己的出行安排或经历。",
+  "description_bn": "এক-দুই বাক্যে নিজের যাত্রার পরিকল্পনা বা অভিজ্ঞতা লেখা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-162",
+  "level": 3,
+  "type_zh": "交流购物信息",
+  "type_bn": "কেনাকাটার তথ্য নিয়ে আলাপ",
+  "description_zh": "能听懂商场、商店等场景中卖家关于商品选购的一般性询问，或者卖家介绍商品的一般性表述。如：对商品的描述、不同商品的异同、商品评价等。",
+  "description_bn": "বিপণিবিতান বা দোকানে বিক্রেতার সাধারণ প্রশ্ন ও পণ্যের পরিচিতি শুনে বোঝা। যেমন: পণ্যের বর্ণনা, মিল-অমিল, মতামত।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-163",
+  "level": 3,
+  "type_zh": "交流购物信息",
+  "type_bn": "কেনাকাটার তথ্য নিয়ে আলাপ",
+  "description_zh": "能向卖家询问商品的相关信息、描述商品的基本情况、表达自己的购买需求、讨价还价；能回答卖家关于上述情况的一般性问题。",
+  "description_bn": "বিক্রেতাকে পণ্যের তথ্য জিজ্ঞাসা করা, পণ্যের বর্ণনা দেওয়া, কী চান বলা, দরদাম করা এবং বিক্রেতার সাধারণ প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-164",
+  "level": 3,
+  "type_zh": "交流购物信息",
+  "type_bn": "কেনাকাটার তথ্য নিয়ে আলাপ",
+  "description_zh": "能简单讲述自己的购物过程及感受。",
+  "description_bn": "নিজের কেনাকাটার ঘটনা ও অনুভূতি সহজভাবে বলা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-165",
+  "level": 3,
+  "type_zh": "交流购物信息",
+  "type_bn": "কেনাকাটার তথ্য নিয়ে আলাপ",
+  "description_zh": "能看懂关于购物经历、商品信息的简单小短文。",
+  "description_bn": "কেনাকাটার অভিজ্ঞতা ও পণ্যের তথ্য নিয়ে সহজ ছোট লেখা পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-166",
+  "level": 3,
+  "type_zh": "交流购物信息",
+  "type_bn": "কেনাকাটার তথ্য নিয়ে আলাপ",
+  "description_zh": "能写出一两句话，简单介绍自己的购物经历或描述商品。",
+  "description_bn": "এক-দুই বাক্যে কেনাকাটার অভিজ্ঞতা বা পণ্যের বর্ণনা লেখা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-167",
+  "level": 3,
+  "type_zh": "谈论就医探病、健康观念",
+  "type_bn": "চিকিৎসা, রোগী দেখা ও স্বাস্থ্যভাবনা নিয়ে আলোচনা",
+  "description_zh": "能听懂家人、朋友、医护人员等关于生病就医情况、健康观念的一般性询问，或对上述情况的一般性介绍，如：生病症状，病情及用药情况，探病过程和感受，日常锻炼习惯，健康饮食和生活理念等。",
+  "description_bn": "অসুস্থতা, চিকিৎসা ও স্বাস্থ্যভাবনা নিয়ে সাধারণ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: উপসর্গ, অবস্থা ও ওষুধ, রোগী দেখতে যাওয়া, ব্যায়ামের অভ্যাস, স্বাস্থ্যকর খাবার ও জীবনযাপন।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-168",
+  "level": 3,
+  "type_zh": "谈论就医探病、健康观念",
+  "type_bn": "চিকিৎসা, রোগী দেখা ও স্বাস্থ্যভাবনা নিয়ে আলোচনা",
+  "description_zh": "能向家人、朋友、医护人员等询问上述有关生病就医的一般性情况、健康观念；能回答上述关于生病就医情况、健康观念的一般性问题。",
+  "description_bn": "পরিবার, বন্ধু ও স্বাস্থ্যকর্মীকে অসুস্থতা, চিকিৎসা ও স্বাস্থ্যভাবনা নিয়ে জিজ্ঞাসা করা এবং এমন সাধারণ প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-169",
+  "level": 3,
+  "type_zh": "谈论就医探病、健康观念",
+  "type_bn": "চিকিৎসা, রোগী দেখা ও স্বাস্থ্যভাবনা নিয়ে আলোচনা",
+  "description_zh": "能简单讲述自己的生病就医情况、健康观念。",
+  "description_bn": "নিজের অসুস্থতা, চিকিৎসা ও স্বাস্থ্যভাবনার কথা সহজভাবে বলা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-170",
+  "level": 3,
+  "type_zh": "谈论就医探病、健康观念",
+  "type_bn": "চিকিৎসা, রোগী দেখা ও স্বাস্থ্যভাবনা নিয়ে আলোচনা",
+  "description_zh": "能看懂关于药品的用药方法、医生医嘱、健康观念、就医探病经历的简单小短文。",
+  "description_bn": "ওষুধ খাওয়ার নিয়ম, ডাক্তারের পরামর্শ, স্বাস্থ্যভাবনা এবং চিকিৎসা বা রোগী দেখার অভিজ্ঞতা নিয়ে সহজ ছোট লেখা পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-171",
+  "level": 3,
+  "type_zh": "谈论就医探病、健康观念",
+  "type_bn": "চিকিৎসা, রোগী দেখা ও স্বাস্থ্যভাবনা নিয়ে আলোচনা",
+  "description_zh": "能写出一两句话，简单介绍自己生病就医的经历或健康生活的做法。",
+  "description_bn": "এক-দুই বাক্যে নিজের চিকিৎসার অভিজ্ঞতা বা সুস্থ থাকার উপায় লেখা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-172",
+  "level": 3,
+  "type_zh": "谈论休闲生活",
+  "type_bn": "অবসরজীবন নিয়ে আলোচনা",
+  "description_zh": "能听懂日常谈话时家人、朋友等关于休闲活动、活动体验等休闲生活内容的一般性询问，或对休闲生活的一般性介绍。如：旅行、休假、骑行、拍照、锻炼、聚会、聊天儿、听音乐、养宠物等。",
+  "description_bn": "অবসরের কাজ ও অভিজ্ঞতা নিয়ে সাধারণ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: ভ্রমণ, ছুটি, সাইকেল চালানো, ছবি তোলা, ব্যায়াম, আড্ডা, গল্প, গান শোনা, পোষা প্রাণী।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-173",
+  "level": 3,
+  "type_zh": "谈论休闲生活",
+  "type_bn": "অবসরজীবন নিয়ে আলোচনা",
+  "description_zh": "能询问家人、朋友等的活动安排、活动过程、活动感受等休闲生活体验的一般性内容；能回答家人、朋友等提出的关于上述休闲生活内容的一般性问题。",
+  "description_bn": "পরিবার ও বন্ধুর অবসরের পরিকল্পনা, ঘটনা ও অনুভূতি জিজ্ঞাসা করা এবং তাদের এমন সাধারণ প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-174",
+  "level": 3,
+  "type_zh": "谈论休闲生活",
+  "type_bn": "অবসরজীবন নিয়ে আলোচনা",
+  "description_zh": "能简单介绍自己的上述休闲生活内容。如：为何选择某种活动，如何安排活动，活动的过程和感受。",
+  "description_bn": "নিজের অবসরের কথা সহজভাবে জানানো। যেমন: কেন কাজটি বেছেছেন, কীভাবে আয়োজন করেছেন, কী হয়েছে, কেমন লেগেছে।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-175",
+  "level": 3,
+  "type_zh": "谈论休闲生活",
+  "type_bn": "অবসরজীবন নিয়ে আলোচনা",
+  "description_zh": "能读懂介绍休闲生活内容的简单小短文。",
+  "description_bn": "অবসর জীবন নিয়ে সহজ ছোট লেখা পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-176",
+  "level": 3,
+  "type_zh": "谈论休闲生活",
+  "type_bn": "অবসরজীবন নিয়ে আলোচনা",
+  "description_zh": "能写出一两句话，简单介绍自己休闲生活的上述某方面情况。",
+  "description_bn": "এক-দুই বাক্যে নিজের অবসরের কোনো একটি দিক লেখা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-177",
+  "level": 3,
+  "type_zh": "谈论居住情况",
+  "type_bn": "বসবাসের অবস্থা নিয়ে আলোচনা",
+  "description_zh": "能听懂聚会、新家入住等场景中家人、朋友等关于居住情况的一般性问题，或关于居住情况的一般性介绍，如：小区情况、房屋情况、家居用品、房间布置等。",
+  "description_bn": "আড্ডা বা নতুন বাসায় ওঠার সময় থাকার জায়গা নিয়ে সাধারণ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: আবাসিক এলাকা, বাসা, ঘরের জিনিস, ঘর সাজানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-178",
+  "level": 3,
+  "type_zh": "谈论居住情况",
+  "type_bn": "বসবাসের অবস্থা নিয়ে আলোচনা",
+  "description_zh": "能询问家人、朋友等上述居住情况相关的一般性情况，能回答关于居住情况的一般性问题。",
+  "description_bn": "পরিবার ও বন্ধুকে থাকার জায়গার কথা জিজ্ঞাসা করা এবং এমন সাধারণ প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-179",
+  "level": 3,
+  "type_zh": "谈论居住情况",
+  "type_bn": "বসবাসের অবস্থা নিয়ে আলোচনা",
+  "description_zh": "能简单介绍自己的居住情况。",
+  "description_bn": "নিজের থাকার জায়গার কথা সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-180",
+  "level": 3,
+  "type_zh": "谈论居住情况",
+  "type_bn": "বসবাসের অবস্থা নিয়ে আলোচনা",
+  "description_zh": "能看懂介绍居住情况的简单小短文。",
+  "description_bn": "থাকার জায়গা নিয়ে সহজ ছোট লেখা পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-181",
+  "level": 3,
+  "type_zh": "谈论居住情况",
+  "type_bn": "বসবাসের অবস্থা নিয়ে আলোচনা",
+  "description_zh": "能写出一两句话，简单介绍自己居住的情况。",
+  "description_bn": "এক-দুই বাক্যে নিজের থাকার জায়গার কথা লেখা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-182",
+  "level": 3,
+  "type_zh": "谈论生活习惯、家庭关系和家庭事务",
+  "type_bn": "অভ্যাস, পারিবারিক সম্পর্ক ও কাজ নিয়ে আলোচনা",
+  "description_zh": "能听懂家人、朋友等关于生活习惯、家庭关系、家庭事务处理情况等家庭生活方面的一般性问题，或对家庭生活话题的一般性介绍。如：个人和家庭生活习惯，家中如何照顾老人，如何育儿，搬家事宜，家务分配等情况。",
+  "description_bn": "জীবনযাপনের অভ্যাস, পারিবারিক সম্পর্ক ও ঘরের কাজ নিয়ে সাধারণ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: নিজের ও পরিবারের অভ্যাস, বয়স্কদের যত্ন, সন্তান পালন, বাসা বদল, কাজের ভাগ।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-183",
+  "level": 3,
+  "type_zh": "谈论生活习惯、家庭关系和家庭事务",
+  "type_bn": "অভ্যাস, পারিবারিক সম্পর্ক ও কাজ নিয়ে আলোচনা",
+  "description_zh": "能询问家人、朋友等上述话题的一般性内容；能回答家人、朋友等关于上述话题的一般性问题。",
+  "description_bn": "পরিবার ও বন্ধুকে ওপরের বিষয়ে জিজ্ঞাসা করা এবং তাদের এমন সাধারণ প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-184",
+  "level": 3,
+  "type_zh": "谈论生活习惯、家庭关系和家庭事务",
+  "type_bn": "অভ্যাস, পারিবারিক সম্পর্ক ও কাজ নিয়ে আলোচনা",
+  "description_zh": "能简单介绍自己及家人的生活习惯、家庭关系、家庭事务处理情况。",
+  "description_bn": "নিজের ও পরিবারের অভ্যাস, সম্পর্ক ও ঘরের কাজের কথা সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-185",
+  "level": 3,
+  "type_zh": "谈论生活习惯、家庭关系和家庭事务",
+  "type_bn": "অভ্যাস, পারিবারিক সম্পর্ক ও কাজ নিয়ে আলোচনা",
+  "description_zh": "能看懂描述生活习惯、家庭关系、家庭事务情况的简单小短文。",
+  "description_bn": "অভ্যাস, পারিবারিক সম্পর্ক ও ঘরের কাজ নিয়ে সহজ ছোট লেখা পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-186",
+  "level": 3,
+  "type_zh": "谈论生活习惯、家庭关系和家庭事务",
+  "type_bn": "অভ্যাস, পারিবারিক সম্পর্ক ও কাজ নিয়ে আলোচনা",
+  "description_zh": "能写出一两句话，简单介绍自己及家人的生活习惯、家庭关系、家庭事务处理情况。",
+  "description_bn": "এক-দুই বাক্যে নিজের ও পরিবারের অভ্যাস, সম্পর্ক বা ঘরের কাজের কথা লেখা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-187",
+  "level": 3,
+  "type_zh": "沟通学习情况",
+  "type_bn": "পড়াশোনার অবস্থা নিয়ে যোগাযোগ",
+  "description_zh": "能听懂同学、朋友、家人、老师等关于课程情况、学习活动、学习环境、个人求学经历等学习情况的一般性问题或介绍。如：课程信息和进度、课堂活动、学习方法、学习条件、留学经历等。",
+  "description_bn": "কোর্স, শেখার কার্যক্রম, পরিবেশ ও শিক্ষাজীবন নিয়ে সাধারণ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: কোর্সের তথ্য ও অগ্রগতি, ক্লাসের কাজ, শেখার পদ্ধতি, সুযোগ-সুবিধা, বিদেশে পড়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-188",
+  "level": 3,
+  "type_zh": "沟通学习情况",
+  "type_bn": "পড়াশোনার অবস্থা নিয়ে যোগাযোগ",
+  "description_zh": "能询问同学、朋友等上述一般性学习情况；能回答同学、家人、老师等对上述学习情况的一般性问题。",
+  "description_bn": "সহপাঠী ও বন্ধুকে পড়াশোনার ওপরের কথা জিজ্ঞাসা করা এবং সহপাঠী, পরিবার ও শিক্ষকের এমন সাধারণ প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-189",
+  "level": 3,
+  "type_zh": "沟通学习情况",
+  "type_bn": "পড়াশোনার অবস্থা নিয়ে যোগাযোগ",
+  "description_zh": "能简单介绍自己的上述学习情况。",
+  "description_bn": "নিজের পড়াশোনার ওপরের কথা সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-190",
+  "level": 3,
+  "type_zh": "沟通学习情况",
+  "type_bn": "পড়াশোনার অবস্থা নিয়ে যোগাযোগ",
+  "description_zh": "能看懂邮件、读物等材料中关于上述学习情况介绍的简单小短文。",
+  "description_bn": "ইমেইল বা বইয়ে পড়াশোনা নিয়ে সহজ ছোট লেখা পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-191",
+  "level": 3,
+  "type_zh": "沟通学习情况",
+  "type_bn": "পড়াশোনার অবস্থা নিয়ে যোগাযোগ",
+  "description_zh": "能写出一两句话，简单介绍自己的学习计划或学习情况。",
+  "description_bn": "এক-দুই বাক্যে নিজের পড়ার পরিকল্পনা বা অবস্থা লেখা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-192",
+  "level": 3,
+  "type_zh": "交流校园生活",
+  "type_bn": "ক্যাম্পাস জীবন নিয়ে আলাপ",
+  "description_zh": "能听懂同学、朋友、老师、家人等关于校园活动、学校等情况的一般性询问或介绍。如：校园活动安排、校园新闻、运动会、学校环境等。",
+  "description_bn": "ক্যাম্পাসের কার্যক্রম ও স্কুল নিয়ে সাধারণ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: আয়োজনের সূচি, ক্যাম্পাসের খবর, ক্রীড়া প্রতিযোগিতা, পরিবেশ।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-193",
+  "level": 3,
+  "type_zh": "交流校园生活",
+  "type_bn": "ক্যাম্পাস জীবন নিয়ে আলাপ",
+  "description_zh": "能询问同学或朋友等上述校园生活的一般性情况；能回答朋友、家人等关于上述校园生活情况的一般性问题。",
+  "description_bn": "সহপাঠী বা বন্ধুকে ক্যাম্পাস জীবনের কথা জিজ্ঞাসা করা এবং বন্ধু ও পরিবারের এমন সাধারণ প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-194",
+  "level": 3,
+  "type_zh": "交流校园生活",
+  "type_bn": "ক্যাম্পাস জীবন নিয়ে আলাপ",
+  "description_zh": "能简单介绍自己的校园生活情况。",
+  "description_bn": "নিজের ক্যাম্পাস জীবনের কথা সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-195",
+  "level": 3,
+  "type_zh": "交流校园生活",
+  "type_bn": "ক্যাম্পাস জীবন নিয়ে আলাপ",
+  "description_zh": "能看懂同学、朋友等关于上述校园生活情况的邮件或关于校园生活介绍的简单小短文。",
+  "description_bn": "ক্যাম্পাস জীবন নিয়ে সহপাঠী বা বন্ধুর ইমেইল বা সহজ ছোট লেখা পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-196",
+  "level": 3,
+  "type_zh": "交流校园生活",
+  "type_bn": "ক্যাম্পাস জীবন নিয়ে আলাপ",
+  "description_zh": "能写出一两句话，简单介绍自己校园生活、学校情况的某个方面。",
+  "description_bn": "এক-দুই বাক্যে নিজের ক্যাম্পাস জীবন বা স্কুলের কোনো একটি দিক লেখা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-197",
+  "level": 3,
+  "type_zh": "谈论家庭教育",
+  "type_bn": "পারিবারিক শিক্ষা নিয়ে আলোচনা",
+  "description_zh": "能听懂朋友、家人等关于家庭教育情况的一般性询问、介绍和看法。如：家庭教育的理念和方式、子女上学情况等。",
+  "description_bn": "পারিবারিক শিক্ষা নিয়ে সাধারণ প্রশ্ন, পরিচিতি ও মতামত শুনে বোঝা। যেমন: পারিবারিক শিক্ষার ভাবনা ও পদ্ধতি, সন্তানের স্কুলে পড়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-198",
+  "level": 3,
+  "type_zh": "谈论家庭教育",
+  "type_bn": "পারিবারিক শিক্ষা নিয়ে আলোচনা",
+  "description_zh": "能询问朋友、家人等有关上述家庭教育方面的一般性情况和看法；能回答关于上述家庭教育情况的一般性问题。",
+  "description_bn": "বন্ধু ও পরিবারকে পারিবারিক শিক্ষার কথা ও মতামত জিজ্ঞাসা করা এবং এমন সাধারণ প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-199",
+  "level": 3,
+  "type_zh": "谈论家庭教育",
+  "type_bn": "পারিবারিক শিক্ষা নিয়ে আলোচনা",
+  "description_zh": "能简单介绍自己上述家庭教育方面的情况及看法。",
+  "description_bn": "পারিবারিক শিক্ষা নিয়ে নিজের অবস্থা ও মতামত সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-200",
+  "level": 3,
+  "type_zh": "谈论家庭教育",
+  "type_bn": "পারিবারিক শিক্ষা নিয়ে আলোচনা",
+  "description_zh": "能看懂关于上述家庭教育方面情况的简单小短文。",
+  "description_bn": "পারিবারিক শিক্ষা নিয়ে সহজ ছোট লেখা পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-201",
+  "level": 3,
+  "type_zh": "谈论家庭教育",
+  "type_bn": "পারিবারিক শিক্ষা নিয়ে আলোচনা",
+  "description_zh": "能写出一两句话，简单介绍家庭教育的某方面情况。",
+  "description_bn": "এক-দুই বাক্যে পারিবারিক শিক্ষার কোনো একটি দিক লেখা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-202",
+  "level": 3,
+  "type_zh": "交流日常办公情况",
+  "type_bn": "অফিসের কাজ নিয়ে আলাপ",
+  "description_zh": "能听懂办公室场景下关于办公事务、工作表现、工作环境、同事相处等日常办公情况的一般性问题，或同事、领导关于上述日常办公情况的一般性介绍。如：最近工作日程安排，开会、收发邮件情况，出勤情况，工作态度和能力，办公设备情况，同事关系，等等。",
+  "description_bn": "অফিসের কাজ, কাজের মান, পরিবেশ ও সহকর্মী নিয়ে সাধারণ প্রশ্ন বা সহকর্মী ও ঊর্ধ্বতনের পরিচিতি শুনে বোঝা। যেমন: সাম্প্রতিক সূচি, সভা, ইমেইল, উপস্থিতি, কাজের মনোভাব ও দক্ষতা, অফিসের যন্ত্রপাতি, সহকর্মীদের সম্পর্ক।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-203",
+  "level": 3,
+  "type_zh": "交流日常办公情况",
+  "type_bn": "অফিসের কাজ নিয়ে আলাপ",
+  "description_zh": "能询问办公室场景中上述日常办公的一般性情况，能回答办公室场景中有关上述日常办公情况的一般性问题。",
+  "description_bn": "অফিসে দৈনন্দিন কাজের ওপরের কথা জিজ্ঞাসা করা এবং এমন সাধারণ প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-204",
+  "level": 3,
+  "type_zh": "交流日常办公情况",
+  "type_bn": "অফিসের কাজ নিয়ে আলাপ",
+  "description_zh": "能简单介绍日常办公过程中的上述情况。",
+  "description_bn": "দৈনন্দিন অফিসের কাজের ওপরের কথা সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-205",
+  "level": 3,
+  "type_zh": "交流日常办公情况",
+  "type_bn": "অফিসের কাজ নিয়ে আলাপ",
+  "description_zh": "能看懂简单的工作通知、工作日程表。",
+  "description_bn": "সহজ কাজের বিজ্ঞপ্তি ও কাজের সময়সূচি পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-206",
+  "level": 3,
+  "type_zh": "交流日常办公情况",
+  "type_bn": "অফিসের কাজ নিয়ে আলাপ",
+  "description_zh": "能写出一两句话，简单介绍日常办公情况的基本信息。",
+  "description_bn": "এক-দুই বাক্যে দৈনন্দিন অফিসের কাজের মৌলিক তথ্য লেখা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-207",
+  "level": 3,
+  "type_zh": "谈论职业",
+  "type_bn": "পেশা নিয়ে আলোচনা",
+  "description_zh": "能听懂日常交谈中同事、朋友、家人等关于工作经历、职业评价等职业情况的一般性问题，或同事、朋友等关于上述情况的一般性介绍。如：工作变动、职业意愿、职业选择、职业地位、对职业的总体评价等。",
+  "description_bn": "কাজের অভিজ্ঞতা ও পেশা নিয়ে সাধারণ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: চাকরি বদল, পেশার ইচ্ছা, বাছাই, সামাজিক অবস্থান, পেশা নিয়ে সার্বিক মতামত।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-208",
+  "level": 3,
+  "type_zh": "谈论职业",
+  "type_bn": "পেশা নিয়ে আলোচনা",
+  "description_zh": "能在日常交谈中询问同事、同学、朋友、家人等上述关于职业的一般性情况，能回答同事、同学、朋友、家人等关于上述职业情况的一般性问题。",
+  "description_bn": "দৈনন্দিন আলাপে সহকর্মী, সহপাঠী, বন্ধু ও পরিবারকে পেশার কথা জিজ্ঞাসা করা এবং এমন সাধারণ প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-209",
+  "level": 3,
+  "type_zh": "谈论职业",
+  "type_bn": "পেশা নিয়ে আলোচনা",
+  "description_zh": "能简单介绍自己或家人的上述职业情况，表达看法。",
+  "description_bn": "নিজের বা পরিবারের পেশার কথা সহজভাবে জানানো ও মতামত দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-210",
+  "level": 3,
+  "type_zh": "谈论职业",
+  "type_bn": "পেশা নিয়ে আলোচনা",
+  "description_zh": "能看懂关于上述职业情况的简单小短文。",
+  "description_bn": "পেশা নিয়ে সহজ ছোট লেখা পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-211",
+  "level": 3,
+  "type_zh": "谈论职业",
+  "type_bn": "পেশা নিয়ে আলোচনা",
+  "description_zh": "能写出一两句话，简单介绍自己或家人的职业信息或某一段职业经历。",
+  "description_bn": "এক-দুই বাক্যে নিজের বা পরিবারের পেশার তথ্য বা কোনো কাজের অভিজ্ঞতা লেখা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-212",
+  "level": 3,
+  "type_zh": "谈论自然情况",
+  "type_bn": "প্রকৃতি নিয়ে আলোচনা",
+  "description_zh": "能听懂日常交谈中朋友、家人等关于气候、季节、动植物、自然风景等情况的一般性问题，或朋友、家人等对上述情况的一般性介绍。如：一个地区气候的总体特征，常见的气候现象，季节情况，大熊猫、树木等常见的动植物，自然风景。",
+  "description_bn": "জলবায়ু, ঋতু, প্রাণী-উদ্ভিদ ও প্রাকৃতিক দৃশ্য নিয়ে সাধারণ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: কোনো এলাকার জলবায়ু, পরিচিত আবহাওয়া, ঋতু, পান্ডা ও গাছের মতো পরিচিত প্রাণী-উদ্ভিদ, দৃশ্য।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-213",
+  "level": 3,
+  "type_zh": "谈论自然情况",
+  "type_bn": "প্রকৃতি নিয়ে আলোচনা",
+  "description_zh": "能在日常交谈中询问朋友、家人等上述一般性自然情况；能回答朋友、家人等关于上述自然情况的一般性问题。",
+  "description_bn": "দৈনন্দিন আলাপে বন্ধু ও পরিবারকে প্রকৃতির ওপরের কথা জিজ্ঞাসা করা এবং এমন সাধারণ প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-214",
+  "level": 3,
+  "type_zh": "谈论自然情况",
+  "type_bn": "প্রকৃতি নিয়ে আলোচনা",
+  "description_zh": "能简单介绍上述内容相关的自然情况，如：自己喜欢的季节，动植物，最近的天气情况、喜欢的风景等。",
+  "description_bn": "প্রকৃতির ওপরের কথা সহজভাবে জানানো। যেমন: পছন্দের ঋতু, প্রাণী-উদ্ভিদ, সাম্প্রতিক আবহাওয়া, পছন্দের দৃশ্য।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-215",
+  "level": 3,
+  "type_zh": "谈论自然情况",
+  "type_bn": "প্রকৃতি নিয়ে আলোচনা",
+  "description_zh": "能看懂关于介绍上述自然情况的简单小短文。",
+  "description_bn": "প্রকৃতির ওপরের বিষয় নিয়ে সহজ ছোট লেখা পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-216",
+  "level": 3,
+  "type_zh": "谈论自然情况",
+  "type_bn": "প্রকৃতি নিয়ে আলোচনা",
+  "description_zh": "能写出一两句话，简单介绍跟上述自然情况相关的内容。如：最近的天气、喜欢的季节等。",
+  "description_bn": "এক-দুই বাক্যে প্রকৃতি নিয়ে লেখা। যেমন: সাম্প্রতিক আবহাওয়া, পছন্দের ঋতু।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-217",
+  "level": 3,
+  "type_zh": "介绍某个地方的环境和环保",
+  "type_bn": "কোনো জায়গার পরিবেশ ও পরিবেশরক্ষা বর্ণনা",
+  "description_zh": "能听懂日常交谈中朋友、家人等关于某个地方环境状况、环境保护的一般性问题，或朋友、家人等对上述情况的一般性介绍。如：所处的地理位置、特点、环保做法和看法等。",
+  "description_bn": "কোনো জায়গার পরিবেশ ও পরিবেশরক্ষা নিয়ে সাধারণ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: ভৌগোলিক অবস্থান, বৈশিষ্ট্য, পরিবেশরক্ষার কাজ ও মতামত।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-218",
+  "level": 3,
+  "type_zh": "介绍某个地方的环境和环保",
+  "type_bn": "কোনো জায়গার পরিবেশ ও পরিবেশরক্ষা বর্ণনা",
+  "description_zh": "能在日常交谈中询问朋友、家人等关于某个地方环境状况和环保的问题；能回答朋友、家人等关于上述情况的问题。",
+  "description_bn": "দৈনন্দিন আলাপে কোনো জায়গার পরিবেশ ও পরিবেশরক্ষা নিয়ে জিজ্ঞাসা করা এবং এমন প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-219",
+  "level": 3,
+  "type_zh": "介绍某个地方的环境和环保",
+  "type_bn": "কোনো জায়গার পরিবেশ ও পরিবেশরক্ষা বর্ণনা",
+  "description_zh": "能向朋友、家人等简单介绍某个地方环境状况和环保的一般性内容。",
+  "description_bn": "বন্ধু ও পরিবারকে কোনো জায়গার পরিবেশ ও পরিবেশরক্ষার সাধারণ কথা সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-220",
+  "level": 3,
+  "type_zh": "介绍某个地方的环境和环保",
+  "type_bn": "কোনো জায়গার পরিবেশ ও পরিবেশরক্ষা বর্ণনা",
+  "description_zh": "能看懂介绍某个地方上述相关内容的简单小短文。",
+  "description_bn": "কোনো জায়গার ওপরের বিষয় নিয়ে সহজ ছোট লেখা পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-221",
+  "level": 3,
+  "type_zh": "介绍某个地方的环境和环保",
+  "type_bn": "কোনো জায়গার পরিবেশ ও পরিবেশরক্ষা বর্ণনা",
+  "description_zh": "能写出一两句话，简单介绍某个地方的上述环境状况和环保内容。",
+  "description_bn": "এক-দুই বাক্যে কোনো জায়গার পরিবেশ ও পরিবেশরক্ষার কথা লেখা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-222",
+  "level": 3,
+  "type_zh": "交流社会生活的某个方面",
+  "type_bn": "সমাজজীবনের কোনো দিক নিয়ে আলাপ",
+  "description_zh": "能听懂日常交谈中朋友、家人等关于现代生活、城市发展等社会生活某方面的一般性问题，或朋友、家人等对上述社会生活某方面的一般性介绍。如：高铁等现代交通方式、新的支付方式及影响，现代城市发展中的道路、设施等概况。",
+  "description_bn": "আধুনিক জীবন ও শহরের উন্নয়ন নিয়ে সাধারণ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: দ্রুতগতির ট্রেন, নতুন পদ্ধতিতে টাকা দেওয়া ও তার প্রভাব, শহরের রাস্তা ও সুযোগ-সুবিধা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-223",
+  "level": 3,
+  "type_zh": "交流社会生活的某个方面",
+  "type_bn": "সমাজজীবনের কোনো দিক নিয়ে আলাপ",
+  "description_zh": "能在日常交谈中询问朋友、家人等关于上述现代生活、城市发展等社会生活的某个方面的一般性问题；能回答朋友、家人等关于上述社会生活的某个方面的一般性问题。",
+  "description_bn": "দৈনন্দিন আলাপে সমাজজীবনের ওপরের কোনো দিক নিয়ে জিজ্ঞাসা করা এবং এমন সাধারণ প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-224",
+  "level": 3,
+  "type_zh": "交流社会生活的某个方面",
+  "type_bn": "সমাজজীবনের কোনো দিক নিয়ে আলাপ",
+  "description_zh": "能向朋友、家人等简单介绍上述社会生活某个方面的相关内容。",
+  "description_bn": "বন্ধু ও পরিবারকে সমাজজীবনের ওপরের কোনো দিক সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-225",
+  "level": 3,
+  "type_zh": "交流社会生活的某个方面",
+  "type_bn": "সমাজজীবনের কোনো দিক নিয়ে আলাপ",
+  "description_zh": "能看懂介绍上述社会生活某个方面的简单小短文。",
+  "description_bn": "সমাজজীবনের ওপরের কোনো দিক নিয়ে সহজ ছোট লেখা পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-226",
+  "level": 3,
+  "type_zh": "交流社会生活的某个方面",
+  "type_bn": "সমাজজীবনের কোনো দিক নিয়ে আলাপ",
+  "description_zh": "能写出一两句话，简单介绍对上述社会生活某个方面的了解或经历。如：坐高铁出行，用手机支付等。",
+  "description_bn": "এক-দুই বাক্যে সমাজজীবনের কোনো দিক নিয়ে জানা কথা বা অভিজ্ঞতা লেখা। যেমন: দ্রুতগতির ট্রেনে যাওয়া, মোবাইলে টাকা দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-227",
+  "level": 3,
+  "type_zh": "交流文艺活动信息",
+  "type_bn": "শিল্প-সংস্কৃতির অনুষ্ঠান নিয়ে আলাপ",
+  "description_zh": "能听懂朋友、家人等询问或介绍某个文艺活动的一般性信息，如：一次表演、某个节目、一次比赛的主要内容、演出人员、是否受欢迎等。",
+  "description_bn": "কোনো সাংস্কৃতিক আয়োজনের সাধারণ তথ্য শুনে বোঝা। যেমন: পরিবেশনা, অনুষ্ঠান বা প্রতিযোগিতার মূল বিষয়, শিল্পী, জনপ্রিয়তা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-228",
+  "level": 3,
+  "type_zh": "交流文艺活动信息",
+  "type_bn": "শিল্প-সংস্কৃতির অনুষ্ঠান নিয়ে আলাপ",
+  "description_zh": "能询问朋友、家人等某个文艺活动的上述一般性信息；能回答朋友、家人等询问文艺活动上述信息的一般性问题。",
+  "description_bn": "বন্ধু ও পরিবারকে সাংস্কৃতিক আয়োজনের তথ্য জিজ্ঞাসা করা এবং এমন সাধারণ প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-229",
+  "level": 3,
+  "type_zh": "交流文艺活动信息",
+  "type_bn": "শিল্প-সংস্কৃতির অনুষ্ঠান নিয়ে আলাপ",
+  "description_zh": "能向朋友、家人等简单介绍某个文艺活动。",
+  "description_bn": "বন্ধু ও পরিবারকে কোনো সাংস্কৃতিক আয়োজনের কথা সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-230",
+  "level": 3,
+  "type_zh": "交流文艺活动信息",
+  "type_bn": "শিল্প-সংস্কৃতির অনুষ্ঠান নিয়ে আলাপ",
+  "description_zh": "能看懂演出、比赛等文艺活动海报中的主要信息，或介绍日常文艺活动的简单小短文。",
+  "description_bn": "পরিবেশনা বা প্রতিযোগিতার পোস্টারের মূল তথ্য এবং সাংস্কৃতিক আয়োজন নিয়ে সহজ ছোট লেখা পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-231",
+  "level": 3,
+  "type_zh": "交流文艺活动信息",
+  "type_bn": "শিল্প-সংস্কৃতির অনুষ্ঠান নিয়ে আলাপ",
+  "description_zh": "能写出一两句话，简单介绍某次文艺活动的基本信息。",
+  "description_bn": "এক-দুই বাক্যে কোনো সাংস্কৃতিক আয়োজনের মৌলিক তথ্য লেখা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-232",
+  "level": 3,
+  "type_zh": "介绍体育项目及比赛",
+  "type_bn": "খেলা ও প্রতিযোগিতার পরিচয়",
+  "description_zh": "能听懂朋友、家人等询问网球、羽毛球等运动项目和比赛情况的一般性问题，或朋友、家人等对运动项目和比赛情况的一般性介绍。如：项目名称、比赛信息、参赛人员等。",
+  "description_bn": "টেনিস, ব্যাডমিন্টনের মতো খেলা ও প্রতিযোগিতা নিয়ে সাধারণ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: খেলার নাম, প্রতিযোগিতার তথ্য, অংশগ্রহণকারী।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-233",
+  "level": 3,
+  "type_zh": "介绍体育项目及比赛",
+  "type_bn": "খেলা ও প্রতিযোগিতার পরিচয়",
+  "description_zh": "能向朋友、家人等询问网球、羽毛球等运动项目和比赛的一般情况；能回答有关上述项目和比赛信息的一般性问题。",
+  "description_bn": "বন্ধু ও পরিবারকে টেনিস, ব্যাডমিন্টনের মতো খেলা ও প্রতিযোগিতার কথা জিজ্ঞাসা করা এবং এমন সাধারণ প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-234",
+  "level": 3,
+  "type_zh": "介绍体育项目及比赛",
+  "type_bn": "খেলা ও প্রতিযোগিতার পরিচয়",
+  "description_zh": "能简单介绍排球、网球、羽毛球等运动项目和比赛情况。",
+  "description_bn": "ভলিবল, টেনিস, ব্যাডমিন্টনের মতো খেলা ও প্রতিযোগিতার কথা সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-235",
+  "level": 3,
+  "type_zh": "介绍体育项目及比赛",
+  "type_bn": "খেলা ও প্রতিযোগিতার পরিচয়",
+  "description_zh": "能读懂关于运动项目和比赛情况的简单小短文。",
+  "description_bn": "খেলা ও প্রতিযোগিতা নিয়ে সহজ ছোট লেখা পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-236",
+  "level": 3,
+  "type_zh": "介绍体育项目及比赛",
+  "type_bn": "খেলা ও প্রতিযোগিতার পরিচয়",
+  "description_zh": "能写出一两句话，简单介绍某次比赛的基本信息。",
+  "description_bn": "এক-দুই বাক্যে কোনো প্রতিযোগিতার মৌলিক তথ্য লেখা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-237",
+  "level": 3,
+  "type_zh": "介绍中国特色饮食及餐具",
+  "type_bn": "চীনের বিশেষ খাবার ও খাওয়ার সরঞ্জামের পরিচয়",
+  "description_zh": "能听懂朋友、同学、老师等关于中国特色饮食及餐具的一般性问题或介绍。如：中国人喝什么茶和酒，中国菜和中国人的主食，中国人的餐具等。",
+  "description_bn": "চীনের বিশেষ খাবার ও খাওয়ার সরঞ্জাম নিয়ে সাধারণ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: চা ও মদ, চীনা পদ ও প্রধান খাবার, থালা-বাটি-চপস্টিক।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-238",
+  "level": 3,
+  "type_zh": "介绍中国特色饮食及餐具",
+  "type_bn": "চীনের বিশেষ খাবার ও খাওয়ার সরঞ্জামের পরিচয়",
+  "description_zh": "能向朋友、同学、老师等询问上述中国特色饮食及餐具的一般情况，能回答关于上述内容的一般性问题。",
+  "description_bn": "বন্ধু, সহপাঠী ও শিক্ষককে চীনের বিশেষ খাবার ও সরঞ্জামের কথা জিজ্ঞাসা করা এবং এমন সাধারণ প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-239",
+  "level": 3,
+  "type_zh": "介绍中国特色饮食及餐具",
+  "type_bn": "চীনের বিশেষ খাবার ও খাওয়ার সরঞ্জামের পরিচয়",
+  "description_zh": "能向他人简单介绍上述中国特色饮食及餐具的内容。",
+  "description_bn": "চীনের বিশেষ খাবার ও সরঞ্জামের কথা অন্যকে সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-240",
+  "level": 3,
+  "type_zh": "介绍中国特色饮食及餐具",
+  "type_bn": "চীনের বিশেষ খাবার ও খাওয়ার সরঞ্জামের পরিচয়",
+  "description_zh": "能看懂介绍上述中国特色饮食及餐具的简单小短文。",
+  "description_bn": "চীনের বিশেষ খাবার ও সরঞ্জাম নিয়ে সহজ ছোট লেখা পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-241",
+  "level": 3,
+  "type_zh": "介绍中国传统风俗",
+  "type_bn": "চীনের ঐতিহ্যবাহী রীতির পরিচয়",
+  "description_zh": "能听懂朋友、同学、老师等关于节日、地区差异等中国风俗传统的一般性问题，或朋友、同学、老师等关于上述中国风俗传统的一般性介绍。如：中秋节习俗、春节习俗，南北方生活、文化差异等。",
+  "description_bn": "চীনের উৎসব, আঞ্চলিক পার্থক্য ও রীতিনীতি নিয়ে সাধারণ প্রশ্ন বা পরিচিতি শুনে বোঝা। যেমন: মধ্য-শরৎ উৎসব ও বসন্ত উৎসবের রীতি, উত্তর ও দক্ষিণের জীবন ও সংস্কৃতির পার্থক্য।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-242",
+  "level": 3,
+  "type_zh": "介绍中国传统风俗",
+  "type_bn": "চীনের ঐতিহ্যবাহী রীতির পরিচয়",
+  "description_zh": "能向朋友、同学、老师等询问上述中国风俗传统的一般性情况，能回答关于上述中国风俗传统的一般性问题。",
+  "description_bn": "বন্ধু, সহপাঠী ও শিক্ষককে চীনের রীতিনীতির কথা জিজ্ঞাসা করা এবং এমন সাধারণ প্রশ্নের উত্তর দেওয়া।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-243",
+  "level": 3,
+  "type_zh": "介绍中国传统风俗",
+  "type_bn": "চীনের ঐতিহ্যবাহী রীতির পরিচয়",
+  "description_zh": "能向他人简单介绍上述中国风俗传统的内容。",
+  "description_bn": "চীনের রীতিনীতির কথা অন্যকে সহজভাবে জানানো।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ },
+ {
+  "id": "TASK-244",
+  "level": 3,
+  "type_zh": "介绍中国传统风俗",
+  "type_bn": "চীনের ঐতিহ্যবাহী রীতির পরিচয়",
+  "description_zh": "能看懂介绍上述中国风俗传统的简单小短文。",
+  "description_bn": "চীনের রীতিনীতি নিয়ে সহজ ছোট লেখা পড়ে বোঝা।",
+  "source": "HSK考试大纲 (2025-11), official query system chinesetest.cn/syllabus, via github.com/ofou/hsk @14d4612",
+  "verification_status": "official",
+  "content_status": {
+   "type_bn": "ai_draft",
+   "description_bn": "ai_draft"
+  }
+ }
+]

@@ -1,0 +1,796 @@
+{
+"grammar_structure": {
+"G-001": "小 + surname/name; 第 + number",
+"G-002": "person + 们; direction + 边",
+"G-003": "noun + 上/下/里/外/前/后",
+"G-004": "subject + 会/能 + verb",
+"G-005": "subject + 想/要 + verb",
+"G-006": "subject + 可以 + verb",
+"G-007": "verb + (了/number) + object",
+"G-008": "the question word stays where the answer would be",
+"G-009": "我/你/您/他/她/它 (+ 们)",
+"G-010": "这/那 + (measure word) + noun",
+"G-011": "number + 十/百/千",
+"G-012": "number + measure word + noun",
+"G-013": "number + 杯 + drink",
+"G-014": "number + 年/天/岁/点/分",
+"G-015": "很/太/真/非常/有点儿 + adjective",
+"G-016": "subject (plural) + 都 + verb",
+"G-017": "subject + 在/正在 + verb",
+"G-018": "再 + verb",
+"G-019": "subject + 还/也 + verb",
+"G-020": "不/没/不要 + verb",
+"G-021": "subject + 在 + place + verb",
+"G-022": "subject + 和/对 + person + verb",
+"G-023": "noun + 和 + noun",
+"G-024": "owner/adjective + 的 + noun",
+"G-025": "verb + 了 + object with quantity",
+"G-026": "sentence + 吧/了/吗/呢",
+"G-027": "喂，...",
+"G-028": "A + (和) + B",
+"G-029": "modifier + (的) + head word",
+"G-030": "verb + object",
+"G-031": "subject + predicate",
+"G-032": "number + measure word",
+"G-033": "在/对/和 + noun",
+"G-034": "noun + position word",
+"G-035": "noun/pronoun + predicate",
+"G-036": "subject + time/age/price",
+"G-037": "subject + verb/很 + adjective",
+"G-038": "subject + verb + object",
+"G-039": "modifier + (的) + noun",
+"G-040": "subject + time/place/adjective + verb",
+"G-041": "verb + 一下 (+ object)",
+"G-042": "subject + verb + object",
+"G-043": "subject + 很/真 + adjective",
+"G-044": "subject + time/age/price",
+"G-045": "verb/a phrase on its own",
+"G-046": "subject + predicate 。",
+"G-047": "statement + 吗？",
+"G-048": "... 谁/什么/哪/几 ...？",
+"G-049": "verb + 不/没 + verb？",
+"G-050": "(请) + verb",
+"G-051": "真 + adjective + 啊！/ 太 + adjective + 了！",
+"G-052": "A + 是 + B",
+"G-053": "A + 有 + B",
+"G-054": "place + 是 + noun",
+"G-055": "place + 有 + number + noun",
+"G-056": "subject + 来/去 + place + verb",
+"G-057": "subject + 坐/开 + vehicle + 去 + place",
+"G-058": "subject + 给/问 + person + thing",
+"G-059": "sentence 1，sentence 2",
+"G-060": "subject 1 ...，subject 2 + 也 ...",
+"G-061": "subject ...，还 ...",
+"G-062": "verb + 了",
+"G-063": "sentence + 了",
+"G-064": "在/正在 + verb",
+"G-065": "在/正在 + verb + 呢",
+"G-066": "verb + 呢",
+"G-067": "number + 块 (+ 钱)",
+"G-068": "第 + number + measure word",
+"G-069": "年 + 月 + 日/号 + 星期",
+"G-070": "number + 点 + number + 分",
+"G-071": "direction + 面",
+"G-072": "左/右 + 边",
+"G-073": "AA / A一A / A了A / ABAB",
+"G-074": "subject + 可能 + verb",
+"G-075": "verb + (数/了) + object",
+"G-076": "(subject) + 为什么 + verb？",
+"G-077": "subject + 自己 + verb",
+"G-078": "这么/那么 + adjective; 这样/那样 + verb; 每 + measure word",
+"G-079": "AA + 的; AABB + (的/地)",
+"G-080": "number + 万; 好多 + noun; number + 多",
+"G-081": "number + 条/位/间/名 + noun",
+"G-082": "number + 包 + noun",
+"G-083": "verb + number + 次",
+"G-084": "多/好 + adjective + 啊！; 最 + adjective/verb",
+"G-085": "(A 跟/和 B) + 一起 + verb",
+"G-086": "subject + adverb + verb",
+"G-087": "subject + (不) + 常/经常 + verb",
+"G-088": "别 + verb (+ 了)",
+"G-089": "A + 再 + B; A + 就 + B",
+"G-090": "都...了 / 就 + verb / 还是...吧",
+"G-091": "从 + time/place (+ 到 + ...)",
+"G-092": "往 + direction + verb",
+"G-093": "从 + place + 过/进/走",
+"G-094": "subject + 给 + person + verb",
+"G-095": "A + 比 + B + adjective",
+"G-096": "subject + 跟 + person + verb",
+"G-097": "因为 + noun，sentence",
+"G-098": "noun + 跟 + noun",
+"G-099": "虽然/因为 ...，但是/所以/那/还是 ...",
+"G-100": "verb + 得 + description; description + 地 + verb",
+"G-101": "verb + 过",
+"G-102": "verb + 着",
+"G-103": "sentence + 呢/吧/的/啊",
+"G-104": "verb + result/direction/standard",
+"G-105": "word + 的",
+"G-106": "verb 1 + verb 2",
+"G-107": "请/叫/让 + person + verb",
+"G-108": "modifier + (的) + noun",
+"G-109": "(modifier) + verb + (object/complement)",
+"G-110": "很/非常 + adjective; adjective + 一点儿",
+"G-111": "A、B + 什么的",
+"G-112": "(subject) + 还是 + verb + 吧",
+"G-113": "要/快要/就要 + verb + 了",
+"G-114": "都 + time/amount + 了",
+"G-115": "topic + (subject) + verb",
+"G-116": "subject + noun phrase",
+"G-117": "verb phrase/clause + 的 + noun",
+"G-118": "verb + 错/懂/好/会/完",
+"G-119": "verb + 来/去",
+"G-120": "verb + 上/下/进/出/过/回 + place",
+"G-121": "verb + 上/下/进... + 来/去",
+"G-122": "verb + 得 + adjective",
+"G-123": "verb + (了) + duration (+ 的 + object)",
+"G-124": "A 比 B + adjective + 一些/数量",
+"G-125": "topic + (subject + predicate)",
+"G-126": "A + 还是 + B？",
+"G-127": "别 + verb (+ 了)",
+"G-128": "A + 是 + adjective/kind + 的",
+"G-129": "A + 有 + number",
+"G-130": "place + verb + 着 + number + noun",
+"G-131": "A + 比 + B + adjective",
+"G-132": "A + 比 + B + adjective + 数量/一点儿/多了/得多",
+"G-133": "A + 有/没有 + B + (这么/那么) + adjective",
+"G-134": "A + 比 + B + verb + 得 + adjective",
+"G-135": "是 + time/place/means + verb + 的",
+"G-136": "subject + 请/叫/让 + person + verb",
+"G-137": "subject + verb + 给 + person + thing",
+"G-138": "(是) A，还是 B？",
+"G-139": "虽然 A，但是 B",
+"G-140": "因为 reason，所以 result",
+"G-141": "一 + verb 1 + 就 + verb 2",
+"G-142": "verb + 着",
+"G-143": "正 + verb + 着 + object + 呢",
+"G-144": "verb + 过",
+"G-145": "number + 楼/路",
+"G-146": "几 + measure word; 几 + 十/百",
+"G-147": "tens/hundreds + 多 + measure word",
+"G-148": "single digit + measure word + 多",
+"G-149": "老 + surname",
+"G-150": "word + 家/子/员",
+"G-151": "东/南/西/北 + 边/方",
+"G-152": "subject + 该/应该/得(děi)/愿意 + verb",
+"G-153": "verb + 了/过/time + object",
+"G-154": "verb + 得/不 + complement",
+"G-155": "怎样 + verb",
+"G-156": "question word + 都/也 ...; 谁...谁...",
+"G-157": "in statements 谁/什么/哪儿",
+"G-158": "别人 = others; 咱们 = we (including the listener)",
+"G-159": "别的/其他 + (的) + noun",
+"G-160": "number + measure word + noun",
+"G-161": "number + 碗/盘 + food",
+"G-162": "verb + number + 口/回/遍/声",
+"G-163": "个个 / 张张 + (都)",
+"G-164": "degree + adjective",
+"G-165": "就/只/只是 + verb",
+"G-166": "subject + adverb + verb",
+"G-167": "subject + 总(是)/又/常常 + verb",
+"G-168": "一边 + verb 1 + 一边 + verb 2",
+"G-169": "大概/必须/一定/好像/几乎 + verb",
+"G-170": "adverb + verb",
+"G-171": "不必/不用 + verb",
+"G-172": "为/向 + person + verb; 关于 + topic",
+"G-173": "向 + direction + verb",
+"G-174": "为了 + purpose，action",
+"G-175": "subject + 把 + object + verb + result; object + 被 + subject + verb + result",
+"G-176": "根据 + information，sentence",
+"G-177": "A + 或者 + B",
+"G-178": "只有...才 / 只要...就 / 不但...而且 / 如果...就 / 可是",
+"G-179": "(如果) + condition + 的话，result",
+"G-180": "A + B (same person/object)",
+"G-181": "adjective + 极了; verb + 得/不 + complement",
+"G-182": "一 + measure word + 一 + measure word (+ 地)",
+"G-183": "不 + adjective 1 + 不 + adjective 2",
+"G-184": "不一会儿，sentence + 就 ...",
+"G-185": "(situation)，看来 + conclusion",
+"G-186": "在 + person + 看来，opinion",
+"G-187": "越来越 + adjective/verb",
+"G-188": "subject + 看起来 + description",
+"G-189": "subject + 看上去 + description",
+"G-190": "一般来说，sentence",
+"G-191": "subject + 不怎么样",
+"G-192": "除了 A (以外)，还/也/都 ...",
+"G-193": "从 + time + 起，sentence",
+"G-194": "对 + person + 来说，evaluation",
+"G-195": "一 + measure word + noun + 也/都 + 不/没 + verb",
+"G-196": "一点儿 + 也/都 + 不 + adjective/verb",
+"G-197": "越 + A + 越 + B",
+"G-198": "(在) + event/time + 以前/以后/前/后，sentence",
+"G-199": "adjective/verb + 什么 (啊)",
+"G-200": "该 + person/verb + 了",
+"G-201": "在 + topic + 上/下/中",
+"G-202": "verb phrase/adjective + predicate",
+"G-203": "(subject + predicate) + predicate",
+"G-204": "owner + this/that + number + description + 的 + kind + noun",
+"G-205": "verb + 到/住/走/上",
+"G-206": "verb + 出/起/下",
+"G-207": "verb + 上/起来",
+"G-208": "verb + 下去/下来",
+"G-209": "verb + 得/不 + result",
+"G-210": "adjective + 得很",
+"G-211": "adjective/verb + 极了/坏了",
+"G-212": "event + (已经) + duration + 了",
+"G-213": "subject + (是) + 怎样 + verb？",
+"G-214": "不是 + speech + 吗？",
+"G-215": "subject + 把 + thing + verb + 在/到 + place",
+"G-216": "subject + 把 + thing + verb + 给 + person",
+"G-217": "subject + 把 + thing + verb + result/direction/state",
+"G-218": "thing + 被 + subject + verb + result",
+"G-219": "thing + 被 + verb + result",
+"G-220": "verb 1 + 着 + verb 2",
+"G-221": "A + 比 + B + 更/还 + adjective",
+"G-222": "A + 跟/和 + B + 一样",
+"G-223": "A + 跟 + B + 一样 + adjective",
+"G-224": "A + 不比 + B + adjective",
+"G-225": "A + 比 + B + 多/少/早/晚 + verb + amount",
+"G-226": "place + verb + 来/出 + (了) + number + person/thing",
+"G-227": "place + verb + 走/丢 + 了 + number + person/thing",
+"G-228": "subject + 是 + opinion + 的",
+"G-229": "subject + verb + object + verb + complement",
+"G-230": "先 + action 1，再/然后 + action 2",
+"G-231": "或者 A，或者 B",
+"G-232": "一会儿 A，一会儿 B",
+"G-233": "又 + adjective/verb 1 + 又 + adjective/verb 2",
+"G-234": "一边 + verb 1，一边 + verb 2",
+"G-235": "subject + 不但 ...，而且 ...",
+"G-236": "虽然 A，可是 B",
+"G-237": "如果 + condition，(subject) + 就 + result",
+"G-238": "condition + 的话，(subject) + 就 + result",
+"G-239": "只有 + the only condition，才 + result",
+"G-240": "只要 + a sufficient condition，就 + result",
+"G-241": "为了 + purpose，action",
+"G-242": "verb 1 + 了 + object + 就 + verb 2",
+"G-243": "大概 + number/time",
+"G-244": "number 1 + number 2 + measure word"
+},
+"error_prompts": {
+"কোনটি ঠিক?": "Which one is correct?",
+"কোনটি ঠিক? ('যেতে হবে না' অর্থে)": "Which one is correct? (meaning \"no need to go\")",
+"কোনটি ঠিক? (আমার জন্য অর্থে)": "Which one is correct? (meaning \"for me\")",
+"কোনটি ঠিক? (ইচ্ছা নেই অর্থে)": "Which one is correct? (meaning \"do not want to\")",
+"কোনটি ঠিক? (এক লাখ অর্থে)": "Which one is correct? (meaning 100,000)",
+"কোনটি ঠিক? (দেখা যায় না অর্থে)": "Which one is correct? (meaning \"cannot be seen\")",
+"কোনটি ঠিক? (প্রথম পাঠ অর্থে)": "Which one is correct? (meaning \"Lesson One\")",
+"কোনটি ঠিক? (মান বোঝাতে)": "Which one is correct? (describing how well)"
+},
+"dialogues": [
+[
+"Making a New Friend",
+"What does Xiaoming do?",
+"Studies at university",
+"Teaches at a school",
+"Works in a hospital",
+"Who speaks first?",
+"Xiaotian",
+"Xiaoming",
+"A teacher"
+],
+[
+"What Day Is It Today?",
+"What day is it today?",
+"Friday",
+"Thursday",
+"Saturday",
+"When are they going to see the film?",
+"At three",
+"At five",
+"At two"
+],
+[
+"At the Restaurant",
+"What does the second person want to eat?",
+"Dumplings",
+"Noodles",
+"Rice",
+"What will the second person drink?",
+"Water",
+"Tea",
+"Milk"
+],
+[
+"Buying Clothes",
+"How much is the first piece of clothing?",
+"300 yuan",
+"120 yuan",
+"200 yuan",
+"Which one does the customer buy?",
+"The cheap one",
+"The expensive one",
+"Neither"
+],
+[
+"Where Is the Hospital?",
+"Where is the hospital?",
+"Behind the school",
+"In front of the school",
+"Inside the school",
+"How long does it take to get there?",
+"Ten minutes",
+"Twenty minutes",
+"One hour"
+],
+[
+"Making a Phone Call",
+"Where is Xiaoming now?",
+"At school",
+"At home",
+"At a shop",
+"When will he be home?",
+"At five in the afternoon",
+"At noon",
+"At eight in the evening"
+],
+[
+"My Head Hurts",
+"What is wrong with the second person?",
+"A headache",
+"A toothache",
+"A sore foot",
+"What will they do now?",
+"Go to the hospital",
+"Go to the pharmacy",
+"Sleep at home"
+],
+[
+"Buying Trousers",
+"What colour trousers does the customer want?",
+"Black",
+"White",
+"Red",
+"What was wrong with the first pair?",
+"A bit long",
+"Too expensive",
+"Bad colour"
+],
+[
+"Ordering Food",
+"What does the person want to eat?",
+"Fish",
+"Meat",
+"Dumplings",
+"What will they drink?",
+"Green tea",
+"Black tea",
+"Coffee"
+],
+[
+"Going to the Airport",
+"How will they go?",
+"By metro",
+"By taxi",
+"By bus",
+"Why will they go this way?",
+"It is cheaper",
+"It is near",
+"It is comfortable"
+],
+[
+"How Did Your Exam Go?",
+"How many questions were wrong?",
+"Two",
+"Three",
+"One",
+"How do the two know each other?",
+"Friends",
+"Teacher and student",
+"Brother and sister"
+],
+[
+"What Are Your Hobbies?",
+"What does the second person like best?",
+"Swimming",
+"Football",
+"Running",
+"How well does the first person play football?",
+"Not very well",
+"Very well",
+"Has never played"
+],
+[
+"Hiking at the Weekend",
+"What will they do at the weekend?",
+"Go hiking",
+"Watch a film",
+"Go to the sea",
+"What are they reminded to bring?",
+"A camera",
+"A map",
+"An umbrella"
+],
+[
+"I Moved House",
+"When did the person move?",
+"Last week",
+"Yesterday",
+"Last month",
+"What is the new home like?",
+"Bigger and close to the office",
+"Small but cheap",
+"Big but far from the office"
+],
+[
+"It Is My Treat Today",
+"What is this restaurant famous for?",
+"Fish",
+"Meat",
+"Noodles",
+"What does the second person want first?",
+"A drink",
+"The menu",
+"Fish"
+],
+[
+"My Phone Is Missing",
+"Where was the phone found?",
+"In the schoolbag",
+"In the library",
+"At home",
+"Where was the second person just now?",
+"At the library",
+"At a shop",
+"In the classroom"
+],
+[
+"How to Practise Chinese",
+"How does the person learn new words?",
+"While listening to music",
+"By watching films",
+"By talking with friends",
+"What matters most, in their view?",
+"Keeping at it",
+"A good teacher",
+"More books"
+],
+[
+"Asking the Manager for Leave",
+"Why does the person want leave?",
+"A fever",
+"A trip",
+"Moving house",
+"What is on this afternoon?",
+"A meeting",
+"An exam",
+"A competition"
+]
+],
+"reading_questions": [
+[
+"How many people are there in my family?",
+"Where does Mum work?",
+"What does my older sister like doing?"
+],
+[
+"What time do I get up?",
+"Where do I have lunch?",
+"What do I do in the evening?"
+],
+[
+"What day is it today?",
+"How many apples did they buy?",
+"What did they not buy?"
+],
+[
+"How old is Xiaotian?",
+"Where is Xiaotian's home?",
+"What are they doing tomorrow?"
+],
+[
+"How is the weather today?",
+"Who came to my home?",
+"What is the kitten doing?"
+],
+[
+"What do they study in the morning?",
+"How many characters can I write?",
+"What do I want to do next year?"
+],
+[
+"What did my friends give me?",
+"Who cooked the fish?",
+"What did they do after the meal?"
+],
+[
+"How do I get to work?",
+"What is the metro like?",
+"How long does it take from my home to the office?"
+],
+[
+"When do I play football?",
+"How well do I play?",
+"What does my younger brother like?"
+],
+[
+"Who did I call?",
+"Who went to the hospital with me?",
+"How long did I sleep?"
+],
+[
+"Why did they take a long time to prepare?",
+"Where is the hotel?",
+"How many words does the wife learn a day?"
+],
+[
+"What colour are the new classmate's eyes?",
+"How well does he speak Chinese?",
+"What do I teach him?"
+],
+[
+"What was the old home like?",
+"Who came to help on moving day?",
+"What do I like about the present home?"
+],
+[
+"How was my Chinese at the beginning?",
+"Where do I write new words?",
+"What do I do when I meet a character I don't know?"
+],
+[
+"What does Grandpa do first after getting up?",
+"What does Grandpa rarely eat?",
+"What does Grandpa like doing at weekends?"
+],
+[
+"When did I notice my phone was missing?",
+"What important thing is in the phone?",
+"Who answered the phone?"
+],
+[
+"Who is in the park in spring?",
+"Which season is best for hiking?",
+"When are the children happiest in winter?"
+],
+[
+"How did I use to eat?",
+"What did I borrow from the neighbour?",
+"What did my friends think of the food?"
+]
+],
+"writing": [
+[
+"About Yourself",
+"Write your name, age, occupation and what you are learning.",
+[
+"Name",
+"Age",
+"Student or working",
+"What you are learning"
+],
+"Hello! My name is Xiaoming. I am twenty years old. I am a university student. I am learning Chinese now. Nice to meet you!"
+],
+[
+"My Family",
+"Write how many people are in your family and what each one does.",
+[
+"How many people",
+"What your parents do",
+"Brothers and sisters",
+"Who likes what"
+],
+"There are four people in my family. Dad is a teacher. Mum is a doctor and works in a hospital. I have a younger brother. He is a primary school pupil and likes reading. I love my family."
+],
+[
+"My Day",
+"Write what you do from morning to night, and when.",
+[
+"When you get up",
+"What you do in the morning",
+"What you do in the afternoon",
+"When you go to bed"
+],
+"I get up at seven and have breakfast at half past seven. I go to school at eight. In the afternoon I go home and study. In the evening I watch TV, and I go to bed at half past ten."
+],
+[
+"Shopping",
+"Write where you went, what you bought and what it cost.",
+[
+"When and where",
+"What you bought",
+"The price",
+"How you felt"
+],
+"Yesterday I went to the shop. I bought a piece of clothing and two books. The clothing cost a hundred yuan, which was cheap. I like it very much."
+],
+[
+"My Hobby",
+"Write what your hobby is, when you do it and why you like it.",
+[
+"The hobby",
+"How often",
+"With whom",
+"Why you like it"
+],
+"My hobby is running. I often run with my older brother in the morning. He runs fast, and I run a bit slowly. I like running because exercise is good for your health."
+],
+[
+"Travel Plans",
+"Write where you want to go, how you will get there and what you will do.",
+[
+"Where",
+"With whom",
+"How",
+"What you want to see"
+],
+"I want to travel to China. I plan to fly there with a friend. We want to take a train and eat Chinese food. I study Chinese every day now. I hope to go to China soon."
+],
+[
+"A Sick Day",
+"Write what was wrong, who helped you and how you are now.",
+[
+"The problem",
+"Where you went",
+"What the doctor said",
+"How you are now"
+],
+"Yesterday my head hurt and I felt unwell. Mum went to the hospital with me. The doctor gave me some medicine and told me to drink more water. I took it and went to sleep. I am fine today."
+],
+[
+"My Good Friend",
+"Write what your friend looks like and what you do together.",
+[
+"Name",
+"Appearance",
+"What you do",
+"Why you like your friend"
+],
+"My good friend is called Xiaotian. She is tall, taller than me. We often study and go swimming together. She is busy, but she often helps me. I like her very much."
+],
+[
+"My City",
+"Write where your city is, what it has and why you like it.",
+[
+"What kind of city",
+"What is near your home",
+"Getting around",
+"What has changed",
+"Your view"
+],
+"I live in a big city. There is a park, a bank and a library near my home, so life is convenient. The city has changed a lot in recent years. There used to be few cars on the road. Now there are more and more, and there is a metro too. At weekends I like to exercise in the park. I like it here very much."
+],
+[
+"Learning Chinese",
+"Write when you started, what was hard and how you solved it.",
+[
+"When you started",
+"What was hard",
+"The way you found",
+"The result",
+"Your advice"
+],
+"I started learning Chinese last year. At first I found characters especially hard and could never remember them. Then I found a way: I write ten characters a day and make sentences with them. I also often listen to Chinese programmes. After a year my level has improved a lot. I believe that with effort anyone can learn Chinese well."
+],
+[
+"An Email Asking for Leave",
+"Write a short email to a manager or teacher asking for leave.",
+[
+"Greeting",
+"Which day",
+"The reason",
+"What happens to your work",
+"Thanks"
+],
+"Hello, Manager! I would like to take tomorrow off because I have a cold and a slight fever and need to go to the hospital for a check. I cannot attend tomorrow afternoon's meeting, and I have asked a colleague to help. If there is anything important, please call me. Thank you!"
+],
+[
+"A Good Habit",
+"Write about one of your good habits and how it helps you.",
+[
+"The habit",
+"Since when",
+"How you do it",
+"The benefit",
+"Your view"
+],
+"I have a good habit: I exercise every morning. For my health I get up at six, run in the park, then go home to shower and have breakfast. If it rains, I exercise at home. After half a year I am slimmer and rarely catch a cold. I think health matters more than anything."
+]
+],
+"pinyin": {
+"initials": {
+"b": "Like p in 'spin': no puff of air, no voicing",
+"p": "Like p in 'pin', with a strong puff of air",
+"m": "Like m in 'me'",
+"f": "Like f in 'fun'",
+"d": "Like t in 'stop': no puff of air",
+"t": "Like t in 'top', with a strong puff of air",
+"n": "Like n in 'no'",
+"l": "Like l in 'let'",
+"g": "Like k in 'skin': no puff of air",
+"k": "Like k in 'kin', with a strong puff of air",
+"h": "A rough h, made further back in the throat",
+"j": "Close to j in 'jeep', tongue flat and forward, lips spread",
+"q": "Close to ch in 'cheap', tongue flat and forward, with a puff of air",
+"x": "Between s and sh, tongue flat and forward, lips spread",
+"zh": "Like j in 'jar', tongue tip curled back, little air",
+"ch": "Like ch in 'char', tongue tip curled back, with a puff of air",
+"sh": "Like sh in 'shirt', tongue tip curled back",
+"r": "Near the s in 'measure', tongue tip curled back",
+"z": "Like ds in 'beds', little air",
+"c": "Like ts in 'cats', with a strong puff of air",
+"s": "Like s in 'sun'"
+},
+"finals": {
+"a": "ah, as in 'father'",
+"o": "aw, with rounded lips",
+"e": "uh, lips spread",
+"i": "ee, as in 'see'",
+"u": "oo, as in 'food'",
+"ü": "Say 'ee' with rounded lips",
+"er": "ar, tongue curled back",
+"ai": "eye",
+"ei": "ay, as in 'day'",
+"ao": "ow, as in 'now'",
+"ou": "oh, as in 'go'",
+"ia": "ya",
+"ie": "yeh",
+"iao": "yow",
+"iu": "yoh",
+"ua": "wah",
+"uo": "waw",
+"uai": "why",
+"ui": "way",
+"üe": "yeh with rounded lips",
+"an": "ahn",
+"en": "un, as in 'fun'",
+"in": "een",
+"ian": "yen (not yan)",
+"uan": "wahn",
+"un": "wun",
+"üan": "ywen with rounded lips",
+"ün": "Say 'een' with rounded lips",
+"ang": "ahng",
+"eng": "ung, as in 'hung'",
+"ing": "ing, as in 'sing'",
+"ong": "oong",
+"iang": "yahng",
+"iong": "yoong",
+"uang": "wahng"
+},
+"groups": [
+"Simple",
+"Compound",
+"Ending in n",
+"Ending in ng"
+],
+"tones": [
+[
+"First tone",
+"High and level. Lift your voice and hold it there."
+],
+[
+"Second tone",
+"Rises from the middle, as when you ask \"What?\" in surprise."
+],
+[
+"Third tone",
+"Low and deep. Inside a sentence it usually stays low; alone, it rises slightly at the end."
+],
+[
+"Fourth tone",
+"Falls sharply from the top, like a firm \"No!\""
+],
+[
+"Neutral tone",
+"Short and light, with no tone mark. It leans on the syllable before it."
+]
+],
+"sandhi": [
+[
+"Two third tones together",
+"The first is spoken like a second tone. The spelling does not change."
+],
+[
+"不 (bù)",
+"Before a fourth tone 不 becomes bú. Before other tones it stays bù."
+],
+[
+"一 (yī)",
+"yí before a fourth tone; yì before a first, second or third tone. It stays yī when counting, in order and in dates."
+],
+[
+"Added 儿 (érhuà)",
+"The tongue curls back at the end of the word and adds a slight r."
+]
+]
+}
+}
