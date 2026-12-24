@@ -45,6 +45,7 @@ npm run dev                     # http://localhost:3000
 ## বাকি নথি
 
 - [STATUS.md](docs/STATUS.md): অবস্থা, বাকি কাজ, ঝুঁকি ও সিদ্ধান্ত
-- [DEPLOYMENT.md](docs/DEPLOYMENT.md): সার্ভারে বসানো
+- [DEPLOYMENT.md](docs/DEPLOYMENT.md): নিজের সার্ভারে (VPS) বসানো
+- [VERCEL.md](docs/VERCEL.md): Vercel-এ বসানো
 - [ADMIN_GUIDE.md](docs/ADMIN_GUIDE.md): অ্যাডমিন ব্যবহারের নিয়ম
 - [ARCHITECTURE.md](docs/ARCHITECTURE.md), [ERD.md](docs/ERD.md), [schema.sql](docs/schema.sql), [API.md](docs/API.md), [DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md), [TESTING.md](docs/TESTING.md)
