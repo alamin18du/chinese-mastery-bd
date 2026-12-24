@@ -5,9 +5,18 @@ set -eu
 cd /app
 
 secret="${APP_SECRET:-}"
-if [ "${#secret}" -lt 32 ]; then
-  echo "APP_SECRET is missing or shorter than 32 characters. Set it in Vercel under Settings > Environment Variables." >&2
-  exit 1
+PROBLEM=""
+[ -n "${DB_URL:-${DATABASE_URL:-}}" ] || PROBLEM="DATABASE_URL দেওয়া নেই।"
+if [ -z "$secret" ]; then
+  PROBLEM="APP_SECRET দেওয়া নেই। $PROBLEM"
+elif [ "${#secret}" -lt 32 ]; then
+  PROBLEM="APP_SECRET ৩২ অক্ষরের কম। $PROBLEM"
+fi
+if [ -n "$PROBLEM" ]; then
+  # Stopping here would only show Vercel's own error page, so say what is missing instead.
+  echo "Set DATABASE_URL and an APP_SECRET of at least 32 characters in the project settings, then redeploy." >&2
+  export PROBLEM
+  exec frankenphp run --config /app/deploy/Caddyfile.problem --adapter caddyfile
 fi
 export APP_KEY="${APP_KEY:-base64:$(php -r 'echo base64_encode(hash("sha256", "app:".getenv("APP_SECRET"), true));')}"
 # frontend/lib/server.ts works out the same key

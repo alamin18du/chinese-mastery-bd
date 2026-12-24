@@ -18,6 +18,11 @@ jobs:
       - uses: actions/checkout@v4
       - name: Build the container
         run: docker build -t api backend
+      - name: Incomplete settings are explained
+        run: |
+          docker run -d --name bare -p 8091:80 -e APP_SECRET=short api; sleep 4
+          curl -sS http://127.0.0.1:8091/api/v1/setup | tee /tmp/bare | grep -q 'APP_SECRET ৩২' && grep -q DATABASE_URL /tmp/bare
+          docker rm -f bare
       - name: Start TiDB and the container
         run: |
           docker run -d --name tidb --network host pingcap/tidb:v8.5.3

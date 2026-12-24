@@ -1,0 +1,11 @@
+# Used instead of Caddyfile when the project settings are incomplete: says what is missing, never a value.
+{
+	admin off
+	auto_https off
+}
+
+:{$PORT:80} {
+	header Content-Type "text/html; charset=utf-8"
+	header Cache-Control "no-store"
+	respond "<!doctype html><html lang=bn><meta charset=utf-8><meta name=viewport content='width=device-width'><title>সেটিংস অসম্পূর্ণ</title><body style='font:18px/1.6 system-ui;max-width:34rem;margin:2rem auto;padding:0 1rem'><h1>সেটিংস অসম্পূর্ণ</h1><p>{$PROBLEM}</p><p>Vercel → Settings → Environment Variables-এ ঠিক করুন, তারপর Deployments থেকে Redeploy করুন।</p>" 503
+}
