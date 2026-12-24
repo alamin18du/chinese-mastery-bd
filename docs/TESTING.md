@@ -1,6 +1,6 @@
 # Testing
 
-## Server: 51 tests
+## Server: 55 tests
 
 Runs on MySQL 8 with the real content.
 
@@ -32,3 +32,7 @@ npx playwright install chromium && npm run test:e2e
 They change the local database, so do not run them on a server with real people.
 
 The full student and administrator journeys, 22 pages at three widths, WCAG A and AA rules in light and dark mode, and search engine output.
+
+## Vercel container
+
+`.github/workflows/vercel-check.yml` runs on every push. It builds the API container, goes through first-run setup on TiDB, and runs the server tests on TiDB.
