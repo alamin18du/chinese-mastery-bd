@@ -14,7 +14,8 @@ import { messages, SITE } from "@/lib/server";
 
 export const metadata: Metadata = { metadataBase: new URL(SITE), title: { default: "Chinese Mastery BD", template: "%s | Chinese Mastery BD" } };
 export const viewport: Viewport = { themeColor: [{ media: "(prefers-color-scheme: light)", color: "#ffffff" }, { media: "(prefers-color-scheme: dark)", color: "#15201b" }] };
-export const generateStaticParams = () => LOCALES.map((locale) => ({ locale }));
+// Vercel cannot reach the API while it builds, so there each page is made and kept on its first visit.
+export const generateStaticParams = () => (process.env.VERCEL ? [] : LOCALES.map((locale) => ({ locale })));
 
 // Runs before the first paint, so a dark page never flashes white.
 const theme = `try{var t=localStorage.getItem("theme")}catch(e){}document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")`;

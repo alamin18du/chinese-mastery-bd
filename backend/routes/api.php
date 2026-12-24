@@ -9,6 +9,7 @@ use App\Http\Controllers\Learn\AttemptController;
 use App\Http\Controllers\Learn\CatalogController;
 use App\Http\Controllers\Learn\FlashcardController;
 use App\Http\Controllers\Learn\LearnerController;
+use App\Http\Controllers\UpkeepController;
 use Illuminate\Support\Facades\Route;
 
 // Prefix /api/v1 is set in bootstrap/app.php.
@@ -43,6 +44,7 @@ Route::controller(CatalogController::class)->group(function () {
     Route::get('pages/{slug}', 'showPage');
     Route::get('sitemap', 'sitemap');
 });
+Route::get('upkeep', UpkeepController::class);
 Route::post('questions/{id}/check', [LearnerController::class, 'checkAnswer'])->whereNumber('id');
 Route::get('certificates/{serial}', [LearnerController::class, 'verifyCertificate']);
 
@@ -76,7 +78,7 @@ Route::middleware(['auth:sanctum', 'verified'])->group(function () {
         Route::post('progress', 'saveProgress');
         Route::post('bookmarks', 'toggleBookmark');
         Route::get('recordings', 'recordings');
-        Route::post('recordings', 'storeRecording')->middleware('throttle:30,1');
+        Route::post('recordings', 'storeRecording')->middleware(['throttle:30,1', 'keeps.files']);
         Route::get('recordings/{id}/audio', 'playRecording');
         Route::delete('recordings/{id}', 'deleteRecording');
         Route::post('writing', 'saveWriting');
@@ -142,7 +144,7 @@ Route::middleware(['auth:sanctum', 'can.do:admin.access', 'admin.2fa'])->prefix(
     });
     Route::controller(ImportController::class)->middleware('can.do:import.run')->group(function () {
         Route::get('imports', 'index');
-        Route::post('imports', 'preview');
+        Route::post('imports', 'preview')->middleware('keeps.files');
         Route::post('imports/{batch}/commit', 'commit');
         Route::post('imports/{batch}/rollback', 'rollback');
         Route::get('export/{type}', 'export');

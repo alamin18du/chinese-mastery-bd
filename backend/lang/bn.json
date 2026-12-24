@@ -1,4 +1,7 @@
 {
+    "APP_SECRET is not right.": "APP_SECRET মিলছে না।",
+    "Setup is already finished.": "সেটআপ আগেই শেষ হয়েছে।",
+    "Files cannot be saved yet, because this site has no file storage.": "এই সাইটে এখনো ফাইল রাখার জায়গা যুক্ত হয়নি, তাই ফাইল সংরক্ষণ করা যাচ্ছে না।",
     "The email or password is not right.": "ইমেইল বা পাসওয়ার্ড ঠিক নয়।",
     "This account is not active.": "এই অ্যাকাউন্টটি চালু নেই।",
     "Sign in again.": "আবার সাইন ইন করুন।",

@@ -50,7 +50,7 @@ class AuthController extends Controller
 
             return $u;
         });
-        $user->sendEmailVerificationNotification();
+        rescue(fn () => $user->sendEmailVerificationNotification());   // a mail problem must not undo the sign-up
         Auth::guard('web')->login($user);
         $request->session()->regenerate();
 

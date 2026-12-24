@@ -14,7 +14,9 @@ class SecurityHeaders
         $r->headers->set('X-Content-Type-Options', 'nosniff');
         $r->headers->set('X-Frame-Options', 'DENY');
         $r->headers->set('Referrer-Policy', 'strict-origin-when-cross-origin');
-        $r->headers->set('Content-Security-Policy', "default-src 'none'; frame-ancestors 'none'");
+        if (! $r->headers->has('Content-Security-Policy')) {
+            $r->headers->set('Content-Security-Policy', "default-src 'none'; frame-ancestors 'none'");
+        }
 
         return $r;
     }

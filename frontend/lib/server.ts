@@ -1,16 +1,20 @@
 import "server-only";
+import { createHash } from "node:crypto";
 import { cache } from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { LOCALES, type Locale } from "./locales";
 
-const API = process.env.API_INTERNAL_URL ?? "http://localhost:8000";
-export const SITE = (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/$/, "");
+const API = (process.env.API_INTERNAL_URL ?? "http://localhost:8000").replace(/\/$/, "");
+const onVercel = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+export const SITE = (process.env.NEXT_PUBLIC_SITE_URL ?? (onVercel ? `https://${onVercel}` : "http://localhost:3000")).replace(/\/$/, "");
+// On Vercel both services work the key out from APP_SECRET. The API does the same in backend/deploy/start.sh.
+const KEY = process.env.INTERNAL_API_KEY ?? (process.env.APP_SECRET ? createHash("sha256").update(`internal:${process.env.APP_SECRET}`).digest("hex") : "");
 
 /** What a visitor who is not signed in may see. Personal data is always loaded later, in the browser. */
 export const guest = cache(async <T,>(path: string, seconds = 300): Promise<T | null> => {
   const r = await fetch(`${API}/api/v1${path}`, {
-    headers: { Accept: "application/json", "X-Internal-Key": process.env.INTERNAL_API_KEY ?? "" },
+    headers: { Accept: "application/json", "X-Internal-Key": KEY },
     next: { revalidate: seconds },
   });
   if (r.status === 404) return null;

@@ -1,0 +1,63 @@
+name: Vercel container on TiDB
+
+# Builds the API container exactly as Vercel does and runs it, and the server tests, on the database Vercel would use.
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  container:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      APP_SECRET: only-for-this-check-0123456789-abcdefghij
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the container
+        run: docker build -t api backend
+      - name: Start TiDB and the container
+        run: |
+          docker run -d --name tidb --network host pingcap/tidb:v8.5.3
+          for i in $(seq 60); do mysql -h127.0.0.1 -P4000 -uroot -e 'select version()' && break; sleep 2; done
+          docker run -d --name api --network host -e PORT=8090 -e APP_SECRET -e MYSQL_ATTR_SSL_CA=null \
+            -e DATABASE_URL='mysql://root@127.0.0.1:4000/test' -e VERCEL_PROJECT_PRODUCTION_URL=example.vercel.app api
+          sleep 5; docker logs api | tail -5
+      - name: First-run setup
+        run: |
+          for s in check tables access settings plans hsk questions pages admin; do
+            curl -sS --fail-with-body -w " $s %{http_code} %{time_total}s\n" -H 'Accept: application/json' -H 'Content-Type: application/json' \
+              -d "{\"step\":\"$s\",\"secret\":\"$APP_SECRET\",\"name\":\"Owner\",\"email\":\"o@example.com\",\"password\":\"correct horse 42\"}" http://127.0.0.1:8090/api/v1/setup
+          done
+      - name: The API answers
+        run: |
+          for p in bootstrap 'words?q=ni' 'dictionary?q=water' grammar courses tests plans sitemap upkeep pages/about; do
+            curl -sS --fail-with-body -o /tmp/o -w "$p %{http_code} %{time_total}s\n" -H 'Accept: application/json' "http://127.0.0.1:8090/api/v1/$p" || { cat /tmp/o; exit 1; }
+          done
+          docker exec api php -r 'require "/app/vendor/autoload.php"; exit(class_exists("League\\Flysystem\\AwsS3V3\\AwsS3V3Adapter") ? 0 : 1);'
+      - name: Logs
+        if: always()
+        run: docker logs api 2>&1 | cut -c1-600 | tail -40
+
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with: { php-version: '8.3', extensions: 'pdo_mysql, intl, zip, bcmath, gd' }
+      - name: Start TiDB
+        run: |
+          docker run -d --name tidb --network host pingcap/tidb:v8.5.3
+          for i in $(seq 60); do mysql -h127.0.0.1 -P4000 -uroot -e 'create database if not exists cmbd_test' && break; sleep 2; done
+      - name: Server tests
+        working-directory: backend
+        env: { DB_HOST: 127.0.0.1, DB_PORT: 4000, DB_USERNAME: root, DB_PASSWORD: '' }
+        run: |
+          composer install --no-interaction --prefer-dist
+          cp .env.example .env
+          sed -i -E 's/^DB_PORT=.*/DB_PORT=4000/; s/^DB_USERNAME=.*/DB_USERNAME=root/; s/^CACHE_STORE=.*/CACHE_STORE=array/' .env
+          php artisan key:generate
+          php artisan test --compact

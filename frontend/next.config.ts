@@ -17,10 +17,12 @@ const csp = [
 ].join("; ");
 
 const config: NextConfig = {
-  output: "standalone",
+  // On Vercel, vercel.json sends /api and /sanctum to the API, so the website neither packs nor forwards anything itself.
+  output: process.env.VERCEL ? undefined : "standalone",
   poweredByHeader: false,
   // The browser only ever talks to this website. API calls, files and cookies pass through it.
   async rewrites() {
+    if (process.env.VERCEL) return [];
     return ["/api/:path*", "/sanctum/:path*", "/storage/:path*"].map((source) => ({ source, destination: `${api}${source}` }));
   },
   async headers() {

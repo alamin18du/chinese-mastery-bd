@@ -7,6 +7,11 @@ return [
     'private_disk' => env('PRIVATE_DISK', 'local'),
     'trusted_proxies' => array_filter(explode(',', (string) env('TRUSTED_PROXIES', ''))),
     'internal_api_key' => env('INTERNAL_API_KEY'),
+    // On Vercel: opens the first-run page at /api/v1/setup, and refuses uploads that the container could not keep.
+    'web_setup' => (bool) env('WEB_SETUP', false),
+    'setup_secret' => env('APP_SECRET'),
+    'cron_secret' => env('CRON_SECRET'),
+    'file_uploads' => (bool) env('FILE_UPLOADS', true),
     'require_admin_2fa' => (bool) env('REQUIRE_ADMIN_2FA', true),
 
     'payments' => [
